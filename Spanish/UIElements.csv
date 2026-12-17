@@ -10,7 +10,7 @@ Credit_EditingBy,Edición a cargo de
 Credit_ProductionAssistant,Asistente de Producción
 Credit_DesignNSupport,Diseño y soporte
 Credit_AdditionalCollaborators,Colaboradores Adicionales
-Credit_SoundtrackMasteredBy,"Banda sonora de Esoteric Ebb, Vol. I y ""Vol. II"" masterizada por"
+Credit_SoundtrackMasteredBy,"Esoteric Ebb OST, Vol. I y ""Vol. II"" han sido masterizados por"
 Credit_ReleasedOnVinylAndStreaming,Publicado en vinilo y en streaming a través de
 Credit_PublishedBy,Publicado por
 Credit_Production,Producción
@@ -21,108 +21,108 @@ Credit_CompanyManagement,Gestión de compañía
 Credit_Finance,Finanzas
 Credit_VoiceOvers,Locuciones
 Credit_SpecialThanks,Agradecimientos especiales
-Credit_ClosingMessage,"	Un ENORME y SENTIDO agradecimiento a cada una de las personas que han comprado y jugado (legalmente o de cualquier otra forma) a este disparatado juego mío. Aunque he tenido el privilegio de trabajar con tantas personas maravillosas durante los dos últimos años, Esoteric Ebb ha sido un viaje solitario para mí (a veces agotador, a veces alegre, pero solitario). Ocho años de ensayo y error, de quemar ahorros, de ignorar buenos consejos y de golpear desesperadamente los dedos contra el teclado hasta que algo encajara. A pesar de eso, todo esto solo es posible gracias al apoyo de todos los que no estaban en esa habitación oscura conmigo: mis amigos y jugadores, mi familia y colegas. A todos los que creyeron en el juego, tanto online como en la vida real, cuando merecía la pena creer en él, y aún más cuando no. Gracias por ayudarme a avanzar hacia algo significativo. Esperemos que el próximo sea aún mejor."
+Credit_ClosingMessage,"	Un ENORME y SINCERO agradecimiento a cada una de las personas que han comprado y jugado (legal o de otra manera) a este juego tan mío. Aunque he tenido el privilegio de trabajar con tantísima gente maravillosa durante los últimos dos años, Esoteric Ebb ha sido para mí un viaje solitario —a veces agotador, a veces alegre— pero solitario. Ocho años de prueba y error, de agotar ahorros, de ignorar buenos consejos y de aporrear teclas desesperadamente hasta que algo encajó. A pesar de todo, nada de esto habría sido posible sin el apoyo de todos los que no estaban en aquella habitación oscura conmigo: mis amigos y jugadores, mi familia y compañeros. A todos los que, en internet y en la vida real, creyeron en el juego cuando valía la pena creer en él, y más aún cuando no. Gracias por ayudarme a avanzar hacia algo con sentido. Esperemos que el próximo sea aún mejor."
 Credit_toTheDevelopersOf,a los desarrolladores de
 Credit_Featuring,Con la participación de
 Credit_WritingProgrammingDesignBy,"Escritura, Programación y Diseño por"
-Credit_SoundDesignAndAudioProducer,Diseño de sonido y producción de audio
-Credit_GeneralManager,Director general
-Credit_HeadOfBusinessDevelopment,Jefe de desarrollo comercial
-Credit_BusinessDevelopmentManager,Gestor de desarrollo comercial
-Credit_DirectorOfQualityAssurance,Director de control de calidad
-Credit_QAOperationsManager,Jefe de operaciones de control de calidad
-Credit_LeadQAProjectManager,Jefe de proyectos de control de calidad
-Credit_QAProjectManager,Jefe de proyecto de control de calidad
-Credit_SeniorCQAAndLnDManager,Director sénior de CQA y formación
-Credit_QALabManagers,Responsables del laboratorio de QA
-Credit_LearningAndDevelopmentCoordinator,Coordinador de formación y desarrollo
-Credit_LearningAndDevelopmentSpecialists,Especialistas en formación y desarrollo
-Credit_FQATeamLeader,Líder de equipo de FQA
-Credit_QATesters,Probadores de control de calidad (QA)
+Credit_SoundDesignAndAudioProducer,Diseño de Sonido y Productor de Audio
+Credit_GeneralManager,Director General
+Credit_HeadOfBusinessDevelopment,Jefe de Desarrollo de Negocio
+Credit_BusinessDevelopmentManager,Responsable de Desarrollo de Negocio
+Credit_DirectorOfQualityAssurance,Director de Control de Calidad
+Credit_QAOperationsManager,Responsable de Operaciones de QA
+Credit_LeadQAProjectManager,Gestor Principal de Proyectos de QA
+Credit_QAProjectManager,Gestor de Proyectos de QA
+Credit_SeniorCQAAndLnDManager,Responsable Sénior de CQA y F&D
+Credit_QALabManagers,Responsables del Laboratorio de QA
+Credit_LearningAndDevelopmentCoordinator,Coordinador de Formación y Desarrollo
+Credit_LearningAndDevelopmentSpecialists,Especialistas en Formación y Desarrollo
+Credit_FQATeamLeader,Jefe de Equipo de FQA
+Credit_QATesters,Testers de QA
 Credit_ITDirector,Director de TI
 Intro_Skip,Saltar
 Credit_AGameBy,Un juego de
 Setting_Language_Title,Idioma
-Setting_Language_Info,"El juego fue escrito y diseñado originalmente para jugarse en inglés. Sin embargo, aquí puedes seleccionar versiones localizadas del juego. Recuerda que estas localizaciones son interpretaciones de la historia original y contendrán sus propias particularidades y decisiones para funcionar correctamente en otros idiomas. Solo la interfaz y los diálogos se ven afectados. ¡Muchísimas gracias a todas y cada una de las personas que trabajaron en estas localizaciones!
+Setting_Language_Info,"El juego se escribió y diseñó originalmente para jugarse en inglés. Sin embargo, aquí puedes seleccionar versiones localizadas del juego. Recuerda que estas localizaciones son interpretaciones de la historia original y tendrán sus propias peculiaridades y decisiones para funcionar correctamente en estos otros idiomas. Solo afecta a la interfaz y a los diálogos. ¡Muchísimas gracias a todas y cada una de las personas que han trabajado en estas localizaciones!
 
-<i>El inglés fue escrito por Christoffer Bodegård.</i>"
+<i>El original en inglés es obra de Christoffer Bodegård.</i>"
 Settings_TwitchIntegration_Title,Integración con Twitch
-Settings_TwitchIntegration_Info,Activa esto y luego conéctate a tu cuenta de Twitch. ¡Esto te permite disfrutar de la increíble opción de que la gente vote qué deberías elegir a continuación en los diálogos! Aunque nunca se te obligará a elegir lo que ellos voten. ¿No es maravillosa la democracia?
-Settings_VoiceOverMode_Title,Modo de voz en off
-Settings_VoiceOverMode_Info,"Todo con voz: Todas las líneas son leídas por actores de voz.
+Settings_TwitchIntegration_Info,Activa esta opción y luego conéctate a tu cuenta de Twitch. ¡Así podrás disfrutar de la increíble posibilidad de que la gente vote qué deberías elegir a continuación en los diálogos! Aunque nunca estarás obligado a escoger lo que voten. ¿A que la democracia es maravillosa?
+Settings_VoiceOverMode_Title,Modo de voces
+Settings_VoiceOverMode_Info,"Todo con voz: Todos los textos son leídos por actores de doblaje.
 Introducciones con voz: Solo la primera parte de cada diálogo tiene voz.
-Personajes con voz: Todas las campanadas permanecen en silencio.
-Campanadas con voz: Todos los personajes permanecen en silencio.
-Gruñidos (Clásico): Los personajes hacen un ruido al iniciar diálogos. Como en los viejos tiempos.
-Nada con voz: Dulce silencio."
-Settings_DmWantsToKillMe_Title,El-DM-quiere-matarme
+Personajes con voz: Todas las Campanillas permanecen en silencio.
+Campanillas con voz: Todos los Personajes permanecen en silencio.
+Gruñidos (clásico): Los personajes emiten un sonido al iniciar un diálogo. Como en los viejos tiempos.
+Sin voces: Dulce silencio."
+Settings_DmWantsToKillMe_Title,El-DM-Quiere-Matarme
 Settings_DmWantsToKillMe_Info,"Si activas este modo, se aplicarán los siguientes cambios:
-- El DM trucará todos los dados de daño para que sean más altos.
+- El DM amañará todos los dados de daño para que salgan más altos.
 - Si recibes un daño superior a tus PV actuales + tus PV máximos, mueres al instante.
-- El DM trucará todas tus tiradas de dados para que sean un poco más mediocres.
-- Las pociones que aumentan características solo durarán hasta tu próximo descanso largo.
-- Las pruebas de dados bloqueadas ya no se restablecerán con descansos cortos, solo con descansos largos.
-- La CD de todas las tiradas aumentará según tu bonificador de competencia (vamos, 2 o 3 puntos).
-- Cada vez que consigas dinero, te aplicarán un impuesto esotérico del 50%.
-- Toda la experiencia se reduce un 25%.
-- Tendrás la ominosa sensación de que el DM posiblemente —<i>en potencia</i>— sea un auténtico cabrón. Te ganarás un enorme <color=red>respeto</color> si consigues pasártelo."
-Settings_NoSavescumming_Title,Sin recarga de guardado
-Settings_NoSavescumming_Info,"Si activas este modo, todas tus tiradas de dados estarán predeterminadas. Esto significa que tendrás que fallar una tirada antes de poder obtener un nuevo resultado, y recargar una partida guardada no te servirá de nada. Por supuesto, también puedes desactivarlo cuando quieras. Y también puedes simplemente optar por no abusar del guardado rápido. No es que tenga nada en contra de recargar partida, ¡juega como te dé la gana! ¡No soy pasivo-agresivo! ¡Deja de mirarme así!"
+- El DM amañará todas tus tiradas de dados para que salgan un poco más de mierda.
+- Las pociones que aumentan atributos solo durarán hasta tu próximo descanso largo.
+- Las pruebas de dados bloqueadas ya no se restablecerán con los descansos cortos, solo con los largos.
+- La CD de todas las tiradas aumentará en tu competencia. Que viene a ser 2 o 3.
+- Cada vez que consigas dinero, se te aplicará un impuesto esotérico del 50%.
+- Toda la XP se reduce un 25%.
+- Tendrás el ominoso presentimiento de que el DM posiblemente (<i>potencialmente</i>) sea un cabrón malvado. Está claro que te ganarás mucho <color=red>respeto</color> si lo superas."
+Settings_NoSavescumming_Title,Sin recargar tiradas
+Settings_NoSavescumming_Info,"Si activas este modo, todas tus tiradas de dados estarán predeterminadas. Esto significa que tendrás que fallar una tirada antes de poder obtener un resultado nuevo, y recargar una partida no te servirá de nada. También puedes desactivarlo cuando quieras, claro. Y también puedes, simplemente, no recargar para repetir tiradas. No es que tenga nada en contra de hacerlo, ¡juega como quieras! ¡No soy pasivo-agresivo! ¡Deja de mirarme así!"
 Settings_BalancedDice_Title,Dados equilibrados
-Settings_BalancedDice_Info,Este modo reduce las probabilidades de sacar varios 1 naturales y 20 naturales seguidos.
+Settings_BalancedDice_Info,Este modo reduce la probabilidad de que saques varios 1 naturales o 20 naturales seguidos.
 Settings_NoStressMode_Title,Modo sin estrés
-Settings_NoStressMode_Info,"En Esoteric Ebb, el tiempo está medido para que puedas hacer todo lo necesario antes del día de las elecciones. Sin embargo, hay algunas misiones y eventos que solo se pueden completar en días y franjas horarias específicas. Si activas este modo, el tiempo avanzará un poco más despacio. Por si eres el tipo de jugador que se agobia con el reloj."
+Settings_NoStressMode_Info,"En Esoteric Ebb, el tiempo está equilibrado para que puedas hacer todo lo que necesitas antes del día de las elecciones. Sin embargo, hay algunas misiones y eventos que solo pueden completarse en días y franjas horarias concretos. Si activas este modo, el tiempo pasará un poco más despacio. Por si eres de los jugadores a los que el reloj les estresa."
 Settings_NoAnimations_Title,Texto instantáneo
 Settings_NoAnimations_Info,Elimina todas las animaciones y el desplazamiento automático de la interfaz de diálogo.
 Settings_Limit_Unlimited,Ilimitado
 Settings_QuickSaveLimit_Title,Límite de guardados rápidos
-Settings_QuickSaveLimit_Info,Establece un límite de cuántos guardados rápidos puedes conservar. Se crean con la tecla F5. Carga rápida con F9.
+Settings_QuickSaveLimit_Info,Establece cuántos guardados rápidos puedes conservar. Se crean con la tecla F5. Carga rápida con F9.
 Settings_AutoSaveLimit_Title,Límite de autoguardados
-Settings_AutoSaveLimit_Info,"Establece un límite de cuántos autoguardados puedes conservar. Se crean cada vez que sales de un diálogo o entras en una nueva zona.
+Settings_AutoSaveLimit_Info,"Establece cuántos autoguardados puedes conservar. Se crean cada vez que sales de un diálogo o entras en una zona nueva.
 "
 Settings_Lightmode_Title,Modo claro
-Settings_Lightmode_Info,Activa esto para invertir el color de la interfaz de diálogo si prefieres fondo claro y texto oscuro.
+Settings_Lightmode_Info,"Actívalo para invertir el color de la interfaz de diálogo, si prefieres un fondo claro y texto oscuro."
 Settings_UISize_Title,Tamaño de la interfaz
-Settings_UISize_Info,Ajústalo a grande o enorme si tienes dificultades para leer el texto pequeño de la interfaz.
+Settings_UISize_Info,Selecciona Grande o Enorme si te cuesta leer el texto pequeño de la interfaz.
 Settings_ColorblindMode_Title,Modo daltónico
-Settings_ColorblindMode_Info,Etiquetas: Añade el nombre de las puntuaciones de característica en textos que normalmente solo se distinguen por colores.
+Settings_ColorblindMode_Info,Etiquetas: Añade el nombre de las puntuaciones de habilidad en textos normalmente identificados solo por colores. 
 Settings_Quality_Title,Calidad
-Settings_Quality_Info,"Bajo: Sombras de baja calidad.
-Alto: Sombras de alta calidad."
+Settings_Quality_Info,"Baja: Sombras de baja calidad.
+Alta: Sombras de alta calidad."
 Settings_DisplayMode_Title,Modo de pantalla
-Settings_DisplayMode_Info,"Selecciona modo ventana, pantalla completa o ventana sin bordes."
+Settings_DisplayMode_Info,"Selecciona ventana, pantalla completa o pantalla completa en ventana."
 Settings_Resolutions_Title,Resolución
 Settings_Resolutions_Info,Selecciona una resolución según tu monitor.
 Settings_RefreshRate_Title,Frecuencia de Actualización
 Settings_RefreshRate_Info,Selecciona una frecuencia de actualización.
 Settings_AudioInBackground_Title,Audio en segundo plano
-Settings_AudioInBackground_Info,Elige si deseas seguir escuchando el sonido del juego al minimizar o cambiar de ventana.
+Settings_AudioInBackground_Info,"Si cambias de ventana y tal, elige si quieres seguir oyendo el audio o no, y tal."
 Settings_MasterVolumeSlider_Title,Volumen general
-Settings_MasterVolumeSlider_Info,Controla el volumen de todo el sonido del juego.
+Settings_MasterVolumeSlider_Info,Controla el nivel de salida de todo el sonido del juego.
 Settings_MusicVolumeSlider_Title,Volumen de música
-Settings_MusicVolumeSlider_Info,Controla el volumen de toda la música del juego.
+Settings_MusicVolumeSlider_Info,Controla el nivel de salida de toda la música del juego.
 Settings_AmbientVolumeSlider_Title,Volumen ambiental
-Settings_AmbientVolumeSlider_Info,Controla el volumen de los sonidos ambientales universales.
+Settings_AmbientVolumeSlider_Info,Controla el nivel de salida de los sonidos de fondo universales.
 Settings_EnvironmentVolumeSlider_Title,Volumen del mundo
-Settings_EnvironmentVolumeSlider_Info,Controla el volumen de los sonidos específicos de cada zona.
+Settings_EnvironmentVolumeSlider_Info,Controla el nivel de salida de los sonidos específicos de cada lugar.
 Settings_VoiceVolumeSlider_Title,Volumen de voces
-Settings_VoiceVolumeSlider_Info,Controla el volumen de las voces del juego.
+Settings_VoiceVolumeSlider_Info,Controla el nivel de salida de las voces del juego.
 Settings_UIVolumeSlider_Title,Volumen de interfaz
-Settings_UIVolumeSlider_Info,"Controla el volumen de los sonidos de botones, inventario y otros elementos de la interfaz."
-Keybind_ConfirmDelete,¿Eliminar esta asignación de tecla?
+Settings_UIVolumeSlider_Info,"Controla el nivel de salida de los sonidos de botones, inventario y demás elementos de la interfaz."
+Keybind_ConfirmDelete,¿Quitar esta asignación?
 Keybind_DuplicateWarning,Ya está asignada a otra acción.
-Settings_Keybinding_Title,Asignación de teclas
+Settings_Keybinding_Title,Controles
 Settings_Keybinding_Action,Acción
 Settings_Keybinding_Primary,Principal
-Settings_Keybinding_Alternate,Secundaria
+Settings_Keybinding_Alternate,Alternativa
 Settings_Keybinding_Controller,Mando
-Settings_ResetKeybindings_Title,Restablecer teclas
-KeybindInfo_Primary,Selecciona una entrada para la tecla Principal.
-KeybindInfo_Alternate,Selecciona una entrada para la tecla Secundaria.
-KeybindInfo_Controller,Selecciona una entrada para el Mando.
+Settings_ResetKeybindings_Title,Restablecer controles
+KeybindInfo_Primary,Selecciona una entrada para Principal.
+KeybindInfo_Alternate,Selecciona una entrada para Alternativa.
+KeybindInfo_Controller,Selecciona una entrada para Mando.
 Keybind_Move,Movimiento
-Keybind_Move_Up,Moverse hacia arriba
-Keybind_Move_Down,Moverse hacia abajo
+Keybind_Move_Up,Moverse arriba
+Keybind_Move_Down,Moverse abajo
 Keybind_Move_Left,Moverse a la izquierda
 Keybind_Move_Right,Moverse a la derecha
 Keybind_Choose,Elegir
@@ -133,19 +133,19 @@ Keybind_Running,Correr
 Keybind_Highlight,Resaltar
 Keybind_Start,Inicio
 Keybind_Select,Hoja
-Keybind_LeftShoulder,Botón superior izquierdo (LB)
-Keybind_LeftTrigger,Gatillo izquierdo (LT)
-Keybind_RightShoulder,Botón superior derecho (RB)
-Keybind_RightTrigger,Gatillo derecho (RT)
-Keybind_CycleLanguageRight,Siguiente idioma
+Keybind_LeftShoulder,Botón superior izquierdo
+Keybind_LeftTrigger,Gatillo izquierdo
+Keybind_RightShoulder,Botón superior derecho
+Keybind_RightTrigger,Gatillo derecho
+Keybind_CycleLanguageRight,Idioma siguiente
 Keybind_CycleLanguageLeft,Idioma anterior
-Keybind_CycleFontRight,Siguiente fuente
+Keybind_CycleFontRight,Fuente siguiente
 Keybind_CycleFontLeft,Fuente anterior
 Keybind_ToggleInventory,Abrir/cerrar inventario
 Keybind_ToggleJournal,Abrir/cerrar diario
 Keybind_ToggleIdea,Abrir/cerrar ideas
-Keybind_ToggleSpellbook,Abrir/cerrar libro de conjuros
-Keybind_ToggleSheet,Abrir/cerrar hoja de personaje
+Keybind_ToggleSpellbook,Abrir/cerrar libro de hechizos
+Keybind_ToggleSheet,Abrir/cerrar hoja
 Keybind_QuickSave,Guardado rápido
 Keybind_QuickLoad,Carga rápida
 Keybind_Enter,Entrar
@@ -161,33 +161,33 @@ Keybind_DialogChoice8,Opción de diálogo 8
 Keybind_DialogChoice9,Opción de diálogo 9
 Keybind_DialogChoice10,Opción de diálogo 10
 Settings_ResetSettings_Title,Restablecer ajustes
-Settings_ResetSettings_Info,Restablecer a los ajustes predeterminados.
+Settings_ResetSettings_Info,Restablece los ajustes predeterminados.
 Settings_Category_Game,Juego
-Settings_Category_Text,Texto.
+Settings_Category_Text,Texto
 Settings_Category_Visuals,Visuales
 Settings_Category_Audio,Audio
 Settings_Category_Other,Otros
 Settings_DialogTextSize_Title,Tamaño del texto de diálogo
 Settings_DialogFonts_Title,Fuentes de diálogo
-Settings_ResetKeybindingsPopup_Header,"¿Restablecer asignaciones de teclas?
+Settings_ResetKeybindingsPopup_Header,"¿Restablecer controles?
 "
 Settings_ResetPopup_Header,¿Restablecer ajustes?
-Settings_Examples_TinyText,¿Cómo demonios vas a leer un texto tan DIMINUTO?
+Settings_Examples_TinyText,¿Cómo puedes leer un texto tan DIMINUTO?
 Settings_Examples_OstDialog,"Meneando sus pequeñas patas garradas, el kobold sigue cada uno de tus movimientos con unos fríos e imperturbables ojos amarillos."
-Settings_Examples_RecommendedTextSize,"""Cuando juego a Ebb, uso tamaño de texto 24. Pero sugiero elegir el que te resulte más cómodo."""
+Settings_Examples_RecommendedTextSize,"""Cuando juego a Ebb, uso el tamaño de texto 24. Pero te sugiero que elijas el que te resulte más cómodo."""
 Settings_Examples_RecFont_Question,"""¿Qué fuente debería elegir?"""
-Settings_Examples_RecFont_Info,"""<i>Averia Serif</i> es la fuente recomendada. Puedes alternar las fuentes durante el juego pulsando <b>N o M</b> en el teclado, o pulsando el <b>stick izquierdo/derecho</b> en un mando."""
+Settings_Examples_RecFont_Info,"""<i>Averia Serif</i> es la fuente recomendada. Puedes cambiar de fuente durante la partida pulsando <b>N o M</b> en el teclado, o pulsando el <b>stick izquierdo/derecho</b> en un mando."""
 Settings_Examples_RecFont_Choice1,"""No me digas lo que tengo que hacer."""
-Settings_Examples_RecFont_Choice2,"""Jugaré con tamaño de letra 36 y la cara a unos 7 centímetros de la pantalla."""
-Settings_Examples_RecFont_Choice3,"""Averia me parece bien, supongo."""
+Settings_Examples_RecFont_Choice2,"""Jugaré con la fuente a tamaño 36 y con la cara a unos 8 centímetros de la pantalla."""
+Settings_Examples_RecFont_Choice3,"""Supongo que Averia está bien."""
 Settings_Examples_RecFont_Choice4,"""Okay."" (Marcharse.)"
 Settings_RefreshRate_Unlimited,ILIMITADA
-Settings_RefreshRate_VSync,SINCRONIZACIÓN VERTICAL
+Settings_RefreshRate_VSync,VSYNC
 Settings_VoiceOverMode_Option1,Todo con voz
 Settings_VoiceOverMode_Option2,Introducciones con voz
 Settings_VoiceOverMode_Option3,Personajes con voz
-Settings_VoiceOverMode_Option4,Campanadas con voz
-Settings_VoiceOverMode_Option5,Gruñidos (Clásico)
+Settings_VoiceOverMode_Option4,Campanillas con voz
+Settings_VoiceOverMode_Option5,Gruñidos (clásico)
 Settings_VoiceOverMode_Option6,Sin voces
 Settings_FontSize_Option1,Normal
 Settings_FontSize_Option2,Grande
@@ -206,7 +206,7 @@ Menu_Button_Options,Opciones
 Menu_Button_Credits,Créditos
 Menu_Button_Exit,Salir
 Menu_Button_PressAnyButton,Pulsa Cualquier Botón
-Menu_Button_Resume,Reanudar
+Menu_Button_Resume,Seguir
 Menu_Button_QuitToMenu,Salir al Menú
 Menu_Header_SessionNotes,Notas de sesión
 Menu_Button_Continue,Continuar
@@ -225,7 +225,7 @@ Menu_PreparingSpells_Finish,Finalizar
 Menu_PreparingSpells_Prepared,Hechizos Preparados
 Menu_PreparingSpells_Difficulty,Dificultad del Hechizo
 Menu_PreparingSpells_Collected,Hechizos recopilados
-Menu_PreparingSpells_ToPrepare,Conjuros por preparar: {0}
+Menu_PreparingSpells_ToPrepare,Hechizos a preparar: {0}
 Menu_PcInfo_Level_Short,Nv
 Menu_PcInfo_Stats_Title,Estadísticas
 Menu_PCInfo_Feats_Title,Dotes
@@ -248,13 +248,13 @@ Menu_NewSaveFile,Crear un nuevo archivo de guardado...
 Menu_SaveConfirmation_AltText,Nombre del archivo guardado
 Menu_SaveFile_Completed,Partida guardada
 Menu_OverwriteConfirmation,¿Sobrescribir archivo?
-Menu_DeleteConfirmation,¿Eliminar archivo de guardado?
+Menu_DeleteConfirmation,¿Eliminar archivo guardado?
 Journal_Empty,[Este diario está vacío.]
 Loading_AnyKey,Pulsa Cualquier Tecla para Continuar
 Loading_Title_DiceChecks,Pruebas de dados
-Loading_Desc_DiceChecks,"Tira un d20. Si obtienes un resultado igual o superior a la CD (Clase de Dificultad), tienes éxito.
+Loading_Desc_DiceChecks,"Tira un d20. Si sacas un resultado igual o superior a la CD (Clase de Dificultad), lo consigues.
 
-A menudo, el fracaso puede ser más interesante que el éxito. No le temas al dado."
+Fallar suele ser más interesante que tener éxito. No le temas al dado."
 Loading_Title_LockedChecks,Pruebas Bloqueadas
 Loading_Desc_LockedChecks,"Algunas pruebas de dados pueden intentarse varias veces, pero solo puedes intentarlas una vez por descanso largo o corto.
 
@@ -270,11 +270,11 @@ Por debajo de 5, implica una incapacidad total para realizar tareas básicas. Ll
 
 Sin embargo, los modificadores derivados de tu equipo no cuentan para estas capacidades. Las implicaciones de eso te las puedes imaginar."
 Loading_Title_Chimes,Campanillas
-Loading_Desc_Chimes,"Tus puntuaciones de característica te hablan durante los diálogos. Se llaman Campanadas.
+Loading_Desc_Chimes,"Tus puntuaciones de habilidad te hablan durante los diálogos. Se llaman Campanillas.
 
-Las Campanadas con requisitos de CD solo aparecerán si tu puntuación de característica es igual o superior a la CD.
+Las Campanillas con requisitos de CD solo se mostrarán si tu Puntuación de Atributo es igual o superior a la CD.
 
-Las Campanadas con requisito de CF aparecerán si es inferior."
+Las Campanillas con requisito de PM se mostrarán si es inferior."
 Loading_Title_AbilityScoreMod,Modificadores de Puntuación de Atributo
 Loading_Desc_AbilityScoreMod,"Cuando tiras los dados, siempre añades un modificador basado en tus puntuaciones de habilidad."
 Loading_Title_DifficultyClass,Clases de dificultad
@@ -282,15 +282,15 @@ Loading_Desc_DifficultyClass,Clases de dificultad habituales
 Loading_Title_DialogChoices,Opciones de diálogo
 Loading_Desc_DialogChoices,"Hay tres tipos de opciones de diálogo.
 <color=#DA5B2A>
-1. «Opciones habladas.»
+1. ""Opciones habladas.""
 
 2. Pensamientos internos.
 
-3. (Acciones realizadas.)</color>
-
+3. (Acciones realizadas.)
+</color>
 Algunas opciones combinan algunas o todas estas formas."
 Loading_Title_HiddenDialogChoices,Opciones de Diálogo Ocultas
-Loading_Desc_HiddenDialogChoices,Algunas opciones de diálogo están ocultas si no cumples los requisitos. Pero no te preocupes: en EBB no se espera que tengas acceso a todos los caminos de una sola vez.
+Loading_Desc_HiddenDialogChoices,Algunas opciones de diálogo están ocultas si no cumples los requisitos. Pero no te preocupes. En EBB nunca se supone que tengas acceso a todos los caminos de una sola vez.
 Loading_Title_SpellCasting,Lanzamiento de hechizos
 Loading_Desc_SpellCasting,"Como canal del poder divino, puedes lanzar hechizos de clérigo.
 
@@ -298,7 +298,7 @@ Los hechizos te permiten curar, defenderte, resolver misiones y desbloquear rama
 
 Algunos hechizos pueden tener consecuencias. Algunos requieren tiradas de dados. Usar hechizos es una parte integral para tener éxito en tu misión."
 Loading_Title_SituationalSpells,Hechizos situacionales
-Loading_Desc_SituationalSpells,"Algunos hechizos solo pueden lanzarse en ciertas situaciones. Cuando uno de estos hechizos situacionales esté disponible, pueden ofrecer caminos alternativos poderosos, y a veces arriesgados."
+Loading_Desc_SituationalSpells,"Algunos hechizos solo pueden lanzarse en ciertas situaciones. Cuando tengas hechizos situacionales disponibles, pueden ofrecerte caminos alternativos poderosos, y a veces arriesgados."
 Loading_Title_SpellConcentration,Concentración de hechizo
 Loading_Desc_SpellConcentration,"Algunos hechizos requieren que mantengas la concentración. Solo puedes concentrarte en un hechizo a la vez.
 
@@ -336,10 +336,11 @@ Si sacas 10 o más, tienes éxito. Si sacas menos de 10, fallas.
 
 Con tres éxitos vuelves a la vida con 1 punto de vida y con 1 nivel adicional de agotamiento.
 
-Con tres fallos mueres."
+Con tres fallos mueres.
+"
 Loading_Title_LevelUp,Subir de nivel
 Loading_Desc_LevelUp_Above,"Al alcanzar ciertos umbrales de experiencia, puedes subir de nivel. Al subir de nivel obtienes:"
-Loading_Desc_LevelUp_Below,Cada dos niveles también obtienes 1 carga adicional de canalizar divinidad.
+Loading_Desc_LevelUp_Below,Cada dos niveles obtienes también 1 carga adicional de canalizar divinidad.
 Loading_Desc_LevelUp_Gain_1,1 mejora de Puntuación de Atributo
 Loading_Desc_LevelUp_Gain_2,"Puntos de vida aumentados, según tu modificador de Constitución"
 Loading_Desc_LevelUp_Gain_3,Mayor cantidad de ranuras de hechizo.
@@ -383,9 +384,9 @@ Loading_Desc_Feats,"Completar una misión principal desbloquea una dote. Las dec
 
 Puedes tener 4 dotes activadas al mismo tiempo. Puedes cambiar tus dotes en cualquier momento."
 Loading_Title_Journal,Diario
-Loading_Desc_Journal,"Puedes consultar un mapa (esbozado por el clérigo) en tu diario.
+Loading_Desc_Journal,"Puedes ver un mapa, dibujado por el clérigo, en tu diario.
 
-Aquí también encontrarás la lista de entradas del Glosario que hayas ido recopilando a lo largo del viaje al hacer clic en los enlaces de los diálogos."
+Aquí también encontrarás una lista de las Entradas del glosario que has ido reuniendo a lo largo de tu viaje al hacer clic en esos enlaces de los diálogos."
 Loading_Title_Exhaustion,Agotamiento
 Loading_Desc_Exhaustion,"Si superas una tirada de salvación contra la muerte, ganas un nivel de agotamiento.
 
@@ -397,15 +398,15 @@ Loading_Desc_Pickpocket,"Algunos objetos están vigilados. Para saquearlos debes
 
 Si fallas, pueden pillarte. Si eso ocurre, prepárate para dar explicaciones. No va a ser agradable."
 Loading_AbilityScore_Mod,MOD
-Loading_AbilityScore_Short,PC
+Loading_AbilityScore_Short,PA
 Intro_Message_1,Cinco días para las primeras elecciones de la historia.
 Intro_Message_2,"Una explosión estalla en el corazón de la ciudad.
 Nadie quiere encargarse. Así que te mandan a <i>ti</i>."
-Intro_Message_Comment_1,El clérigo MÁS IDIOTA que puedas imaginar.
+Intro_Message_Comment_1,El clérigo MÁS IDIOTA que puedas imaginar. 
 Intro_Message_Comment_2,Puro músculo — justo lo que esta ciudad necesita.
 Intro_Message_3,Completa tus misiones en cualquier orden.
 Intro_Message_3.1,No tengas miedo de tomar decisiones interesantes.
-Intro_Message_3.2,Y recuerda escuchar <color=#8C5D28>a tu estómago.</color>
+Intro_Message_3.2,Y recuerda escuchar a <color=#8C5D28>tus tripas.</color>
 Intro_Message_4,La campaña os llevará del nivel 1 al 6. Jugaremos entre 5 y 8 sesiones.
 Intro_Message_5,"Ha sido todo un proceso reunir esto.
 Espero que lo disfrutes.
@@ -414,4 +415,4 @@ Intro_Message_Comment_Finish,(Y recuerda guardar a menudo. Literalmente no tiene
 SpellTutorial,"<b>Preparar hechizos</b>. A la derecha puedes ver la lista de todos tus hechizos disponibles. Para lanzar hechizos, primero debes prepararlos acercándote a los altares, que están repartidos por la ciudad. Por cada hechizo que quieras preparar, rellena su ranura vacía a la derecha. Solo puedes preparar un hechizo si tienes disponible una ranura de hechizo del nivel correspondiente.
 
 <b>Ranuras de hechizo</b>. En la parte inferior izquierda puedes ver tus ranuras de hechizo actuales. Cada círculo representa una ranura que puedes gastar para lanzar un hechizo. Solo puedes lanzar hechizos cuando existe una ocasión para ello. Cuando un hechizo se puede lanzar en una situación concreta de un diálogo, el botón de ese hechizo se iluminará. Los botones de hechizo aparecen junto a tus ranuras de hechizo una vez que hayas terminado de preparar tus hechizos."
-DicePart_vs,vs.
+DicePart_vs,vs

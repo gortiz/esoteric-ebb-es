@@ -21,7 +21,7 @@ ItemDesc_11,"Una manzana cultivada en Tolstad. Los colores ondulan sobre su supe
 
 +1 PV"
 ItemDesc_12,"
-Este tarro de cristal, de unos 7 centímetros de diámetro, contiene unas cuantas dosis de una mezcla espesa que huele ligeramente a aloe. El tarro y su contenido pesan un cuarto de kilo. Como acción, se puede ingerir o aplicar una dosis del ungüento sobre la piel.
+Este tarro de cristal, de 7,5 centímetros de diámetro, contiene un puñado de dosis de una mezcla espesa que huele ligeramente a aloe. El tarro y su contenido pesan 250 gramos. Como acción, se puede ingerir una dosis del ungüento o aplicarla sobre la piel.
 
 +10 PV"
 ItemDesc_13,"Un pan tradicional norvikiano horneado. Es famoso en toda la Costa, o si no lo es, debería serlo.
@@ -30,7 +30,7 @@ ItemDesc_13,"Un pan tradicional norvikiano horneado. Es famoso en toda la Costa,
 ItemDesc_14,"Popular en Los Cañaverales. Un revoltijo reluciente, listo para poner tus reflejos a punto.
 
 Otorga un aumento menor de Destreza durante una semana."
-ItemDesc_15,"Una poción de curación estándar. La etiqueta dice: <i>HEXBREW INKORPORATION, 6 PW</i>.
+ItemDesc_15,"Una poción de curación estándar. La etiqueta dice: <i>HEXBREW INKORPORATION, 6 PE</i>.
 
 +2d4+2 PV"
 ItemDesc_16,"Una poción de curación suprema. Vibra en tu mano, pero por lo demás tiene más o menos el aspecto de una poción de curación normal. La etiqueta dice: <i>PARA LOS SERES MÁS FUERTES</i>.
@@ -54,7 +54,7 @@ Otorga un aumento menor de Fuerza durante una semana."
 ItemDesc_22,"Una bebida refrescante, bendecida por la divinidad, ¿por qué si no ardería tan bien?
 
 Otorga un aumento menor de Constitución durante una semana."
-ItemDesc_23,"El yelmo oxidado de un soldado de la Era del Declive. En aquella época, cada combatiente llevaba objetos mágicos de los pies a la cabeza."
+ItemDesc_23,"El yelmo oxidado de un soldado de la Era del Ocaso. En aquella época, cada combatiente llevaba objetos mágicos de los pies a la cabeza."
 ItemDesc_24,El yelmo de un paladín de la Era Arcana. Fabricado en serie para las legiones durante la Guerra Costera. Tiene un aspecto increíblemente chulo.
 ItemDesc_25,"Arrebatado a un no-muerto en la Ciudad de Abajo. Este yelmo lo llevaban en los primeros días de Norvik aquellos poderosos clérigos lanzadores de hechizos que sirvieron a Urth en su reconquista. Incluso conserva algunas runas esotéricas brillantes en el interior:
 
@@ -68,7 +68,7 @@ ItemDesc_29,Un puchero. Huele a incienso.
 ItemDesc_30,"Un yelmo que ofrece una combinación equilibrada de defensa y movilidad. Muy utilizado por las tropas de proyectiles en la Guerra Costera, sigue siendo un elemento básico en cualquier división de arqueros a lo largo de la Costa. Principalmente por los cientos de miles de Salletes libres de óxido esotérico que quedaron en depósitos tras la guerra.
 
 Espera, ¿se llama Salett o Sallet? ¿O es <i>Salet</i>? Esos Diminorianos nunca supieron ordenar su lengua."
-ItemDesc_31,"Una piedra preciosa roja. Es muy bonita, y probablemente muy cara. Cuando todo este asunto de las elecciones haya terminado, podrías venderla en el mercado negro o entregarla en la Torre a cambio de una recompensa. Ninguna de las dos opciones te va a hacer rico, pero quizás te reporte una fracción de fortuna."
+ItemDesc_31,"Una gema púrpura. Es muy bonita y probablemente muy cara. Una vez que todo este asunto electoral haya terminado, podrías venderla en el mercado negro o entregarla en la Torre a cambio de una recompensa. Ninguna de las dos opciones te haría rico, pero quizás sí una fracción de una fortuna."
 ItemDesc_32,"Un amuleto siniestro. Representa un puño que aprieta una piedra negra. ¿O una perla? No. Es oscuridad pura. No lo toques.
 
 Sostenerlo te produce una sensación inquietante. Obvio."
@@ -82,7 +82,7 @@ ItemDesc_36,"La Baraja de las Muchas Cosas. Has escuchado mil relatos sobre este
 Las cartas están guardadas en un fino estuche de zinc. Sostenerlo te provoca una abrumadora sensación de terror."
 ItemDesc_37,"Un cubo gelatinoso translúcido y bastante consistente. Antes se vendían como juguetes o mascotas. Hoy son ilegales. Probablemente porque técnicamente todavía pueden disolver carne humana, aunque muy, muy despacio.
 
-Este parece muy contento de quedarse en tu mano."
+Este está muy contento de quedarse en tu mano."
 ItemDesc_38,"Una gema verde. Es muy bonita y probablemente muy cara. Cuando todo este asunto electoral haya terminado, podrías venderla en el mercado negro o entregarla en la Torre a cambio de una recompensa. Ninguna de las dos opciones te haría rico, pero quizás sí una fracción de una fortuna.
 
 (Además, tienes la sensación de que esta en concreto alberga cierto potencial esotérico...)"
@@ -96,7 +96,7 @@ ItemDesc_43,Un amuleto moldeado en oro puro. Un tesoro invaluable de la Era Divi
 ItemDesc_44,"Un cuenco de piedra desportillado. Contiene varias capas de incienso antiguo. Si lo llevas encima, genera una quema pasiva de incienso.
 
 También hace que huelas un poco raro, claro. Y el humo es muy malo para los pulmones. Pero al menos no crea adicción."
-ItemDesc_45,"Una piedra preciosa roja. Es muy bonita, y probablemente muy cara. Cuando todo este asunto de las elecciones haya terminado, podrías venderla en el mercado negro o entregarla en la Torre a cambio de una recompensa. Ninguna de las dos opciones te va a hacer rico, pero quizás te reporte una fracción de fortuna."
+ItemDesc_45,"Una piedra preciosa roja. Es muy bonita, y probablemente muy cara. Cuando todo este asunto de las elecciones haya terminado, podrías venderla en el mercado negro o entregarla en la Torre a cambio de una recompensa. Ninguna de las dos opciones te va a hacer rico, pero ¿quizás una fracción de fortuna?"
 ItemDesc_46,"Un símbolo de Illym, que solo portan quienes están vinculados a su diosa. Emana un leve aura mágica.
 
 Aunque también está medio derretido. Los objetos mágicos no se rompen con tanta facilidad. Interesante."
@@ -113,18 +113,19 @@ ItemDesc_51,"Un anillo dorado cubierto de escamas ornamentadas. En su coronilla 
 Te otorga la Constitución de un <i>Dragón</i>."
 ItemDesc_52,"Un anillo compacto, forjado en plata antigua, que hormiguea con poder esotérico. En el interior de su corona oblonga puedes sentir —lo sabes— que hay un pergamino oculto que quedará inscrito con cualquier hechizo que almacene este anillo.
 
-El anillo tiene 5 cargas. Mientras esté equipado, puedes gastar cargas para lanzar hechizos si no tienes ranuras de hechizo disponibles. La cantidad de cargas necesaria es proporcional al nivel del hechizo. El anillo recupera 1d4 cargas en cada descanso. No tienes ni idea de cuántas cargas tiene el anillo en ningún momento. Muy confuso."
+El anillo tiene 5 cargas. Mientras esté equipado, puedes gastar cargas para lanzar hechizos si no tienes ranuras de hechizo disponibles. La cantidad de cargas necesaria es proporcional al nivel del hechizo. El anillo recupera 1d4 cargas en cada descanso. No tienes ni idea de cuántas cargas tiene el anillo en ningún momento. Muy confuso. "
 ItemDesc_53,"Un anillo de poder legendario, ahora reducido a una cáscara vacía. Y aun así, el hormigueo permanece.
 
 A estas alturas es, sobre todo, un accesorio muy atractivo."
-ItemDesc_54,"El coste y el requisito de ranura de hechizo de «Envío» ha dado lugar a muchas versiones alternativas capaces de enviar mensajes a corta distancia. Durante la Guerra Costera, las fuerzas Arcanistas solían ir equipadas con esta llamada «Piedra», una roca capaz de lanzar Envío a cualquier objetivo familiar en un radio de un kilómetro."
+ItemDesc_54,"El coste y el requisito de ranura de hechizo de 'Envío' han dado lugar a muchas versiones alternativas capaces de enviar mensajes a corta distancia. Durante la Guerra Costera, las fuerzas Arcanistas solían ir equipadas con esta llamada 'Piedra', una roca capaz de lanzar Envío a cualquier objetivo familiar en un radio de un kilómetro.
+"
 ItemDesc_55,"Un cubo gelatinoso translúcido y bastante consistente. Antes se vendían como juguetes o mascotas. Hoy son ilegales. Probablemente porque técnicamente todavía pueden disolver carne humana, aunque muy, muy despacio.
 
-Este parece ser bastante moldeable. Suave. Un poco arrugado."
+Este parece bastante moldeable. Blando. Un poco arrugado."
 ItemDesc_56,"Un pergamino de hechizo para un hechizo que no necesitas en absoluto para esta aventura en particular. Tiene buena pinta, eso sí."
-ItemDesc_57,"Un anillo compacto que hormiguea con poder esotérico. Es antiguo, hecho completamente de latón, y dentro de la cubierta superior puedes sentir —<i>sabes</i>— que hay un diminuto pergamino. Sin embargo, ese pergamino se agotó hace mucho tiempo en algún hechizo divino. ¿Cómo lo sabes? De nuevo: puedes <i>sentirlo</i>.
+ItemDesc_57,"Un anillo compacto vibra con un poder esotérico. Es antiguo, hecho enteramente de latón, y en el interior de la concha superior puedes sentir —<i>sabes</i>— que hay un pequeño pergamino. Sin embargo, ese pergamino lleva mucho tiempo gastado en algún hechizo divino. ¿Cómo lo sabes? De nuevo: puedes <i>sentirlo</i>.
 
-Su uso original se perdió hace tiempo. Pero tenerlo cerca parece... bueno. Quizás su anterior dueño era un buen hombre, si lo dejó atrás en el Templo de Urth."
+Su uso original se perdió hace mucho. Pero conservarlo parece... bien. Quizás su anterior propietario era un buen hombre, si lo dejó atrás en el Templo de Urth."
 ItemDesc_58,"Un cubo gelatinoso translúcido y bastante consistente. Antes se vendían como juguetes o mascotas. Hoy son ilegales. Probablemente porque técnicamente todavía pueden disolver carne humana, aunque muy, muy despacio.
 
 Apriétalo bien."
@@ -138,16 +139,19 @@ ItemDesc_62,"Estas botas mágicas y esotéricamente ligeras se sienten como una 
 <i>IMPERIUMI EI TUNNE MYÖTÄTUNTOA MUUKAISIA KOHTAAN. ÄLÄ LUOTA HEIHIN.</i>"
 ItemDesc_63,"Un escudo dejado por uno de los predecesores de lo que hoy es Norvik. En el frente se muestra un ojo felino y, al empuñarlo, escuchas un susurro. Dice algo como: <i>Oh, sí..., he de resguardarte, camarada... aun cuando eres bien pelón...</i>
 
-Mejor ignorarlo."
+Mejor ignorarlo.
+
+"
 ItemDesc_64,"Este reloj con marco plateado nunca marca la hora correcta. Siempre lleva al menos diez horas de desfase, sin importar cuánto intente alguien corregirlo. Al tocarlo, percibes la tenue magia que pulsa en su interior. El portador obtiene una mayor percepción de los sucesos y eventos esotéricos en un radio de 60 metros."
 ItemDesc_65,"Una corona de flores bonitas, probablemente sacadas de jardines locales. Te da un aire de comprensión hogareña y madurez. Dejará claro que te importa el bosque y todos sus habitantes naturales."
 ItemDesc_66,"Un par de guanteletes de acero con forro de cuero. El material es áspero y hace que tus manos tiemblen al tocarlo. Las siniestras calaveras indican claramente un origen más bien maligno.
 
 En el interior hay un mensaje grabado: <i>Vis. Imperium. Regni Filum</i>."
-ItemDesc_67,"Un objeto mágico legendario, probablemente producido durante la Era Arcana. Aunque su forma muestra un diseño más primitivo de lo que cabría esperar de un artesano moderno. Flota alrededor de tu cabeza mientras caminas."
+ItemDesc_67,"Un objeto mágico legendario, probablemente producido durante la Era Arcana. Aunque su forma muestra un diseño más primitivo de lo que cabría esperar de un artesano moderno. Flota alrededor de tu cabeza mientras caminas.
+"
 ItemDesc_68,"Un objeto mágico legendario, probablemente producido durante la Era Arcana. Lleva las marcas de la artesanía del Viejo Diminor. Flota alrededor de tu cabeza mientras caminas."
 ItemDesc_69,"La máscara con olor a azufre que dejó atrás un mefito de humo destruido. Al llevarla contigo sientes un intenso hormigueo esotérico y, a veces, si la acercas y cierras los ojos, puedes ver visiones del elemental más furioso del mundo maldiciendo tu nombre en un mar de basalto."
-ItemDesc_70,"Tu colega, Meek."
+ItemDesc_70,"Tu colega, Meek. "
 ItemDesc_71,"Una vara mágica poco común. Al pulsar el botón, se supone que queda fija en su lugar, prácticamente imposible de mover salvo por fuerzas extraordinarias.
 
 Esta, sin embargo, está rota. El botón está permanentemente pulsado, lo que hace que la vara quede permanentemente fija... pero solo a la última superficie que toca. Puedes llevarla encima. Tiene su gracia."
@@ -160,7 +164,7 @@ Está bloqueado en modo deambulatorio, ya que no conoces la contraseña. Pero bu
 ItemDesc_74,"Los bordes están desgarrados. Es mucho decir que esto sea siquiera una <i>capa</i>.
 
 Por favor, no te la pongas."
-ItemDesc_75,"Un sirviente invisible sintonizado mágicamente con un lápiz de pluma y papel: anotará todo lo que se diga en un radio de 3 metros. El contenido desaparece de la página conforme escribe. El sirviente puede recibir órdenes de anotar temas específicos, mantener las notas en un estilo determinado o centrarse en las palabras de una persona concreta.
+ItemDesc_75,"Un sirviente invisible sintonizado mágicamente con un lápiz de pluma y papel: anotará todo lo que se diga en un radio de 3 metros. El contenido desaparece de la página conforme escribe. El sirviente puede recibir órdenes de anotar temas específicos, mantener las notas en un estilo determinado o centrarse en las palabras de una persona concreta. 
 
 Son muy comunes en los pasillos del Palacio, donde las palabras pueden arruinar vidas —o algo peor: <b>carreras</b>."
 ItemDesc_76,"Un trozo de brachen curtido en batalla. El hecho de que este pedazo de madera esotéricamente resistente tenga grietas... es impresionante, como poco. Está adornado con el símbolo del TPI, y muy probablemente fue conseguido personalmente por Lady Sageleaf para sus guardias de élite."
@@ -177,7 +181,7 @@ Mientras está equipado, te permite preparar hechizos adicionales."
 ItemDesc_81,"El instrumento de un Clérigo Arcano - rehecho a imagen verde. Parece el folio de un druida, con el interior cubierto de iconografía Primordial. Tienes la sensación de que tu Patriarca en las Torres se volvería loco si viera esta increíble obra de arte.
 
 Mientras está equipado, te permite preparar hechizos adicionales."
-ItemDesc_82,"Hex Weekly es una de esas revistas muy antiguas que sobrevivió a la Guerra Costera. Se centra en el hogar, la familia y la vida de las mujeres, ofreciéndoles consejos de salud y orientación sobre cómo sentirse bien a cualquier edad. Sinceramente, no sacas mucho de ella, salvo quizás una mejor comprensión de la perspectiva femenina.
+ItemDesc_82,"Hex Semanal es una de esas revistas muy antiguas que sobrevivió a la Guerra Costera. Se centra en el hogar, la familia y la vida de las mujeres, ofreciéndoles consejos de salud y orientación sobre cómo sentirse bien a cualquier edad. Sinceramente, no sacas mucho de ella, salvo quizás una mejor comprensión de la perspectiva femenina.
 
 Con solo mirarla te sientes un poco menos hombre."
 ItemDesc_83,"Una revista de aventuras sobre hombres y actividades viriles. Contiene una serie de historias que te encienden la sangre, guías sobre las mejores mazmorras de Askanii y, en general, relatos de aventura extraordinarios. Cualquier tío con agallas amaría tener esto en su poder."
@@ -216,23 +220,26 @@ ItemDesc_96,"Una Lengua de Llama. Estas legendarias espadas fueron forjadas dura
 Esta pertenece a Norvik. Pero por ahora, puedes blandirla como si fuera tuya."
 ItemDesc_97,"Una espada vorpal consciente, con una evidente ansiedad ante el rendimiento.
 
-Al sostenerla entre tus manos, escuchas un susurro apenas perceptible."
+Al sostenerla entre tus manos, escuchas un susurro apenas perceptible.
+"
 ItemDesc_98,"Una ballesta finamente elaborada. Ligera. Del tipo que usaba el campesinado en los últimos años de la Guerra Costera. Es una herramienta de muerte rápida y sencilla para quienes carecen de entrenamiento o causa.
 
 Sin embargo, el mecanismo parece estar atascado. Así que no puedes disparar. Pero desde luego tiene mucha presencia."
 ItemDesc_99,Equipamiento estándar de la Guardia de Urth. El alma de su anterior dueño la ronda claramente; ves a un tipo mirándote de reojo cada vez que la empuñas. Quizás sea mejor no usarla en combate.
 ItemDesc_100,"Una espada vorpal consciente que se niega a derramar sangre.
 
-Te puso a prueba y descubrió que eres una buena persona, por lo que eso valga."
+Te puso a prueba y descubrió que eres una buena persona, por lo que eso valga.
+"
 ItemDesc_101,"Un arco que blandió algún gran aventurero hace siglos. 
 
 Por desgracia, esa aventura terminó bajo la mirada de un basilisco. El arco es roca esotérica al cien por cien."
-ItemDesc_102,"Un pico muy poco funcional. Se supone que debe apuntar hacia el «secreto» más cercano: una trampa, una pared falsa o un lugar donde haya escondido algún tesoro de mazmorras. Sin embargo, cuando lo empuñas, no para de intentar apuntar hacia arriba, lo que lo hace imposible de usar.
+ItemDesc_102,"Un pico muy poco funcional. Se supone que debe apuntar hacia el ""secreto"" más cercano: una trampa, una pared falsa o un lugar donde haya escondido algún tesoro de mazmorras. Sin embargo, cuando lo empuñas, no para de intentar apuntar hacia arriba, lo que lo hace imposible de usar.
 
 Aunque las runas tienen muy buena pinta..."
 ItemDesc_103,Un martillo sencillo. Podría ser útil en un apuro de los de verdad. Aunque no sirve gran cosa para pelear.
-ItemDesc_104,"Un arma espectral que existe en algún punto entre el plano astral y el material. Sin embargo, lamentablemente no está del todo ligada al plano material. Lo que significa que no hará ningún daño si la blandes. Mierda."
-ItemDesc_105,"Un trozo de brachen forjado a lo largo de siglos de combate en la Guerra de la Puerta. Este objeto indestructible ha presenciado los primeros días de este mundo y ha llegado ahora a esta era moderna y ajena. 
+ItemDesc_104,"Un arma espectral que existe en algún punto entre el plano astral y el material. Sin embargo, lamentablemente no está del todo ligada al plano material. Lo que significa que no hará ningún daño si la blandes. Mierda.
+"
+ItemDesc_105,"Un trozo de brachen forjado a lo largo de siglos de combate en la Guerra de las Puertas. Este objeto indestructible ha presenciado los primeros días de este mundo y ha llegado ahora a esta era moderna y ajena. 
 
 Sujetarlo te pone los pelos de punta."
 ItemDesc_106,"Una espada reglamentaria de la Guardia de Urth. Uso con una mano, ligera.
@@ -242,7 +249,8 @@ Sin embargo, esta hoja está claramente imbuida de energía esotérica. La sensa
 <i>Encontramos el otro lado, hermano. Los dioses nunca se fueron. Debes enviar ayuda.</i> ¿Qué querrá decir eso?"
 ItemDesc_107,"Una espada vorpal consciente. Te puso a prueba y descubrió que eres una mala persona. Lo que eso signifique.
 
-Por desgracia, tomó ejemplo de tu naturaleza egoísta, así que sigue negándose a ayudarte en nada. Eso sí, tiene buena pinta."
+Por desgracia, tomó ejemplo de tu naturaleza egoísta, así que sigue negándose a ayudarte en nada. Eso sí, tiene buena pinta.
+"
 ItemDesc_108,"Una de esas dagas ancestrales que antaño eran capaces de lanzar «Deseo». Todas las cargas están agotadas, pero las energías esotéricas que alberga siguen rumiando en su interior, provocando que un diminuto Bolsillo Esotérico arremoline a su alrededor.
 
 Mientras sostienes la daga, ejecutas exactamente la acción contraria a la que pretendes ejecutar. Dices sí cuando quieres decir no. Intentar clavar la hoja en el aire hace que en cambio te la hundas en el estómago. Así que mantengámosla enfundada. Por ahora."
@@ -252,9 +260,9 @@ ItemDesc_111,
 ItemDesc_112,"Una antigua caja arcana con extrañas perillas y botones. Cada uno gira para emitir un sonido chirriante y repugnante. Eres incapaz de hacer nada hermoso, artístico ni funcional con esto."
 ItemDesc_113,"Una rata negra. Te fulmina con la mirada de forma siniestra, pero por lo demás ni siquiera intenta resistirse cuando la agarras. Está claro que ha renunciado a cualquier tipo de instinto de supervivencia, felicidad o esperanza de mejorar la sociedad. O quizás le estás dando demasiadas vueltas."
 ItemDesc_114,"Un grueso tablón de esquina. Es de Brachen, la madera más resistente de toda la Costa, que solo crece en Askan."
-ItemDesc_115,"Una hormiga psíquica. El tipo de aberración o criatura para la que realmente no tienes la experiencia necesaria; los poderes psiónicos son harina de otro costal. Pero es bastante educada, así que veamos si podemos ayudarla.
+ItemDesc_115,"Una hormiga psíquica. El tipo de aberración o criatura para la que realmente no tienes la experiencia necesaria —la psiónica es un mundo aparte. Pero es bastante educado, así que a ver si podemos echarle una mano.
 
-(Aunque su presencia psiónica hace que tus músculos se atrofien por alguna extraña razón)."
+(Aunque, por alguna extraña razón, su presencia psiónica hace que se te atrofien los músculos.)"
 ItemDesc_116,"Una llave hecha de cobre grueso pero quebradizo. Parece que se romperá si la aprietas demasiado. Tiene la forma de algún tipo de lápida en la parte superior.
 
 <b>¿Pero qué abre?</b>"
@@ -278,14 +286,14 @@ En la esquina pone, en alguna lengua arcaica: <i>Nota a mí mesmo: non olvides d
 ItemDesc_124,"Un libro de cuentas lleno de contratos y documentos marcados con sellos oficiales de la ciudad.
 
 Nada de esto está pensado para tus ojos. Solo mirarlo te revuelve el estómago."
-ItemDesc_125,Una especie de diario de aventuras.
+ItemDesc_125,Una especie de diario de aventuras. 
 ItemDesc_126,Un «Permiso de Reunión Pública» formal. Contiene un montón de jerga legal que lo hace difícil de descifrar.
 ItemDesc_127,"Una rata roja. Está claramente asustada y arremete contra tus dedos, pero se mantiene tranquila siempre que la sujetes con firmeza."
 ItemDesc_128,Un «Permiso de Reunión Pública» formal. Contiene un montón de jerga vacua que lo hace difícil de descifrar.
 ItemDesc_129,"Un antiguo pergamino de proyección astral. Solo con sostenerlo sientes que tienes el poder de rasgar un agujero en la realidad.
 
 Claro que no puedes usarlo. No sin abrirte un agujero (más) a ti mismo en el proceso."
-ItemDesc_130,"Un antiguo pergamino de hechizo de otra época. No puedes leer su contenido en absoluto. Los glifos en forma de caracol que recorren los bordes hacen que todo tu cuerpo hormiguee al tocarlo. Este es el poder de un hechizo de deseo: un poder tan intenso que incluso el papel mismo se vuelve esotérico.
+ItemDesc_130,"Un antiguo pergamino de hechizo de otra época. No puedes leer su contenido en absoluto. Los glifos en forma de caracol que recorren los bordes hacen que todo tu cuerpo hormiguee al tocarlos. Este es el poder de un hechizo de deseo: un poder tan intenso que incluso el papel mismo se vuelve esotérico.
 
 Con solo tenerlo cerca, tus nervios no dejan de hormiguear."
 ItemDesc_131,"Un bloc de notas amarillo. Tiene algo escrito:
@@ -298,7 +306,7 @@ ItemDesc_133,"Una llave de hierro. Claramente de fabricación enana. Aunque pare
 
 Abre la vieja Torre de Guardia de Tolstad."
 ItemDesc_134,Hojas de té de la máquina de la tetería. Fue lo último que se preparó antes de la explosión. Huele fatal.
-ItemDesc_135,"Una tarjeta de voto rayada a nombre de «Ragnar Hemlin». Procede de una oficina enana, por alguna razón, y alguien ha marcado los cinco partidos de la lista.
+ItemDesc_135,"Una tarjeta de voto rayada a nombre de 'Ragn Hemlin'. Procede de una oficina enana, por alguna razón, y alguien ha marcado los cinco partidos de la lista.
 
 Tendrás que llevarla a un colegio electoral el día de las elecciones si quieres que tu voz sea escuchada."
 ItemDesc_136,"La escritura de propiedad de una cueva. No estás seguro de si tiene validez legal. Pero vaya, el <i>potencial de crecimiento</i>... la <i>opcionalidad</i> absoluta...
@@ -337,17 +345,17 @@ ItemDesc_166,Un pergamino enrollado con un hechizo transcrito.
 ItemDesc_167,Un pergamino enrollado con un hechizo transcrito.
 ItemDesc_168,"Un cubo gelatinoso translúcido y bastante consistente. Antes se vendían como juguetes o mascotas. Hoy son ilegales. Probablemente porque técnicamente todavía pueden disolver carne humana, aunque muy, muy despacio.
 
-Este literalmente no puede estarse quieto en tu mano."
+Este, literalmente, no puede estarse quieto en tu mano."
 ItemDesc_169,"Un cubo gelatinoso translúcido y bastante consistente. Antes se vendían como juguetes o mascotas. Hoy son ilegales. Probablemente porque técnicamente todavía pueden disolver carne humana, aunque muy, muy despacio.
 
 Este parece haber caducado. Ni siquiera sabías que eso fuera posible."
 ItemDesc_170,"Un cubo gelatinoso translúcido y bastante consistente. Antes se vendían como juguetes o mascotas. Hoy son ilegales. Probablemente porque técnicamente todavía pueden disolver carne humana, aunque muy, muy despacio.
 
-Este sencillamente está radiando por completo."
-ItemDesc_171,"Un orbe de un poder esotérico especial. No parece demasiado volátil en tus manos, pero estás seguro del gran poder que alberga. Se siente positivamente romántico sostenerlo."
-ItemDesc_172,Una pieza utilizada en el juego de mesa Oro de Gnoll. Tú mismo solo has jugado un poco. Esta está hecha de oro puro.
-ItemDesc_173,"El símbolo de un estibador. Es como un marinero, pero en realidad no subes a los barcos ni nada parecido, solo haces la carga y descarga. Bueno, no es 'solo' eso, y además es un trabajo duro. Pero lo entiendes. Es como un símbolo de ello. Así que en realidad es un regalo simbólico. Pero sí. Cosas chulas."
-ItemDesc_174,¡Una invitación al Gremio de Ladrones local! ¡Ni siquiera sabías que existiera uno! Tal vez esa sea la clave. <i>Exclusivo</i>.
+Este está, sin más, absolutamente radiante."
+ItemDesc_171,"Un orbe de un poder esotérico especial. No parece demasiado volátil en tus manos, pero estás seguro del gran poder que encierra. Sostenerlo resulta francamente romántico."
+ItemDesc_172,Una pieza del juego de mesa Oro de Gnoll. Tú solo has jugado un poco. Esta está hecha de oro puro.
+ItemDesc_173,"El símbolo de un estibador. Es como un marinero, pero en realidad no te subes a los barcos ni nada, solo te encargas de la carga y descarga. Bueno, no es 'solo' eso, y además es un trabajo duro. Pero ya me entiendes. Es como un símbolo de eso. Así que en realidad es como un regalo simbólico. Pero sí. Mola."
+ItemDesc_174,¡Una invitación al Gremio de Ladrones local! ¡Ni siquiera sabías que hubiera uno! Puede que esa sea la gracia. <i>Exclusivo</i>.
 ,
 ,
 ItemName_1,Coronas
@@ -359,7 +367,7 @@ ItemName_6,Fragmento de Jor
 ItemName_7,Polvo de huesos
 ItemName_8,Botella de leche
 ItemName_9,Cerveza concentrada de ruibarbo
-ItemName_10,Parche de ensueño
+ItemName_10,Parche de Sueños
 ItemName_11,Manzana del jardín
 ItemName_12,Ungüento Illymio
 ItemName_13,Dulce de Cardamomo
@@ -377,7 +385,7 @@ ItemName_24,Armet
 ItemName_25,Aventail
 ItemName_26,Basinet
 ItemName_27,Cubo
-ItemName_28,Boca de rana
+ItemName_28,Boca de Rana
 ItemName_29,Olla
 ItemName_30,Celada
 ItemName_31,Amatista
@@ -438,8 +446,8 @@ ItemName_85,El Correo Norvikiano
 ItemName_86,Libro de Oraciones
 ItemName_87,Libro de Oraciones Deteriorado
 ItemName_88,ESCALOFRÍOS Y ALARIDOS
-ItemName_89,"El Cántico Azgalista, Número Electoral"
-ItemName_90,El Cántico Azgalista
+ItemName_89,"El Canto Azgalista, Número Electoral"
+ItemName_90,El Canto Azgalista
 ItemName_91,La Infracomún
 ItemName_92,Domar a la Dama
 ItemName_93,Martillo de Guerra de Adamantina
@@ -517,13 +525,13 @@ ItemName_164,Hablar con Plantas
 ItemName_165,Taumaturgia
 ItemName_166,Repeler no-muertos
 ItemName_167,Zona de verdad
-ItemName_168,Cubo antiestrés inquieto
-ItemName_169,Cubo antiestrés podrido
-ItemName_170,Cubo antiestrés brillante
-ItemName_171,Orbe geminado
+ItemName_168,Cubo de Estrés Nervioso
+ItemName_169,Cubo de Estrés Podrido
+ItemName_170,Cubo de Estrés Radiante
+ItemName_171,Orbe Geminado
 ItemName_172,Caballero de Oro de Gnoll
-ItemName_173,Sello de estibador
-ItemName_174,Invitación del Gremio de Ladrones
+ItemName_173,Sello de Estibador
+ItemName_174,Invitación al Gremio de Ladrones
 ItemName_175,
 ItemName_176,
 ItemVarModDesc_27,Deja que tu fe te guíe.

@@ -1,89 +1,90 @@
 ID,ES
-Quest_1_1,La tetería que explotó
-Quest_1_2,Tu objetivo en Tolstad es investigar la explosión en la tetería. Encuentra el local y cuélate dentro.
-Quest_1_3,"La entrada a la tetería está cerrada por orden de Lord Darrow. Si quieres entrar por las buenas, necesitas su bendición."
-Quest_1_4,Has conseguido entrar en la tetería. ¡Es hora de investigar!
-Quest_1_5,"Pista: entre los escombros has encontrado un broche metálico mágico. Está medio derretido. Ningún fuego ordinario puede dañar un objeto mágico, por insignificante que sea."
-Quest_1_6,Pista: has encontrado té de Kargamesh en la prensa de té destrozada. El estado de la máquina indica claramente que alguien estaba preparando té justo en el momento de la explosión.
-Quest_1_7,"Pista: la puerta de hierro que daba al despacho trasero fue arrancada por la onda expansiva — sus bisagras se fundieron. Eso significa que la explosión ocurrió sin duda en la cámara central, y fue de un calor monstruoso."
-Quest_1_8,"Pista: has encontrado un ejemplar de <i>La Infracomún</i>, una revista mágica tristemente célebre por su papel indestructible."
-Quest_1_9,Has encontrado un cadáver bajo los escombros. El cadáver de un elfo. Hay que informar de esto a Lady Sageleaf.
-Quest_1_10,"Has convencido a Lady Sageleaf de que eres un completo idiota, evitando así contradecir la versión oficial de la ciudad. El día de las elecciones convendría hablar con el Lord. Estará satisfecho."
-Quest_1_11,Le has dado a Lady Sageleaf lo que necesitaba: pruebas que refutan la versión oficial de la ciudad. Has elegido bando. Ahora la comunidad goblin estará sin duda de tu parte.
-Quest_1_12,Ahora lo principal: encontrar al culpable. ¿Quién trajo ese Collar de bolas de fuego a Norvik? ¿Quién lo usó? ¿Y para qué? Tienes hasta las elecciones para averiguarlo.
+Quest_1_1,La Tetería que Explotó
+Quest_1_2,Tu misión en Tolstad es investigar una tetería que ha explotado. Localiza el establecimiento y consigue entrar.
+Quest_1_3,"Lord Darrow ha clausurado la entrada a la tienda de té. Si quieres entrar legalmente, necesitas su permiso."
+Quest_1_4,Has conseguido entrar en la tetería. ¡Toca investigar!
+Quest_1_5,"Pista: Encontraste un broche metálico mágico entre los escombros. Estaba medio fundido. Ningún fuego ordinario podría jamás dañar un objeto mágico, ni siquiera uno menor como este."
+Quest_1_6,Pista: Encontraste té kargameshiano en la prensa de té destrozada. El estado de la máquina deja claro que alguien estaba preparando té en el momento de la explosión.
+Quest_1_7,Pista: La puerta de hierro que daba a la oficina trasera fue arrancada de cuajo tras fundirse sus bisagras. Eso significa que la explosión tuvo que originarse en la cámara central y que generó un calor extremo.
+Quest_1_8,"Pista: Encontraste un ejemplar de La Infracomún, una revista mágica tristemente célebre por su papel indestructible."
+Quest_1_9,Encontraste un cadáver bajo los escombros. El cadáver de un elfo. Tienes que informar a Lady Sageleaf.
+Quest_1_10,"Convenciste a Lady Sageleaf de que eres un idiota, lo que te permitió no contradecir el comunicado oficial de la ciudad. El día de las elecciones, deberías hablar con el Lord de las Monedas. Estará contento."
+Quest_1_11,Le diste a Lady Sageleaf lo que necesitaba: pruebas para contradecir el comunicado oficial de la ciudad. Has tomado partido. La TPI seguramente estará de tu lado ahora.
+Quest_1_12,Ahora llega la parte crucial: encontrar al responsable. ¿Quién trajo este Collar de bolas de fuego a Norvik? ¿Quién lo usó? ¿Y por qué? Tienes hasta las elecciones para averiguarlo.
 ,
 ,
 ,
 ,
 Quest_2_1,El dragón de Tolstad
-Quest_2_2,"Estás aquí a petición de Lady Sageleaf, la líder de los goblins en Tolstad. Ve a verla de inmediato. Está en el Jardín Goblin, en el extremo sur de Tolstad."
-Quest_2_3,Has hablado con Lady Miska Sageleaf y has iniciado una operación conjunta con uno de sus peones: un goblin llamado Snell. Esperemos que no se interponga demasiado en el camino.
+Quest_2_2,"Estás aquí a petición de Lady Sageleaf, una jefa goblin en Tolstad. Ve a verla ahora mismo. Está en el Jardín Goblin, en el extremo sur de Tolstad."
+Quest_2_3,"Has hablado con Lady Miska Sageleaf y has iniciado una operación conjunta con uno de sus peones, un goblin llamado Snell. Esperemos que no se interponga demasiado en tu camino."
 ,
-Quest_3_1,Reunión con el Lord
-Quest_3_2,"No tienes permiso para entrar en la tetería. Necesitas la autorización del Magistrado de Tolstad: Lord Darrow. Su mansión está en la colina, en el centro de Tolstad."
-Quest_3_3,El Magistrado quiere reunirse contigo. Pero durante el día está ocupado. Sus puertas se abrirán cuando anochezca.
-Quest_3_4,Has jurado lealtad a Lord Nicholas Darrow a cambio de acceso a la tetería. Sirves a tu amo con diligencia.
-Quest_3_5,"Te has negado a prestar juramento a Lord Nicholas Darrow. Él, a su vez, te ha denegado el acceso a la tetería. Tendrás que encontrar otro camino."
-Quest_3_6,De algún modo has conseguido enredar al Lord con palabras. Ahora tienes acceso a la tetería sin haberte comprometido en ningún trato turbio. ¡Nada mal!
-Quest_3_7,"Te perdiste la reunión con el Lord. En su lugar, un ángel — Ettir — te ha transmitido su mensaje."
+Quest_3_1,Reunión del Lord de las Monedas
+Quest_3_2,"No tienes permiso para entrar en la tetería. Necesitas autorización del Magistrado de Tolstad: Lord de las Monedas Darrow. Sabes que su mansión se encuentra colina arriba, en el centro de Tolstad."
+Quest_3_3,El Magistrado quiere reunirse contigo. Pero está ocupado durante el día. Sus puertas estarán abiertas cuando anochezca.
+Quest_3_4,Juraste lealtad al Lord de las Monedas Nicholas Darrow a cambio de acceso a la tetería. Sirves bien a tu señor.
+Quest_3_5,"Te negaste a jurar lealtad al Lord de las Monedas Nicholas Darrow. Él, a su vez, se negó a darte acceso a la tetería. Tendrás que encontrar otra forma de entrar."
+Quest_3_6,"Conseguiste convencer al Lord de las Monedas para que te dejara pasar, no se sabe muy bien cómo. Ahora tienes acceso a la tetería, y ni siquiera tuviste que aceptar ningún trato siniestro. ¡Bien!"
+Quest_3_7,"Perdiste tu cita con el Lord de las Monedas. En su lugar, el ángel Ettir te dejó un mensaje."
 ,
-Quest_4_1,Plumas alborotadas
-Quest_4_2,El dueño de la tetería ha desaparecido. Encuentra a este hombre-pájaro y averigua qué sabe.
-Quest_4_3,"El dueño abandonó su tetería justo antes de la explosión. La última vez que alguien lo vio, bajaba hacia abajo."
-Quest_4_4,"En cierta ocasión se oyó al dueño de la tetería borracho, fanfarroneando sobre su plan secreto de huida: enviarse a sí mismo en un cajón a Los Cañaverales. Merece la pena revisar el almacén del Mirador del Callejón del Agua."
-Quest_4_5,Drummer se escondía en un cajón listo para ser enviado a Los Cañaverales. Lo has encontrado y le has interrogado sobre su tetería y su contrabando ilegal. Ha contado que en el momento de la explosión estaba prevista una reunión en la tetería entre un bróker de información y un Caminante Libre.
-Quest_4_6,"Has dejado marchar a Drummer sin quedarte con sus papeles. Puede que se largue de la ciudad, puede que se quede. Quién sabe."
-Quest_4_7,"Te has quedado con los papeles de Drummer — ahora le será más difícil abandonar la ciudad. Puede que se escape de todas formas, o puede que se quede. Quién sabe."
-Quest_5_1,Testigo estrella
-Quest_5_2,"«Frank, hijo de Frank» fue visto en la Calle del Pilar en el momento de la explosión y luego bajó tranquilamente. Encuentra e interroga a este extraño hombre vestido de amarillo. El nombre «Frank, hijo de Frank» se usa con frecuencia como seudónimo entre aventureros adinerados de toda la Costa."
-Quest_5_3,El Pato vio al hombre de amarillo en La Ciudad de Abajo. Pasó junto a la entrada de la Cripta y se adentró en las Cuevas del Sur.
-Quest_5_4,"Arn, el quiosquero, dice haber visto al hombre de amarillo abandonando la escena. Se dirigió hacia abajo. También mostraba interés en los asuntos de los Caminantes Libres…"
-Quest_5_5,Mungor vio al hombre de amarillo cruzando La Ciudad de Abajo. Pasó a través de las Cuevas del Sur.
-Quest_5_6,"Kraaid se topó con el hombre de amarillo, que buscaba una «puerta secreta» hacia «niveles más profundos»."
-Quest_5_7,Viira explicó que un famoso revolucionario — probablemente el hombre de amarillo — había llegado a Norvik para las elecciones. No sabe dónde está.
-Quest_5_8,Has encontrado a Meriadoc Guardaluna en el punto más profundo del Pilar de Jor y lo has salvado de un trol espantoso.
-Quest_5_9,"Justo después de la explosión, Meriadoc vio a un invisible «hombre de humo» que cruzó a toda velocidad el cruce y «entró» en el Pilar de Jor. Gracias a su visión mágica perforó el velo y jura que no es otra cosa que las Puertas de Jor entreabiertas."
-Quest_6_1,Las Puertas de Jor
-Quest_6_2,Se vio a un invisible «hombre humeante» entrar en el Pilar de Jor justo después de la explosión. Ahora necesitas encontrar la manera de seguirle. Busca la ayuda de alguna criatura antigua y poderosa.
-Quest_6_3,"Según Visken, necesitas encontrar un Pergamino de proyección astral. Si lo consigues, él lo usará contigo para que puedas entrar en el Pilar."
-Quest_6_4,"Has encontrado el Pergamino de proyección astral y se lo has entregado a Visken. Si lo llamas, te ayudará a entrar en el Pilar cuando llegue el momento."
-Quest_6_5,"Olzis te ha propuesto encontrar una piedra esmeralda. Si se la traes, la convertirá en una <i>Llave de Jor</i>."
-Quest_6_6,"Le has dado la piedra a la esfinge y ella ha infundido en ella una poderosa magia antigua. Ahora tienes la Llave de Jor, que te permitirá entrar en el Pilar — solo o acompañado."
-Quest_6_7,"Ever-Glad se ha ofrecido a llevarte al interior del Pilar, a cambio de que aceptes su oferta de trabajo."
-Quest_6_8,"Has aceptado la oferta de trabajo del aberrante ultraterreno y, a cambio, él te ha dado la contraseña que te permitirá entrar en el Pilar — solo o en compañía."
-Quest_6_9,Has entrado en el Pilar en solitario.
-Quest_6_10,"Has entrado en el Pilar con Snell, pero parece que lo has perdido en la oscuridad."
-Quest_6_11,"Has entrado en el Pilar con Snell y Ettir, pero parece que los has perdido en la oscuridad."
-Quest_7_1,El vínculo élfico
-Quest_7_2,Has encontrado el cadáver de un elfo bajo los escombros de la tetería. Lo han trasladado a la Cripta para su custodia.
-Quest_7_3,Has usado Hablar con muertos en el elfo fallecido. Se ha reunido información interesante. Ahora toca seguir otras pistas. Y quizás preguntar a la gente…
-Quest_7_4,Visken ha realizado una autopsia post mortem. El elfo murió al instante a causa del fuego.
-Quest_7_5,Alfoz te ha contado su trato con Pinja. Afirma ser inocente.
-Quest_7_6,Viira te ha explicado su acuerdo con el bróker élfico. Para ejecutarlo se envió a una contratista llamada Liza.
-Quest_7_7,Por la noche apareció un guardián del Bosque de Illym. Explicó que el elfo muerto era un traidor y «se disculpó» por las molestias causadas. Merece la pena examinar el cadáver.
-Quest_7_8,"Según Visken, el cadáver del elfo se lo han llevado los suyos. Quien se enteró de su existencia claramente no quería que nadie en Norvik continuara la investigación."
-Quest_8_1,La bruja freelance
-Quest_8_2,El día de la explosión había una reunión prevista en la tetería — con una <i>bruja</i>. Encuéntrala y averigua qué sabe.
-Quest_8_3,La bruja llamada «Liza» es una trabajadora autónoma de los Caminantes Libres en Callejón del Agua. Viira afirma no saber su paradero.
-Quest_8_4,"Has convencido a Rixbiter para que te diera la contraseña de su pozo mágico, donde se rumorea que la bruja suele aparecer. Lleva abajo, hacia La Ciudad de Abajo…"
-Quest_8_5,Has encontrado a Liza en La Ciudad de Abajo. Afirma ser inocente.
-Quest_8_6,Liza no sabía demasiado sobre la operación de Drummer. No cree que él mismo volara su tetería. Y no sabe quién lo hizo.
-Quest_8_7,"La bruja era vieja amiga de Pinja'Atena y debía reunirse con ella el día de la explosión. Según ella, la explosión ocurrió antes de que llegara al lugar."
-Quest_8_8,"La bruja se ha escondido en el Subsuelo para no meterse en problemas — por poco no quedó atrapada en la explosión por accidente. De todas formas no hay forma de arrestarla, así que toca buscar en otro sitio."
-Quest_9_1,A salvo
+Quest_4_1,Plumas Alborotadas
+Quest_4_2,El propietario de la tienda de té está en paradero desconocido. Localiza a este hombre-pájaro y averigua qué sabe.
+Quest_4_3,El propietario abandonó su tienda de té justo antes de la explosión. Fue visto por última vez dirigiéndose a La Ciudad de Abajo.
+Quest_4_4,Una vez se escuchó al propietario de la tienda de té fanfarronear borracho sobre su plan de escape secreto: hacerse enviar en un cajón a Los Cañaverales. Deberías revisar el almacén de Mirador del Callejón del Agua.
+Quest_4_5,Drummer estaba escondido en un cajón a punto de ser exportado a Los Cañaverales. Lo encontraste e interrogaste sobre su tienda de té y su operación de contrabando ilegal. Te contó que había una reunión planeada entre un intermediario de información y un Caminante Libre justo en el momento de la explosión.
+Quest_4_6,"Dejaste ir a Drummer sin quedarte con sus papeles. Quizás se vaya, o quizás se quede. ¿Quién sabe?"
+Quest_4_7,"Le quitaste los papeles a Drummer, asegurándote de que no le resulte tan fácil abandonar la ciudad. Quizás logre escaparse de todos modos, o quizás se quede. ¿Quién sabe?"
+Quest_5_1,El Testigo Clave
+Quest_5_2,"Un tal 'Frank hijo de Frank' fue visto en Calle del Pilar en el momento de la explosión, pero bajó las escaleras tranquilamente poco después. Localiza e interroga a este extraño hombre vestido de amarillo. Frank hijo de Frank es un nombre falso muy utilizado por aventureros ricos de la Costa.
+"
+Quest_5_3,Un hombre vestido de amarillo fue visto por «El Pato» en la Ciudad de Abajo. Este hombre pasó junto a la entrada a la Cripta en dirección a las Cavernas del Sur.
+Quest_5_4,"Arn, el chico del quiosco, dice que se vio a un hombre de amarillo abandonando la escena. Se dirigía hacia abajo. Además, parecía interesado en asuntos Caminante Libre..."
+Quest_5_5,Moongore vio a un hombre de amarillo dirigiéndose hacia la Ciudad Baja. Pasó por las Cuevas del Sur.
+Quest_5_6,Kraaid tuvo un encuentro con un humano vestido de amarillo que buscaba una «puerta secreta» hacia «más abajo».
+Quest_5_7,"Viira explicó que un famoso revolucionario, que probablemente es ese hombre de amarillo, está visitando Norvik durante las elecciones. No sabe dónde se encuentra."
+Quest_5_8,Encontraste a Meriadoc Guardaluna en el punto más profundo del Pilar de Jor y lo rescataste del horrible trol.
+Quest_5_9,"Momentos después de la explosión, Meriadoc vio a un «hombre de humo» invisible cruzar velozmente el Cruce y luego «entrar» en el Pilar de Jor. Gracias a su visión mágica, vio a través del velo, y jura que debe de ser una Puerta de Jor entreabierta."
+Quest_6_1,Puerta de Jor
+Quest_6_2,Se vio a un hombre invisible que «humeaba» entrar en el Pilar de Jor justo después de la explosión. Ahora necesitas encontrar la manera de seguirle. Busca la ayuda de algún ser antiguo y poderoso que pueda asistirte.
+Quest_6_3,"Según Visken, necesitas localizar un pergamino del hechizo Proyección Astral. Si lo consigues, él lo lanzará sobre ti para que puedas entrar en el Pilar."
+Quest_6_4,"Encontraste un Pergamino de Proyección Astral y se lo diste a Visken. Si le llamas, te ayudará a entrar en el Pilar cuando llegue el momento."
+Quest_6_5,"Olzis te ha sugerido que localices una gema de esmeralda. Si lo haces, la convertirá en una <i>Llave de Jor</i>."
+Quest_6_6,"Le diste a la esfinge una gema y ella canalizó en ella una intensa magia ancestral. Ahora tienes una Llave de Jor que te permitirá entrar en el Pilar, solo o acompañado."
+Quest_6_7,"Ever-Glad se ofreció a guiarte al interior del Pilar, si aceptas su oferta de trabajo."
+Quest_6_8,"Aceptaste una oferta de trabajo de la aberración sobrenatural y, a cambio, él te dio una contraseña que te permitirá entrar al Pilar, solo o acompañado."
+Quest_6_9,Entraste al Pilar solo.
+Quest_6_10,"Entraste en el Pilar con Snell, pero parece que lo has perdido en la oscuridad."
+Quest_6_11,"Entraste en el Pilar con Snell y Ettir, pero parece que los has perdido en la oscuridad."
+Quest_7_1,Conexión élfica
+Quest_7_2,Encontraste un cadáver élfico bajo los escombros de la tetería. Lo han trasladado a la Guarida del Liche para su custodia.
+Quest_7_3,Usaste Hablar con muertos en el elfo muerto. Se recopiló información interesante. Ahora toca seguir otras pistas. Y quizás preguntar por ahí...
+Quest_7_4,"Visken realizó una autopsia. El elfo murió por el fuego, al instante."
+Quest_7_5,Alfoz te habló de su trato con Pinja. Dice ser inocente.
+Quest_7_6,"Viira explicó su acuerdo con el intermediario élfico. Lisa, una contratista, fue enviada a gestionarlo. "
+Quest_7_7,"Un Illym Guardián apareció en la noche. Explicó que la elfa muerta era una traidora, y se «disculpó» por los inconvenientes que causó. Deberías revisar el cadáver."
+Quest_7_8,"Según Visken, el cadáver de la elfa fue reclamado por los suyos. Quienquiera que descubriera lo ocurrido no quería que nadie en Norvik investigase más."
+Quest_8_1,Una Bruja Autónoma
+Quest_8_2,Había una reunión planeada en la tetería el día de la explosión: una reunión con una <i>bruja</i>. Encuéntrala y averigua qué sabe.
+Quest_8_3,La hag conocida como «Lisa» trabaja como autónoma para los Caminantes Libres en Callejón del Agua. Viira afirma no saber dónde se encuentra.
+Quest_8_4,"Convenciste a Rixbiter para que te diera la contraseña de su pozo mágico, donde se supone que suele estar la hechicera. Conduce a la Ciudad de Abajo..."
+Quest_8_5,Encontraste a Lisa en la Ciudad de Abajo. Afirma ser inocente.
+Quest_8_6,Lisa no sabía demasiado sobre la operación de Drummer. No cree que él mismo volara su propia la tetería. No sabe quién lo hizo.
+Quest_8_7,La hag era una antigua amiga de Pinja'Athena y tenía previsto reunirse con ella el día de la explosión. Afirma que la explosión ocurrió antes de que ella llegara.
+Quest_8_8,"La hag se escondió en La Ciudad de Abajo para evitar problemas después de librarse por casualidad de la explosión. De todos modos no puedes arrestarla, así que es hora de buscar en otro sitio."
+Quest_9_1,Sano y Salvo
 Quest_9_2,"Drummer tiene una caja fuerte escondida en su despacho, en la parte trasera de la tetería."
-Quest_9_3,Has abierto la caja fuerte de Drummer. Buen trabajo.
+Quest_9_3,Conseguiste abrir la caja fuerte de Drummer. Buen trabajo.
 ,
 ,
-Quest_10_1,Los Hilos de la Adivinación
-Quest_10_2,Liza quiere que demuestres tus aptitudes naturales para la magia de adivinación. Tráele un «pastel bocazas» y ella te enseñará un truco que puede facilitarte la tarea…
-Quest_10_3,Has conseguido hacerte con el raro «pastel bocazas». Liza debería estar satisfecha.
-Quest_10_4,"Has demostrado tus talentos naturales para la adivinación. La bruja está algo impresionada y, de propina, has conseguido un buen hechizo."
-Quest_11_1,Completar la misión
-Quest_11_2,"Habla con todos los que necesitas hablar. Cuando termines, ve a la urna con Snell. 
+Quest_10_1,Hilos de Adivinación
+Quest_10_2,"Lisa quiere que demuestres tu talento natural para la magia de adivinación. Si le consigues un «pastel de mandíbula», ella te enseñará un truco que podría facilitarte las cosas..."
+Quest_10_3,Conseguiste hacerte con el rarísimo «pastel de fauces». A Lisa le debería alegrar.
+Quest_10_4,"Demostraste tus dotes naturales para la adivinación. La hechicera está algo impresionada, y obtuviste un buen hechizo como resultado."
+Quest_11_1,Terminar la misión
+Quest_11_2,"Habla con todos los que necesites hablar. Cuando hayas terminado, dirígete con Snell a la urna. 
 
-Después de tantas Bifurcaciones — ¿no es un Hilo precioso en el que terminar el camino?"
-Quest_11_3,"Los días que vienen serán los más interesantes de la historia de Norvik. Por desgracia para ti, pasarán ante tus ojos como un destello. Según tus elecciones, puedes acabar en posiciones muy distintas aquí, en los albores de esta ERA. Pero en algún lugar profundo, en las tripas, sientes un oscuro presagio de ajuste de cuentas. ¿Sobrevivirá tu EGO a este nuevo mundo?"
+Después de tantos Frays, ¿no es este un Hilo maravilloso con el que terminar?"
+Quest_11_3,"Los próximos días serán los más interesantes de la historia de Norvik. Por desgracia para ti, no serán más que un destello. Según las decisiones que tomes, podrías acabar en posiciones muy distintas aquí, al comienzo de esta ERA. Pero de algún modo, en tus entrañas, sientes una amenazante sensación de ajuste de cuentas. ¿Permitirá tu EGO que sobrevivas a este nuevo mundo?"
 ,
 ,
 ,
@@ -93,246 +94,247 @@ Quest_11_3,"Los días que vienen serán los más interesantes de la historia de 
 ,
 ,
 ,
-Quest_14_1,La semana electoral
-Quest_14_2,Las primeras elecciones de la historia de Norvik están a punto de celebrarse. ¿A quién vas a votar?
-Quest_14_3,En los últimos días has $NATIONALIST expresado tu apoyo al Partido de Norvik. ¡Todo un veterano de la Guardia de Urth!
-Quest_14_4,Has mencionado las tesis de los Caminantes Libres al menos $FREESTRIDER — como corresponde a un hombre moderno.
-Quest_14_5,Has hablado favorablemente del Azgalismoo unas $AZGALIST veces desde que despertaste en la Cripta. Qué ganas de volver a los viejos tiempos.
-Quest_14_6,"Está claro que estás absolutamente convencido de que debes convertirte en el futuro Dios-Mago-Emperador de Norvik. Lo has proclamado $ARCANIST — en conversaciones reales, con personas reales."
-Quest_14_7,"La política no es lo tuyo. Eso decías $APOLITICAL, cada vez que el tema salía a relucir. ¡Ser apolítico es muy cómodo, desde luego!"
+Quest_14_1,Semana electoral
+Quest_14_2,Las primeras elecciones de la historia de Norvik tendrán lugar en pocos días. ¿Qué votarás?
+Quest_14_3,Has mostrado tu preferencia por el Partido de Norvik {NATIONALIST} en los últimos días. ¡Un auténtico veterano de la Guardia de Urth!
+Quest_14_4,"Has mencionado los argumentarios de los Caminantes Libres al menos {FREESTRIDER}, como haría cualquier hombre moderno."
+Quest_14_5,Has expresado opiniones favorables sobre el Azgalismo {AZGALIST} desde que te despertaste en la Guarida del Liche. Te trae buenos recuerdos.
+Quest_14_6,"Está clarísimo que debes ser el futuro dios-mago-rey de Norvik. Lo has dicho {ARCANIST}, en conversaciones reales, con personas reales."
+Quest_14_7,"La política no es lo tuyo. Eso es lo que has dicho, {APOLITICAL}, cada vez que sale el tema. ¡Qué bien se está siendo apolítico!"
 Quest_14_8,"<i>Agrario</i>.
 
-Lo llevas en la sangre. Sobre todo, tierra. Ya lo has dejado escapar en conversaciones $AGRARIAN."
-Quest_14_9,"Ahora lo sabes. Estás listo.
+Está en tu sangre. Tierra, principalmente. Ya has expulsado algo de ella durante las conversaciones {AGRARIAN} veces."
+Quest_14_9,"Ahora ya lo sabes. Estás listo.
 
 Listo para el DÍA DE LAS ELECCIONES."
 Quest_45_1,Democratización
-Quest_45_2,"La ciudad cambia. Como tú. Tus convicciones políticas siempre han sido inestables, pero ha llegado el momento de elegir de verdad.
+Quest_45_2,"La ciudad está cambiando. Y tú también. Siempre has sido volátil en tus opiniones políticas, pero ahora ha llegado el momento de elegir de verdad.
 
-Has descubierto la posibilidad de preguntar a la gente por quién va a votar. Dentro de ti despierta un picor irresistible: hay que preguntar. HAY que preguntar. Una y otra vez. Al menos veinte veces. Bueno, diez.
+Has desbloqueado la capacidad de preguntarle a la gente por quién va a votar. Un impulso profundo en tu interior te llama: necesitas preguntar. DEBES preguntar. Una y otra vez. Al menos veinte veces. Bueno, diez.
 
-Por ahora has preguntado $DEMO."
-Quest_45_3,"Has conseguido difundir la IDEA de la democracia con solo preguntar a la gente por quién vota. Ahora todos están mejor gracias a tu comportamiento sumamente útil.
+Hasta ahora has preguntado a la gente {DEM}."
+Quest_45_3,"Has conseguido extender la IDEA de la democracia con el simple hecho de preguntarle a la gente por quién va a votar. Ahora todo el mundo está mejor, gracias a tu conducta extraordinariamente útil.
 
-Eres un auténtico héroe."
-Quest_15_1,El conflicto en la Plaza del Círculo
-Quest_15_2,Un orco y un puñado de enanos han llegado a un punto muerto. Los enanos quieren celebrar un mitin y el orco ha sido enviado a impedirlo.
-Quest_15_3,Alfoz dice que tienen derecho legal a celebrar el mitin.
-Quest_15_4,Viira sostiene que los documentos legales de los enanos están caducados.
-Quest_15_5,"Alfoz acabó golpeándote, tras lo cual los enanos se retiraron discretamente. Convendría hablar con Viira."
-Quest_15_6,Has conseguido convencer a Alfoz de que abandone la plaza (circular). Convendría hablar con Viira.
-Quest_15_7,Has conseguido echar a los enanos azgalistas de la Plaza del Círculo. Pero ¿a qué precio?
-Quest_16_1,Verde que te quiero verde
-Quest_16_2,Corre el rumor de que esta noche habrá problemas en el Callejón del Agua — y es tu primer día en Tolstad. Merece la pena comprobarlo.
+Eres un héroe de verdad."
+Quest_15_1,Conflicto círculo-cuadrado
+Quest_15_2,Un orco y un grupo de enanos están en un punto muerto. Los enanos quieren celebrar un mitin y el orco ha sido enviado a impedirlo.
+Quest_15_3,Alfoz dice que tienen derecho legal a celebrar su mitin.
+Quest_15_4,Viira afirma que los documentos legales de los enanos han caducado.
+Quest_15_5,"Alfoz terminó dándote un puñetazo, tras lo cual los enanos se retiraron con discreción. Deberías hablar con Viira."
+Quest_15_6,Convenciste a Alfoz de abandonar el (círculo) cuadrado. Deberías hablar con Viira.
+Quest_15_7,Conseguiste que los enanos azgalistas abandonaran la Plaza del Círculo. ¿Pero a qué precio?
+Quest_16_1,Joven e Imprudente
+Quest_16_2,"Has oído que esta noche se va a liar en Callejón del Agua, en tu primer día en Tolstad. Deberías ir a ver qué pasa."
 Quest_16_3,Una chica andaba repartiendo una revista azgalista en el Alto Tolstad. Parecía fuera de lugar y dijo que esa noche iría al Callejón del Agua.
-Quest_16_4,Has encontrado una nota sobre una reunión de la «Resistencia Norvikiana» en el Callejón del Agua esta noche. Mala señal.
-Quest_16_5,Te has puesto del lado de Modissa y las Juventudes Azgalistas. Tienen derecho a repartir su periódico.
-Quest_16_6,Te has puesto del lado de Rollo y la Resistencia Norvikiana. Actúan en beneficio de su ciudad.
-Quest_16_7,"Has logrado resolver de algún modo el conflicto entre las Juventudes Azgalistas y la Resistencia Norvikiana. Bueno, más o menos."
-Quest_17_1,Fiebre de cobre
-Quest_17_2,En Tolstad se imprime un periódico azgalista. Tienes que averiguar dónde está esa imprenta de cobre y descubrir el nombre del editor secreto.
-Quest_17_3,El periódico se imprime en un piso junto a la Intersección del Pilar. Completamente ilegal. Puedes ayudarles o delatarles ante los Caminantes Libres.
-Quest_17_4,Modissa necesita más tinta para sacar un número completo sobre las elecciones. Te ha pedido que busques los «Cartuchos Plumorroca» en el «Almacén del gremio» de «Callejón del Agua».
-Quest_17_5,Has entrado en el Almacén del gremio y has conseguido un cartucho de tinta Plumorroca. Es hora de volver con Modissa.
-Quest_17_6,"Has conseguido convencer a Modissa de que suavice el artículo. El número electoral saldrá como una publicación azgalista sólida y convencional, centrada en las elecciones."
-Quest_17_7,"Modissa dice que suavizará el artículo. Cómo y si lo hará de verdad, eso ya se verá."
-Quest_17_8,Has conseguido convencer a Alfoz de que apruebe el artículo de Modissa. El número electoral causará revuelo por toda la ciudad — para bien y para mal.
-Quest_17_9,La tinta que le has llevado a Modissa les permitirá imprimir aún más ejemplares del «Cántico». Ahora tendrán cobertura completa del número electoral.
-Quest_17_10,"Has informado a Viira sobre la ubicación de la imprenta. La cerrarán antes de que salga el número electoral. Por supuesto, los Azgals no sabrán que detrás de todo estás tú..."
-Quest_18_1,La Resistencia Norvikiana
-Quest_18_2,Has oído hablar de una sociedad secreta de Nacionalistas «puros» que se reúnen en la Laminadora. Deben de ser gente muy influyente.
-Quest_18_3,Rollo y sus compinches se reúnen en la Laminadora. Quieren que robes un documento a los Caminantes Libres — por encargo de su contacto secreto dentro de la Resistencia.
-Quest_18_4,"La Compañía Comercial Askanii-Cañaverales parece haber firmado un contrato con la ciudad que le otorga derechos exclusivos sobre todos los terrenos portuarios. Incluido todo el Callejón del Agua. A cambio, los Caminantes Libres financiaron varios negocios personales del Magistrado. Si esto sale a la luz, el caos está garantizado."
-Quest_18_5,"Has entregado los documentos a Rollo. Qué efecto tendrá esto en la ciudad, aún está por ver."
-Quest_18_6,"Has devuelto los documentos a la Agente Viira, informándola del complot contra los Caminantes Libres en la ciudad."
-Quest_18_7,Has echado a los chicos de la Laminadora. Ya no celebrarán más reuniones aquí.
+Quest_16_4,"Encontraste una nota sobre una reunión de la «Norvikian Resistance» esta noche en Callejón del Agua. Vaya, vaya."
+Quest_16_5,Te pusiste del lado de Modissa y los Juventudes Azgalistas. Tienen derecho a repartir su periódico.
+Quest_16_6,Te pusiste del lado de Rollo y la Norvikian Resistance. Están defendiendo los mejores intereses de su ciudad.
+Quest_16_7,Conseguiste resolver el conflicto entre los Juventudes Azgalistas y la Norvikian Resistance. Más o menos.
+Quest_17_1,Fiebre de la prensa de cobre
+Quest_17_2,Un periódico Azgalista se está imprimiendo en Tolstad. Deberías localizar el emplazamiento de esta imprenta de cobre y averiguar el nombre del editor secreto.
+Quest_17_3,El periódico se está imprimiendo en un apartamento de Cruce del Pilar. Completamente ilegal. Puedes ayudarles o denunciarlos a los Caminantes Libres.
+Quest_17_4,Modissa necesita más tinta para imprimir la cobertura completa de su edición electoral. Te ha pedido que encuentres «Cartuchos Quillwell» dentro del «Almacén del Gremio» en «Callejón del Agua».
+Quest_17_5,Entraste en el almacén del Gremio y recogiste un cartucho de tinta «Quillwells». Hora de devolvérselo a Modissa.
+Quest_17_6,"Has convencido a Modissa para que suavice su artículo. El número electoral será un número azgalista sólido y normal, centrado en las elecciones."
+Quest_17_7,"Modissa dice que suavizará su artículo. Cómo lo hará, y si realmente lo hará, está por ver."
+Quest_17_8,"Has convencido a Alfoz para que sancione el artículo de Modissa. El número electoral causará revuelo por toda la ciudad, para bien y para mal."
+Quest_17_9,La tinta que le diste a Modissa les ayudará a imprimir aún más copias de El Canto. Ahora deberían tener cobertura completa para su número electoral.
+Quest_17_10,"Has informado a Viira de la ubicación de la imprenta. La cerrarán antes de que pueda salir el número electoral. Por supuesto, los azgalistas no sabrán que tú eres quien está detrás de esto..."
+Quest_18_1,Norvikian Resistance
+Quest_18_2,Has oído hablar de una sociedad secreta de Nacionalistas «puros» que se reúnen en el Rollermill. Deben de ser muy poderosos.
+Quest_18_3,Rollo y sus amigos se reúnen en el Rollermill. Quieren que robes un documento de los Caminantes Libres en nombre de su contacto secreto dentro de la Resistencia.
+Quest_18_4,"Al parecer, la Compañía Comercial Askanii-Cañaverales ha firmado un contrato con la ciudad por los derechos exclusivos sobre todos los puertos. Incluida la totalidad de Callejón del Agua. A cambio, los Caminantes Libres han financiado varios de los negocios personales del Magistrado. Si esto saliera a la luz, sería un escándalo descomunal."
+Quest_18_5,Le diste los documentos a Rollo. El impacto que esto tendrá en la ciudad queda por decidir.
+Quest_18_6,"Devolviste los documentos a la Agente Viira, informándola sobre el complot contra los Caminantes Libres en la ciudad."
+Quest_18_7,Conseguiste que los chicos abandonaran el Rollermill. Ya no celebrarán sus reuniones aquí.
 Quest_18_8,Le diste el Libro de Cuentas Naranja a Modissa. Seguro que ella sabrá qué hacer con él.
 ,
-Quest_19_1,Dominación Capital
-Quest_19_2,"Como eres amigo de la Compañía Comercial AC, Viira te ha ofrecido un trabajillo: repartir ACEF (Acuerdos de Cooperación Económica con los Caminantes Libres) entre los empresarios locales."
-Quest_19_3,Has entregado el ACEF a Visken.
-Quest_19_4,Has entregado el ACEF al comerciante de pociones.
-Quest_19_5,Has entregado el ACEF a Rixbiter.
-Quest_19_6,Has entregado el ACEF al encuadernador.
-Quest_19_7,Has entregado el ACEF a Thalassos.
-Quest_19_8,Has entregado el ACEF a Oy.
-Quest_19_9,Has mantenido una agradable conversación con el aterrador representante de la Horda Dorada — el embajador Ivks.
-Quest_19_10,Viira ha quedado satisfecha con tu trabajo en esa tensa conversación y te ofrece un futuro en las filas de la Compañía Comercial AC.
-Quest_19_11,Viira estaba furiosa con tu comportamiento y ha prometido vengarse en el futuro. Los Caminantes Libres ya no son tus amigos.
-Quest_19_12,"Has plantado cara a Ivks, respaldando las pretensiones de los Caminantes Libres sobre Norvik. Viira está absolutamente encantada con tus acciones y te promete un brillante futuro en las filas de la Revolución."
+Quest_19_1,Dominio Capital
+Quest_19_2,"Como eres amigo de la Compañía Comercial AC, Viira te ha ofrecido un trabajo: repartir AEFAs (Acuerdos Económicos Caminantes Libres de Askanii) a los emprendedores locales."
+Quest_19_3,Le entregaste una AEFA a Visken.
+Quest_19_4,Le entregaste una AEFA al Vendedor de Pociones.
+Quest_19_5,Le entregaste una AEFA a Rixbiter.
+Quest_19_6,Le entregaste una AEFA al Encuadernador.
+Quest_19_7,Le entregaste una AEFA a Thalassos.
+Quest_19_8,Le entregaste una AEFA a Oyu.
+Quest_19_9,"Tuviste una agradable charla con la terrorífica presencia de la Horda Dorada, el Embajador Ivcx. "
+Quest_19_10,Viira estaba satisfecha con tu actuación en esa tensa conversación y te ofrece un futuro dentro de La Compañía Comercial AC.
+Quest_19_11,Viira estaba furiosa con tu comportamiento y prometió represalias en el futuro. Los Caminantes Libres ya no son tus amigos.
+Quest_19_12,Le plantaste cara a Ivcx al mismo tiempo que reforzabas la reivindicación de los Caminantes Libres sobre Norvik. Viira está enormemente satisfecha con tu actuación y te promete un gran futuro dentro de la Revolución.
 ,
 Quest_21_1,Lechódrama
-Quest_21_2,"Acumular coronas. Hacerse con monedas. Birlar pasta. Se puede describir de muchas maneras.
+Quest_21_2,"Recolección de coronas. Captura de monedas. Secuestro de efectivo. Hay muchas formas de describirlo.
 
-<b>Hazte rico. O muere en el intento.</b> La única forma de conseguirlo es, evidentemente, meterse en este reparto de leche. Intenta buscar a alguien en Callejón del Agua por la mañana..."
-Quest_21_3,"Ost te ha dado cinco botellas de leche para que las vendas a desconocidos. Después de las elecciones espera que le devuelvas 10 000 coronas — la recuperación de su inversión en este magnífico esquema.
+<b>Hazte rico. O muere en el intento.</b> La única manera es, obviamente, conseguir ese trabajo de reparto de leche. Prueba a preguntar por Callejón del Agua por las mañanas..."
+Quest_21_3,"Ost te ha dado cinco botellas de leche para que se las vendas a personas al azar. Después de las elecciones espera que le devuelvas 10.000 coronas — su recuperación de esta maravillosa treta.
 
-Evidentemente, es la única forma que tienes de hacerte rico."
-Quest_21_4,Te has negado a vender la leche. Era claramente una estafa.
-Quest_21_5,No has conseguido vender cinco botellas de leche en mal estado por veinte mil coronas. Ost no estaba impresionado.
-Quest_21_6,Le has dado a Ost 10 000 coronas el día de las elecciones. Estaba impresionado.
-Quest_22_1,La Valquiria
-Quest_22_2,"Ettir — un ángel al servicio del Magistrado Darrow — es tu compañera de habitación durante esta investigación. Es escurridiza, pero intrigante. Averigua más sobre ella empleando la técnica más sofisticada: habla con ella."
-Quest_22_3,Has conseguido que Ettir hable. Es claramente un ser extraño que vive en soledad en una ciudad donde no encaja. Se ha ofrecido a ayudarte en la investigación cuando estés bien adentrado bajo la ciudad...
-Quest_22_4,Has conocido al ángel en La Ciudad de Abajo. Pero solo se unirá a ti cuando bajes aún más.
-Quest_22_5,Ettir se une a tu grupo mientras exploráis este nivel más profundo bajo la ciudad.
-Quest_23_1,El Paladín Desaparecido
-Quest_23_2,"Lord Gorm de Norvik ha desaparecido. Se dice que el legendario paladín se esfumó en las profundidades bajo la ciudad...
+Está claro que esta es la única manera de hacerte rico."
+Quest_21_4,Te negaste a vender la leche. Era claramente una estafa.
+Quest_21_5,No conseguiste vender las cinco botellas de leche podrida por 10.000 coronas. Ost no se sorprendió.
+Quest_21_6,Le diste 10.000 coronas a Ost el día de las elecciones. Se quedó de piedra.
+Quest_22_1,Valkiria
+Quest_22_2,"Ettir, el ángel que trabaja para el Magistrado Darrow, es tu compañera de habitación durante esta investigación. La encuentras esquiva pero fascinante. Descubre más empleando la técnica más difícil de todas: hablar con ella."
+Quest_22_3,"Conseguiste que Ettir se abriera contigo. Es claramente una criatura singular, que vive sola en una ciudad que no tiene verdadero lugar para ella. Se ha ofrecido a ayudarte en tu investigación, una vez que desciendas hasta las profundidades de la ciudad..."
+Quest_22_4,"Conociste al ángel en la Ciudad de Abajo. Sin embargo, solo se unirá a ti cuando hayas descendido aún más en tu bajada."
+Quest_22_5,Ettir se une a tu grupo mientras exploras este nivel más profundo bajo la ciudad.
+Quest_23_1,Un Paladín Desaparecido
+Quest_23_2,"Lord Gorm de Norvik ha desaparecido. Se dice que el legendario paladín desapareció en las profundidades de la ciudad...
 
-<b>Encuentra al Paladín Desaparecido. Eso te convertirá en un héroe.</b>"
-Quest_23_3,"Has descubierto la Insignia oficial de paladín en La Ciudad de Abajo. Por el rango, debe de ser la de Lord Gorm. No has encontrado el cuerpo, pero lo más probable es que haya perecido en el subterráneo."
-Quest_23_4,Has encontrado a Lord Gorm en El Más Allá. Pero ¿vale la pena informar de ello a Darrow? Solo el tiempo dirá qué elección es la correcta.
-Quest_24_1,La Línea Dorada
-Quest_24_2,En las Tierras de los Clanes estalla un conflicto geopolítico. La patria de los medianos nativos askanii ha quedado partida en dos — por la llamada <i>Línea Dorada</i>. El oeste lo controlan los celestiales. ¿Merece la pena investigar más?
-Quest_24_3,La familia de Jeanne lucha en la Línea Dorada. Están pasando hambre.
-Quest_24_4,Snurre es miembro del clan Zaicelaps y pariente lejano de Zanahorio.
-Quest_24_5,"Oy quiere apoyar a los suyos en las Tierras de los Clanes, igual que muchos emigrantes de Kargamesh."
-Quest_24_6,"Ivks ha compartido sus conocimientos sobre la Línea Dorada: cómo se mantendrá la tregua y cómo la Horda planea hacerse con el poder por medios diplomáticos. A fin de cuentas, los medianos no verán la autonomía por ningún lado."
-Quest_25_1,El Martillo y el Fervor
-Quest_25_2,Rollo cree que la información obtenida de los Caminantes Libres debe entregarse a los Azgals. Quiere que invites a Modissa a una reunión.
-Quest_25_3,Modissa ha aceptado la invitación y vendrá a la Laminadora con su equipo. Prepárate para el caos.
-Quest_25_4,"Modissa y Rollo han hablado sobre el contrato de los Caminantes Libres. Ella va a publicar la denuncia en el número electoral del «Cántico», tras lo cual los demás periódicos recibirán copias de los documentos."
-Quest_25_5,Modissa y Rollo han hablado sobre el contrato de los Caminantes Libres. Juntos enviarán copias de los documentos a todos los grandes periódicos de la ciudad.
+<b>Localiza al Paladín Desaparecido. Te convertirá en un héroe.</b>"
+Quest_23_3,"Localizaste un Sello de Paladín oficial en la Ciudad de Abajo. Parece de rango suficientemente elevado como para haber pertenecido a Lord Gorm. Aunque no has encontrado el cuerpo, lo más probable es que se haya perdido en la mazmorra."
+Quest_23_4,Encontraste a Lord Gorm en El Más Allá. Pero ¿deberías informar a Darrow? Solo el tiempo dirá cuál es la decisión correcta.
+Quest_24_1,Línea Dorada
+Quest_24_2,Hay un conflicto geopolítico en las Tierras de los Clanes. La tierra natal de los medianos nativos de Askanii ha sido partida en dos por la llamada <i>Línea Dorada</i>. Los Celestiales controlan el oeste. ¿Quizás deberías informarte más?
+Quest_24_3,Jehanne tiene familia combatiendo en la Línea Dorada. Se están muriendo de hambre.
+Quest_24_4,Snurre es miembro del Clan Harefoot y primo lejano de Zanahorio.
+Quest_24_5,"Oyu quiere apoyar a los suyos en las Tierras de los Clanes, como hacen muchos de ascendencia kargameshiana."
+Quest_24_6,"Ivcx compartió su conocimiento sobre la Línea Dorada: cómo se mantendrá la tregua y cómo la Horda planea hacerse con el control por medios más diplomáticos. Pero, en última instancia, no se permitirá que los medianos tengan autonomía."
+Quest_25_1,Martillo y Celo
+Quest_25_2,Rollo cree que la información obtenida de los Caminantes Libres debería compartirse con los Azgals. Quiere que invites a Modissa a una reunión.
+Quest_25_3,Modissa ha aceptado la invitación y se presentará en el molino con su equipo. Prepárate para el caos.
+Quest_25_4,"Modissa y Rollo tuvieron una conversación sobre el contrato Caminante Libre. Ella va a publicar un reportaje de denuncia en la edición del día de las elecciones de El Canto, y después los demás periódicos recibirán copias de los documentos."
+Quest_25_5,Modissa y Rollo tuvieron una conversación sobre el contrato Caminante Libre. Juntos enviarán copias de los documentos a todos los periódicos importantes de la ciudad.
 Quest_30_1,El Reflujo Esotérico
-Quest_30_2,"En el reino de Jor hay un ritmo propio, y has escuchado su voz. Búscala en el Pilar más cercano. Se adentra muy hondo — explóralo en cada nivel."
-Quest_30_3,Has meditado junto al Pilar de Jor en la calle del Pilar.
-Quest_30_4,"Has hablado con los susurros en la Intersección del Pilar. Son bastante siniestros, por decirlo suave."
-Quest_30_5,"Has sentido una conexión con las voces dentro del Pilar, allí en La Ciudad de Abajo. Has visto algo que te ha sacudido."
-Quest_30_6,"Has explorado la base del Pilar de Jor, donde se adentra en las turbulentas colinas de las Aguas Subterráneas."
-Quest_30_7,"Pese a su apariencia somnolienta, este Pilar de Jor está muy activo por dentro. Las almas de los muertos fluyen a través de él. Las oyes.
+Quest_30_2,"El Reino de Jor tiene su propio ritmo, y tú oíste su voz. Encuéntrala en el Pilar más cercano a él. Llega hasta lo más profundo: investígalo en cada nivel."
+Quest_30_3,"Meditaste junto al Pilar de Jor, en la Calle del Pilar."
+Quest_30_4,"Hablaste con los susurros del Cruce del Pilar. Son inquietantes, cuando menos."
+Quest_30_5,"Sentiste una conexión con las voces dentro del Pilar, allá abajo en la Ciudad de Abajo. Viste algo que te sacudió."
+Quest_30_6,"Investigaste la base del Pilar de Jor, allí donde desaparece entre los exuberantes montículos del Camino de la Costa Subterránea."
+Quest_30_7,"A pesar de su naturaleza latente, este Pilar de Jor está muy activo en su interior. Las almas de los muertos fluyen a través de él. Puedes oírlas. 
 
-Por ahora, eso es todo lo que sabrás."
-Quest_31_1,El río te llevará
-Quest_31_2,Unos pescadores te llevaron a la Guarida del Liche. Pero ¿cómo sobreviviste a la caída al río?
-Quest_31_3,El hombre-pez Thalassos te sacó del río. Pero dice que estabas muerto cuando te dejó en la Guarida del Liche.
-Quest_31_4,Has encontrado el lugar exacto donde caíste al río. ¡Un aparcamiento de bicicletas! Alguien claramente te empujó.
-Quest_31_5,Visken te devolvió a la vida — a petición de Lady Sageleaf. Pero ¿para qué?
-Quest_31_6,Lady Sageleaf se enteró de tu muerte y contrató a Visken para que te devolviera. Solo porque no quería esperar a otro clérigo. Así están las cosas.
-Quest_31_7,"Fue una chica adolescente, Freydis. Ella te mató. Y le irritaba enormemente que hubieras vuelto de entre los muertos.
+Por ahora, eso es todo lo que aprenderás."
+Quest_31_1,Que el Río te Lleve
+Quest_31_2,Unos pescadores te llevaron a la Guarida del Liche. ¿Pero cómo sobreviviste a tu caída al río?
+Quest_31_3,El hombre-pez Thalassos fue quien te rescató del río. Pero dice que ya estabas muerto cuando te dejó en la Guarida del Liche.
+Quest_31_4,Encontraste el lugar exacto donde caíste al río. ¡El aparcabicicletas! Alguien tuvo que empujarte.
+Quest_31_5,"Fue Visken quien te devolvió la vida, en nombre de Lady Sageleaf. ¿Pero por qué?"
+Quest_31_6,Lady Sageleaf se enteró de tu muerte y contrató a Visken para traerte de vuelta. Solo porque no quería esperar a otro clérigo. Menuda cosa.
+Quest_31_7,"Fue la chica adolescente, Freydis. Ella te mató. Y le pareció muy molesto que volvieras de entre los muertos.
 
-Sinceramente, todo este asunto es increíblemente humillante."
-Quest_32_1,La melancolía de la Guarida del Liche
-Quest_32_2,Un hombre pálido llamado Visken resulta muy sospechoso. Averigua qué ocurre en su Guarida del Liche.
-Quest_32_3,El kobold guardián se saca un dinero extra repartiendo leche. Pero ¿para qué?
-Quest_32_4,Parece que este caballero oscuro tiene alguna relación con Visken. Es muy intimidante.
-Quest_32_5,"El mercenario Raz menciona a Visken en su currículum. No puede decir nada más, ya que está vinculado por un NDA."
-Quest_32_6,El aterrador crocodiloides Kraaid parece trabajar para Visken de algún modo. El hombre pálido tiene que ser un tipo muy peculiar para rodearse de semejantes amigos...
-Quest_32_7,Has descubierto que Visken es un poderoso hechicero no-muerto. Un <i>LICHE</i>. Pero ¿qué hacer con eso?
-Quest_32_8,"Has descubierto a varios «Ayudantes» de Visken repartidos por todo Tolstad. Y el propio hombre pálido debe de ser algún tipo de cerebro criminal. Tienes que indagar más — te han dado una pista: visita la Guarida del Liche después de medianoche. <i>Solo</i>. Puede ser duro, así que mejor prepárate."
-Quest_32_9,Has pillado a Visken con sus secuaces en una pequeña fiesta en la Guarida del Liche — y te ha propuesto un trato oscuro.
+Todo el asunto es, sinceramente, muy vergonzoso."
+Quest_32_1,Blues de la Guarida del Liche
+Quest_32_2,El hombre pálido llamado Visken resulta muy sospechoso. Averigua qué está pasando en su Guarida del Liche.
+Quest_32_3,El guardia de seguridad kobold hace recados fáciles para sacarse un dinero extra. ¿Pero por qué?
+Quest_32_4,Ese caballero oscuro parece tener alguna conexión con Visken. Da mucho miedo.
+Quest_32_5,Está claro que el mercenario Razz trabaja para Visken. De algún modo.
+Quest_32_6,El horripilante crocólisco Kraaid parece trabajar para Visken de algún modo. El hombre pálido debe de ser un tipo extraño para tener semejantes amigos...
+Quest_32_7,Has descubierto que Visken es un poderoso hechicero no-muerto. Un <i>LICHE</i>. Pero ¿qué puedes hacer al respecto?
+Quest_32_8,"Has encontrado varios de los «Ayudantes» de Visken por todo Tolstad. Y el propio hombre pálido debe de ser algún tipo de malvado cerebro en la sombra. Tienes que investigar más: te han dado una pista: visita la Guarida del Liche después de medianoche. <i>Solo</i>. Puede ponerse feo, así que prepárate bien."
+Quest_32_9,"Encontraste a Visken y sus peones celebrando una pequeña fiesta en la Guarida del Liche, y él te ofreció un oscuro trato.
+"
 Quest_33_1,Éxito de culto
-Quest_33_2,"Te ha atacado un asesino. Has sobrevivido, pero el agresor ha huido. La única pista es una máscara esotérica. Prepárate para que vuelva en cualquier momento."
-Quest_33_3,"Caminando solo de noche, te has vuelto a cruzar con el asesino enmascarado. Sea quien sea, tiene toda la pinta de ser un sectario. Como está claro que esperaba a que estuvieras solo, es sin ninguna duda alguien que quiere matarte a ti en concreto."
-Quest_33_4,Te has topado con el asesino en La Ciudad de Abajo. Parece que el atacante enmascarado vigilaba algún pasaje secreto que se adentra muy hacia abajo...
-Quest_33_5,"Has seguido al asesino hasta la Vieja Prisión, en las profundidades bajo la ciudad. La atacante resultó ser Freydis, la hija de Lord Darrow. Así que no te quedó más remedio que dejarla marchar. Ahora toca reunirse con su protector..."
-Quest_33_6,"Al descender aún más, has dado con Trifler en su guarida. Habéis hablado, y parece que él estaba detrás de los ataques, pero todo eso ya es agua pasada.
+Quest_33_2,"Un asesino vino a por tu vida. Sobreviviste, pero el atacante escapó. Sin más pistas que una máscara esotérica, debes estar preparado para que vuelva en cualquier momento."
+Quest_33_3,"Mientras caminabas solo de noche, un asesino enmascarado ha venido a por ti. Sea quien sea, tiene toda la pinta de ser un sectario. Como está claro que esperaba a que estuvieras solo, es sin ninguna duda alguien que quiere matarte a ti en concreto."
+Quest_33_4,Te topaste con el asesino en la Ciudad de Abajo. El atacante enmascarado parecía estar guardando un camino secreto específico que conduce muy hacia abajo...
+Quest_33_5,"Rastreaste al asesino hasta la Vieja Prisión, en las profundidades bajo la ciudad. El atacante resultó ser Freydis, la hija del Lord de las Monedas Darrow. Así que no tuviste más remedio que dejarla ir. Ahora, a conocer a su patrón..."
+Quest_33_6,"Adentrándote cada vez más, te topaste con un Trifler en su guarida. Tuvisteis una charla, y parece que él estaba detrás de los ataques, aunque todo eso ya es agua pasada.
 
-¿Qué vas a hacer? ¿Arrestarle?"
-Quest_34_1,Conflicto de clase
-Quest_34_2,"Tienes muchas opiniones. Ha llegado el momento de elegir un camino.
+¿Qué vas a hacer? ¿Arrestarlo?"
+Quest_34_1,Conflicto de clases
+Quest_34_2,"Tienes opiniones muy firmes. Ahora toca elegir un camino.
 
 <i>Clérigo. Pícaro. Mago.</i> ¿O algo más?"
-Quest_34_3,"Te has proclamado <b>Clérigo</b> de Norvik $CLERIC. Un título sonoro, digno de un auténtico clérigo humano como tú."
-Quest_34_4,Ya has dejado claro $ROGUE que eres un pícaro cabrón. Y nadie puede impedirte ser el mejor sigiloso de Tolstad.
-Quest_34_5,"Por el momento $WIZARD has declarado que eres un mago. Lo cual es cierto. A pesar de las apariencias, tu verdadero talento reside en la magia arcana. Obvio."
-Quest_34_6,"Al manifestar tu vínculo primordial, ya estás listo para llamarte druida en ciernes. El tiempo dirá cuánto te interesa ese camino... a juzgar por lo que le cuentas a la gente, ya $DRUID_Choice."
-Quest_34_7,"Te has proclamado Bardo. Al parecer, un bardo danzarín. Dado tu historial, de ahí podría salir algo de verdad. Por ahora le has contado esto a la gente $BARD_Choice."
-Quest_34_8,"Sobreviviste comiendo un Slogdog y con ello has asimilado los caminos del guerrero primordial: pura rabia y carne cruda sin procesar. En esencia, ya eres un Bárbaro Askanii. Enhorabuena. Has corrido la voz $BARB_Choice."
+Quest_34_3,"Te has proclamado <b>El Clérigo</b> de Norvik {CLERIC}. Es un título grandioso, digno de un auténtico clérigo humano como tú."
+Quest_34_4,Ya lo has dejado claro {ROGUE}: ¡eres un pícaro cabrón! Y nadie puede impedirte ser el tipo más chulo de Tolstad.
+Quest_34_5,"Hasta ahora has dicho, {WIZARD}, que eres un mago. Lo cual eres. A pesar del disfraz, tu verdadero talento reside en lo Arcano. Obviamente."
+Quest_34_6,"Tras demostrar tu sintonía Primordial, ya estás listo para llamarte druida en ciernes. El tiempo dirá si este camino te resulta interesante de alguna manera... contándoselo a la gente, {DRUID_Choice}."
+Quest_34_7,"Te has declarado Bardo. Un bardo bailarín, al parecer. Teniendo en cuenta tu historial, quizás acabes convirtiendo esto en algo legítimo. De momento, se lo has contado a la gente {BARD_Choice}."
+Quest_34_8,"Sobreviviste a comer el Slogdog y así aprendiste los caminos del guerrero primigenio. Uno lleno de furia y carnes sin procesar. Por eso, básicamente ya eres un Bárbaro Askanii. Felicidades. Has extendido la palabra {BARB_Choice} veces."
 Quest_34_9,Te has encontrado a ti mismo. Enhorabuena.
-Quest_35_1,El Fénix Encuadernado
-Quest_35_2,"¡Después de tus aventuras en el río, el viejo libro de hechizos ha quedado irrecuperable! Busca a un maestro que pueda encuadernarlo de nuevo.
+Quest_35_1,Folio del Fénix
+Quest_35_2,"Después de tu aventura en el río, ¡tu viejo libro de hechizos ha quedado destrozado! Encuentra a alguien que pueda reencuadernarlo.
 
-<b>¡Arregla el maldito libro de hechizos!</b>"
-Quest_35_3,"Has encontrado a un encuadernador en el Mirador del Callejón del Agua. Reparará tu libro de oraciones, pero te cobrará 250 coronas. Y no lo tendrá listo hasta la mañana siguiente. O más bien hasta el mediodía, porque es de los que trasnoche. Al parecer, los noctámbulos viven de noche. O quizá sea simplemente un rasgo del gremio encuadernador. No le juzgues."
-Quest_35_4,Has conseguido recuperar tu libro de oraciones: encuadernado de nuevo y reluciente como si fuera nuevo. ¡Esto ayudará muchísimo a memorizar hechizos!
-Quest_36_1,Familia Primordial
-Quest_36_2,Convence a Nessan de que te enseñe magia primordial. Si es que eso te interesa en absoluto.
-Quest_36_3,"Te has sintonizado con los Hilos primigenios y has demostrado tu valía: Nessan lo ha reconocido. Ahora eres un druida en ciernes, al menos a sus ojos."
-Quest_36_4,"Has salvado a un recolector de setas en el camino de La Costa Subterránea. Sin duda, eso te acerca a la naturaleza."
-Quest_36_5,Nessan te ha invitado a sus quedadas druídicas habituales. Justo lo que necesita un hombre de 27 años para hacer nuevos amigos.
-Quest_38_1,El guardián de la cripta
-Quest_38_2,"En las criptas se esconde un poderoso hechicero llamado Bondavol.
+<b>Arregla tu libro de hechizos destrozado, ¡de una vez!</b>"
+Quest_35_3,"Encontraste un encuadernador en Mirador del Callejón del Agua. Arreglará tu libro de oraciones, pero tendrás que pagarle 250 coronas por el trabajo. Y le llevará hasta la mañana siguiente. O más bien la tarde, ya que es un búho. Parece que son nocturnos. O quizás sea cosa de los encuadernadores. No seas prejuicioso."
+Quest_35_4,"Conseguiste recuperar tu libro de oraciones, ahora reencuadernado y en un estado impecable. ¡Esto debería ayudar mucho a memorizar hechizos!"
+Quest_36_1,Pariente Primigenio
+Quest_36_2,Convence a Nessan de que te enseñe magia primigenia. Si te apetece.
+Quest_36_3,"Te sintonizaste con los Hilos primordiales, demostrándote ante Nessan. Ahora eres un druida muy novato, al menos a sus ojos."
+Quest_36_4,Has salvado a un hombre-hongo en el Camino de la Costa Subterránea. Sin duda esto te alinea con la naturaleza.
+Quest_36_5,Nessan te ha invitado a una reunión periódica de druidismo. Justo lo que necesita un hombre de 27 años para hacer más amigos.
+Quest_38_1,Guardián de la cripta
+Quest_38_2,"Hay un poderoso lanzador de hechizos llamado Bondavol escondido en las criptas.
 
-<b>Tienes que encontrarle.</b>"
-Quest_38_3,"Has tenido una estupenda conversación con Bondavol, el semiliche. Solo estaba un poco loco."
-Quest_39_1,Las minas perdidas de Tul'Amon
-Quest_39_2,"Un gnomo llamado Akzel busca la legendaria mina perdida que se supone está en algún lugar del túnel del suroeste. Pero la TPI no le deja pasar.
+<b>Tienes que encontrarlo.</b>"
+Quest_38_3,"Tuviste una encantadora conversación con Bondavol, el semiliche. Solo estaba algo loco."
+Quest_39_1,Minas Perdidas de Toul'Amon
+Quest_39_2,"Un enano llamado Akzel busca la legendaria mina perdida que se supone está en algún lugar del túnel del suroeste. Pero la TPI no le deja pasar. 
 
-Encuentra el símbolo del sol o, en su defecto, un ""santuario"", y luego infórmale para recibir la recompensa."
-Quest_39_3,Has encontrado un antiguo santuario de temática felina que te ha obsequiado con un poema.
-Quest_39_4,Akzel ha comprendido que buscaba en el sitio equivocado. Pero el poema parece haberle dado una pista de dónde seguir buscando: te invita a unirte a él dentro de un par de meses para una expedición de verdad.
-Quest_40_1,La agenda filógina
-Quest_40_2,Las mujeres. Están <i>en todas partes</i>. Tu valía como hombre solo se mide por su admiración. ¿El objetivo? Conseguir una cita. De verdad. Buena suerte.
-Quest_40_3,"Has logrado que la agente Viira, el apuesto orco de los Caminantes Libres, te prometa una cita. Eso sí, solo después de las elecciones. Así que de momento puedes respirar tranquilo."
-Quest_40_4,"De alguna manera has convencido al guerrero celestial Ettir de que salga contigo de cita, dentro de un par de semanas más o menos. O eso crees. Quizá. ¡Buen trabajo!"
-Quest_40_5,"Mungor, la jardinera y guardia de la TPI, se quedó prendada de un hombre de amarillo. Tendrás que vengar su honor para demostrar tu hombría..."
-Quest_40_6,"Has vengado el honor de Mungor y te has ganado su respeto como hombre. Ha accedido a un ""combate de entrenamiento"" (¿algo así como una cita?) después de las elecciones. ¡Qué suertudo!"
+Encuentra el símbolo del sol o, en su defecto, 'el santuario', y luego infórmale para recibir la recompensa."
+Quest_39_3,Encontraste un antiguo santuario con temática felina que te regaló un poema.
+Quest_39_4,Akzel se dio cuenta de que estaba buscando en el lugar equivocado. Pero el poema parecía haberle dado una pista sobre dónde buscar a continuación: te invita a unirte a él dentro de un par de meses para una expedición en condiciones.
+Quest_40_1,Agenda Filógina
+Quest_40_2,Mujeres. Están <i>en todas partes</i>. Tu valía como hombre depende únicamente de la admiración que te profesen. ¿Tu objetivo? Conseguir una cita. Una cita de verdad. Buena suerte.
+Quest_40_3,"Conseguiste negociar una cita con la Agente Viira, ¡la apuesta orca Caminante Libre! Eso sí, no será hasta después de las elecciones. Así que por ahora no hay que preocuparse por eso."
+Quest_40_4,"De algún modo, lograste convencer a la guerrera celestial Ettir de salir contigo, dentro de unas semanas más o menos. O al menos, eso crees que pasó. Quizás. ¡Buen trabajo!"
+Quest_40_5,"Moongore, el guardián-jardinero de la TPI, fue hechizado por un hombre de amarillo. Debes vengar su honor para demostrar tu valía..."
+Quest_40_6,"Vengaste el honor de Moongore y ganaste su respeto, como hombre. Acordó quedar para un «combate de entrenamiento» (¿básicamente una cita?) después de las elecciones. ¡Qué suerte la tuya!"
 ,
 ,
 ,
-Quest_41_1,La esencia del bouquet
-Quest_41_2,"Nirli la ministrela posee un magnífico tocado de flores. Tiene que ser tuyo.
+Quest_41_1,Esencia de inflorescencia
+Quest_41_2,"Casi la Juglaresa es la dueña de una gloriosa corona de flores. Tiene que ser tuya.
 
-<b>Hazte con la corona de flores.</b>"
-Quest_41_3,"Nirli te ha pedido que le ayudes a renovar el contrato de alquiler, nada menos que con Lady Sageleaf. Vaya, vaya."
-Quest_41_4,Has conseguido la corona de flores. Ahora puedes llevarla puesta y sentirte uno con la naturaleza.
-Quest_41_5,Has renovado el alquiler de Nirli. Se alegró muchísimo. Ahora llevas tu corona de flores sin ningún cargo de conciencia.
-Quest_42_1,Trescientas monedas
-Quest_42_2,"Has encontrado un cadáver en el Mausoleo. Parece reciente: Revivificar aún es posible. Eso sí, costará una suma considerable, casi el alquiler de un mes entero."
-Quest_42_3,Has logrado devolver la vida al anciano. Parecía sobre todo irritado y se marchó sin dar las gracias.
-Quest_42_4,"Resultó que ese hombre era el padre de Rollo y Arn. Tras la resurrección se puso en contacto con ellos, pero cada uno siguió su propio camino."
+<b>Hazte con la Corona de Flores.</b>"
+Quest_41_3,Nearly estuvo a punto de pedirte que le consiguieras una prórroga en el alquiler de parte de Lady Sageleaf. Menudo lío.
+Quest_41_4,Conseguiste la corona de flores. Ahora puedes ponértela y sentirte en paz con la naturaleza.
+Quest_41_5,Conseguiste la prórroga del alquiler para Nearly. Estaba muy contenta. Ahora puedes llevar tu corona de flores con una conciencia maravillosamente tranquila.
+Quest_42_1,Trescientas Piezas
+Quest_42_2,Encontraste un cadáver en la Guarida del Liche. Parece reciente y listo para Revivificar. Aunque traerle de vuelta costaría bastante dinero... ¡casi el alquiler de un mes!
+Quest_42_3,"Conseguiste traer de vuelta al viejo. Parecía molesto contigo sobre todo, y se marchó sin siquiera darte las gracias."
+Quest_42_4,"Resulta que aquel hombre era el padre de Rollo y Arn. Se puso en contacto con ellos tras su resurrección, pero ellos rompieron por su cuenta y siguieron su propio camino."
 ,
-Quest_43_1,Un acertijo sencillo
-Quest_43_2,"La esfinge borracha de la taberna 'La taberna de La Esfinge Borracha' te ha propuesto otro acertijo: si lo resuelves, tendrás acceso a su cámara del tesoro. ¿Aceptas el reto?"
-Quest_43_3,La esfinge insinúa que la única forma de resolver el acertijo es realizar alguna acción. Algo que vaya más allá del simple <i>diálogo</i>...
-Quest_43_4,"Has abierto la puerta de la cámara del tesoro que hay detrás de la esfinge. Bastante sencillo, ¿verdad? Pero ahora... ¿qué habrá dentro?"
-Quest_43_5,"Has obtenido la Baraja de las muchas cosas de la cámara del tesoro. Interesante, ¿no? Quizá saques un par de cartas. O quizá no sea buena idea."
+Quest_43_1,Un Acertijo Fácil
+Quest_43_2,"La esfinge borracha de la Esfinge Borracha te ha propuesto otro acertijo: si lo resuelves, accederás a su bóveda. ¿Estás a la altura del reto?"
+Quest_43_3,La esfinge insinúa que la única forma de resolver su acertijo es realizar algún tipo de acción. Algo que va más allá del alcance de un simple <i>diálogo</i>...
+Quest_43_4,"Abriste la puerta de la bóveda que había detrás de la esfinge. Ha sido bastante fácil, ¿verdad? Pero ahora... ¿qué hay dentro?"
+Quest_43_5,"Recibiste la Baraja de las muchas cosas dentro de la bóveda. Curioso, ¿verdad? Quizás deberías sacar una carta o dos. O quizás no."
 ,
-Quest_44_1,La perdida 6.ª edición
-Quest_44_2,"El erudito Snurre Appledent te ha encargado que consigas un ejemplar raro del <i>Libro de la Mente</i> de Cividix, que supuestamente se encuentra en algún lugar de las mazmorras de La Ciudad de Abajo."
-Quest_44_3,"Has encontrado la Biblioteca Viviente y has extraído ese libro raro de sus estantes. Es un poderoso tomo mágico, pero Snurre te permite quedártelo. Solo necesita copiar el prólogo."
-Quest_44_4,"Cuando Snurre intentó copiar el prólogo, el espíritu del propio Cividix, invocado de forma esotérica, estuvo a punto de tomar forma física. Pero lo superaste. Te quedaste un poco ""habitado"", pero lo superaste, permitiendo que copiara el prólogo y obteniendo una profunda comprensión de los secretos de Cividix."
-Quest_44_5,"Cuando Snurre intentó copiar el prólogo, el espíritu del propio Cividix, invocado de forma esotérica, estuvo a punto de tomar forma física y poseer a Snurre. Al final le hicieron un exorcismo y pudo tanto copiar el prólogo como obtener una profunda comprensión de los secretos de Cividix."
+Quest_44_1,La Sexta Edición Perdida
+Quest_44_2,"El Esc. Snurre Appledent te ha encomendado recuperar un ejemplar raro del <i>Libro de la Mente</i> de Cividix, que supuestamente se encuentra en algún lugar de los calabozos de la Ciudad de Abajo."
+Quest_44_3,"Encontraste la Biblioteca Viviente y recuperaste este raro libro de sus estantes. Es un poderoso tomo mágico, pero Snurre te dejará quedártelo. Solo quiere copiar el prólogo."
+Quest_44_4,"Mientras Snurre intentaba copiar el prólogo, el espíritu de Cividix, invocado esotericamente, estuvo a punto de corporeizarse. Pero lo manejaste. Te poseyeron un poco, pero lo manejaste, permitiéndole tanto copiar el prólogo como obtener un conocimiento profundo de los secretos de Cividix."
+Quest_44_5,"Mientras Snurre intentaba copiar el prólogo, el espíritu de Cividix, invocado esotericamente, estuvo a punto de corporeizarse y poseyó a Snurre en el proceso. Al final fue exorcizado, y logró tanto copiar el prólogo como obtener un conocimiento profundo de los secretos de Cividix."
 ,
-Quest_46_1,Anuncios por palabras de misiones
-Quest_46_2,¡Misiones de clase! Todo con el fin de profundizar en tu comprensión del arquetipo mítico particular que va creciendo en tu mente.
-Quest_46_3,¡CLÉRIGO! El magistrado Darrow te ha pedido que realices una tarea clerical. Baja hasta Mirador de Waterlane y desciende las escaleras; Ettir estará esperando.
-Quest_46_4,¡PÍCARO! De pronto te das cuenta de que la gente deja un montón de objetos de valor tirados por sus apartamentos todo el día. ¡Ve a Cruce del Pilar y empieza a saquear!
-Quest_46_5,"¡MAGO! Hay un misterio por desvelar, un misterio esotérico. Ve a investigar tres fuentes de libros: una en la Torre de la Guardia, otra en la Guarida de Visken y otra en el Despacho de Snurre."
-Quest_46_6,¡DRUIDA! Aprende los caminos del susurro de las hojas y la fotosíntesis gimiente. Habla con tres plantas por todo Tolstad y pregúntale a cada una: ¿qué ES el ÁRBOL DEL MUNDO?
-Quest_46_7,"¡BÁRBARO! Estás de cacería. Lo estás sintiendo. Restos físicos por todas partes. Sigue el rastro. Al final, aprenderás una profunda verdad sobre la FURIA de la BANDA."
-Quest_46_8,"¡BARDO! Puedes bailar si quieres; solo asegúrate de que todos lo vean. Mirando fijamente, maravillados. ¡En la taberna! Pero antes, asegúrate de que Nearly esté tocando un instrumento esotérico..."
-Quest_46_9,"Cumpliste con tu deber clerical de forma SOBRESALIENTE. Si alguna vez hubo alguna duda, queda disipada. En sentido metafórico.
+Quest_46_1,Clasificados de Misiones
+Quest_46_2,¡Misiones de clase! Todo para profundizar en tu comprensión del arquetipo mítico concreto que va arraigando en tu mente.
+Quest_46_3,¡CLÉRIGO! El Magistrado Darrow te ha pedido que realices una tarea clerical. Ve a Mirador del Callejón del Agua y baja las escaleras: Ettir te estará esperando.
+Quest_46_4,¡PÍCARO! De repente te das cuenta de que la gente deja un montón de objetos de valor tirados por sus apartamentos todo el día. ¡Ve a Cruce del Pilar y empieza a saquear!
+Quest_46_5,"¡MAGO! Hay un misterio por desvelar, un misterio esotérico. Ve a investigar tres fuentes bibliográficas: una en la Torre de Guardia, otra en la Guarida de Visken y otra en el Despacho de Snurre."
+Quest_46_6,¡DRUIDA! Instrúyete en los caminos de las hojas susurrantes y la fotosíntesis quejumbrosa. Habla con tres plantas de Tolstad y pregúntale a cada una: ¿qué ES el ÁRBOL DEL MUNDO?
+Quest_46_7,"¡BÁRBARO! Estás de caza. Lo presientes. Por todas partes... restos físicos. Sigue el rastro. Al final, descubrirás una profunda verdad sobre la FURIA de la BANDA."
+Quest_46_8,"¡BARDO! Puedes bailar si quieres, pero asegúrate de que todos lo vean. Que te miren boquiabiertos. ¡En la taberna! Pero antes, procura que Nearly esté tocando un instrumento esotérico..."
+Quest_46_9,"Cumpliste tu deber clerical de forma SOBRESALIENTE. Si alguna vez hubo dudas, han quedado disipadas. En el sentido metafórico.
 
-TÚ ERES EL CLÉRIGO."
-Quest_46_10,"¡Lo has conseguido! Has redistribuido la riqueza a manos del mayor PÍCARO que jamás haya honrado a esta ciudad. ¡Buen trabajo!
- ¿Lo mejor? ¡También tienes una invitación al GREMIO DE LADRONES! Solo tienes que reunirte con tu contacto el día de las elecciones. ¡Espéralo con ganas!"
-Quest_46_11,Resulta que el Gremio de Ladrones era una trampa para incautos. ¡Vaya! Al menos saliste ileso. Quizás algún día haya un verdadero Gremio de Ladrones al que puedas unirte...
-Quest_46_12,"Ahora estás más cerca de la verdad del poder Arcano de lo que jamás has estado. Con el tiempo, tú solo te erigirás como el MAGO dominante de la Costa Esotérica. Primero, debes estudiar más. En cuanto terminen las elecciones, claro está."
-Quest_46_13,"Uñas sobre la corteza. Ahora comprendes que el sendero de un DRUIDA no es un camino fácil. Algún día elegirás si realmente es la vida que deseas llevar: dedicarte, por entero, a comulgar con lo Primordial."
-Quest_46_14,"La Furia está dentro. Mil zarcillos escarbando en la tierra. Eres el BÁRBARO de Askanii. Kha-Ymor te habla.
+ERES EL CLÉRIGO."
+Quest_46_10,"¡Lo has conseguido! Has redistribuido la riqueza en manos del mayor PÍCARO que jamás haya honrado esta ciudad. ¡Buen trabajo!
+ ¿Lo mejor? ¡También has conseguido una invitación al GREMIO DE LADRONES! Solo tienes que reunirte con tu contacto el día de las elecciones. ¡Qué emoción!"
+Quest_46_11,Resulta que el Gremio de Ladrones era una trampa. ¡Uy! Al menos saliste ileso. Quizás algún día haya un Gremio de Ladrones de verdad al que puedas unirte...
+Quest_46_12,"Ahora estás más cerca que nunca de la verdad del poder Arcano. Con el tiempo, solo tú te alzarás como el MAGO dominante de la Costa Esotérica. Primero, debes estudiar más. En cuanto acaben las elecciones, eso sí."
+Quest_46_13,"Uñas sobre la corteza. Ahora ves que el camino del DRUIDA no es una senda fácil. Algún día elegirás si de verdad es la vida que deseas llevar: entregarte, todo tú, a la comunión con lo Primordial."
+Quest_46_14,"La Furia está dentro. Mil zarcillos que excavan la tierra. Eres el BÁRBARO de Askanii. Kha-Ymor te habla.
 
-Esta es tu vocación.
+Esta es tu llamada.
 "
-Quest_46_15,"Vaya. Bueno, después de todo un poco de magia bárdica no era pedir demasiado. La actuación en sí misma es un poco como los cánticos o encantamientos esotéricos. Quizás si empiezas a bailar aún más en el futuro, te conviertas en un legendario BARDO... Eso sería algo grande, ¿verdad?"
+Quest_46_15,"Vaya. Bueno, al final un poco de magia bárdica no era pedir demasiado. La actuación en sí ya es algo así como un cántico o un conjuro esotérico. Quizás, si empiezas a bailar aún más en el futuro, acabes convirtiéndote en un BARDO legendario. Eso sí que sería algo, ¿no?"
 ,
-Quest_47_1,Mazmorra de la cita
-Quest_47_2,Has recogido un extraño artefacto en las ruinas bajo la ciudad. Parece estar bloqueado tras un requisito insólito: dos personas con inclinaciones románticas deben tocar el Orbe a la vez; solo a través de la CONEXIÓN se revelará la RIQUEZA.
-Quest_47_3,"Le mostraste el Orbe a Isk y lo examinó. Su conclusión: contiene una mazmorra. Un laberinto cambiante de mazmorra, creado como algún tipo de desafío. Si lo desafías y triunfas, podrías ganar un gran premio. Pero, ¿con quién lo desbloqueas?"
-Quest_47_4,Desafiasteis al Orbe y los dos fuisteis transportados a la Mazmorra de la Cita. Ahora solo queda una pregunta: ¿cómo diablos se gana?
-Quest_47_5,"Sobreviviste a la extraña minimazmorra junto a la Agente Viira. Por desgracia, en esta ocasión no lograsteis desbloquear el tesoro que alberga en su interior, así que no pudisteis repartiros las ganancias. Al menos por esta vez."
-Quest_47_6,Sobreviviste a la extraña minimazmorra junto a Moongore. No pareció importar que aprendierais un montón el uno del otro; así que quién sabe qué nivel de 'conexión' hace falta para que la cosa se abra de verdad.
-Quest_47_7,"Sobreviviste a la extraña minimazmorra junto a Olzis. Tal como ella anticipó, no lograsteis desbloquear el tesoro del interior; la próxima vez probablemente deberías intentarlo con una pareja más verosímil. ¡Aun así fue divertido!"
-Quest_47_8,"Sobreviviste a la extraña minimazmorra junto a tu compañero celestial Ettir. No lograsteis desbloquearlo del todo, pero quizás sea porque el amor verdadero solo brota con el tiempo, o alguna tontería por el estilo."
-Quest_47_9,"Ahora ves un temporizador en el orbe: en 584 días podrás intentar el desafío de nuevo con una nueva pareja o con la misma.
+Quest_47_1,Mazmorra de Citas
+Quest_47_2,Has recogido un extraño artefacto en las ruinas bajo la ciudad. Parece estar bloqueado tras un extraño requisito: dos personas con inclinaciones románticas deben tocar el Orbe a la vez. Solo a través de la CONEXIÓN se revelará la RIQUEZA.
+Quest_47_3,"Le enseñaste el Orbe a Isk y lo examinó. Su conclusión: contiene una mazmorra. Una mazmorra cambiante hecha un caos, creada como una especie de desafío. Si te enfrentaras a ella y salieras victorioso, podrías ganar un gran premio. Pero ¿con quién lo desbloqueas?"
+Quest_47_4,Desafiaste al Orbe y los dos fuisteis transportados a la Mazmorra de Citas. Ahora solo queda una pregunta: ¿cómo demonios se gana?
+Quest_47_5,"Sobreviviste a la extraña Minimazmorra junto a la Agente Viira. Por desgracia, esta vez no llegasteis a desbloquear el tesoro que haya dentro, así que no pudisteis repartiros las ganancias. Esta vez, al menos."
+Quest_47_6,"Sobreviviste a la extraña Minimazmorra junto a Moongore. No pareció importar que aprendierais un montón el uno del otro, así que vete a saber qué nivel de 'conexión' hace falta para que el chisme se abra de verdad."
+Quest_47_7,"Sobreviviste a la extraña Minimazmorra junto a Olzis. Sin embargo, tal como ella había previsto, no lograsteis desbloquear el tesoro de su interior; la próxima vez deberías probar con una pareja más verosímil. ¡Pero fue divertido!"
+Quest_47_8,"Sobreviviste a la extraña Minimazmorra junto a tu compañera angelical Ettir. No conseguisteis desbloquearla del todo, pero quizá sea porque el amor verdadero solo brota con el tiempo, o alguna chorrada por el estilo."
+Quest_47_9,"Ahora ves un temporizador en el orbe: dentro de 584 días podrás volver a intentar el desafío con una pareja nueva o con la misma.
 
-Quizás para entonces te hayas acercado lo suficiente a alguien como para abrir este Orbe de verdad."
+Quizá para entonces te hayas acercado lo suficiente a alguien como para abrir este Orbe de verdad."
 ,
-Quest_48_1,Mimetismo precario
-Quest_48_2,"Al parecer Meek podría cambiar de forma para adaptarse a tus gustos, pero hay un requisito: ¡gemas! Alimenta a Meek con gemas de diferentes variedades para obtener de él diversos efectos."
-Quest_48_3,"Has alimentado a Meek con un rubí, haciéndolo mucho más robusto. También te sientes más corpulento cuando lo llevas puesto."
-Quest_48_4,"Has alimentado a Meek con un topacio, haciéndolo mucho más veloz. ¡Ninguna trampa se aprovechará de ti ahora! Probablemente."
-Quest_48_5,"Has alimentado a Meek con un jaspe, haciéndolo mucho más resistente. Es casi como llevar una armadura de placas alrededor del cuello."
-Quest_48_6,"Has alimentado a Meek con un zafiro, haciéndolo mucho más centrado; casi hasta el punto de poder mantener una conversación verdaderamente racional."
-Quest_48_7,"Has alimentado a Meek con una esmeralda, haciéndolo mucho más capaz de comprender el mundo exterior a la mazmorra."
-Quest_48_8,"Has alimentado a Meek con una amatista, haciéndolo mucho, mucho más 'galán'. Sí. 'Galán'. El Mímico es 'galán'. Disfruta de tu mímico 'galán'."
+Quest_48_1,Mimetismo Mísero
+Quest_48_2,"Al parecer, Meek podría cambiar de forma para adaptarse a tus gustos, pero hay un requisito: ¡gemas! Dale de comer a Meek gemas de distintas variedades para obtener de él distintos efectos."
+Quest_48_3,"Le has dado de comer un rubí a Meek, lo que lo ha vuelto mucho más robusto. Además, te sientes más fornido cuando lo llevas puesto."
+Quest_48_4,"Le has dado de comer un topacio a Meek, lo que lo ha vuelto mucho más rápido. ¡Ninguna trampa podrá contigo ahora! Probablemente."
+Quest_48_5,"Le has dado de comer un jaspe a Meek, lo que lo ha vuelto mucho más resistente. Es casi como llevar una armadura de placas alrededor del cuello."
+Quest_48_6,"Le has dado de comer un zafiro a Meek, lo que lo ha vuelto mucho más centrado, casi hasta el punto de poder mantener una conversación verdaderamente racional."
+Quest_48_7,"Le has dado de comer una esmeralda a Meek, lo que lo ha vuelto mucho más capaz de comprender el mundo fuera de la mazmorra."
+Quest_48_8,"Le has dado de comer una amatista a Meek, lo que lo ha vuelto muchísimo más 'galán'. Sí. 'Galán'. El Mímico es 'Galán'. Disfruta de tu mímico 'galán'."

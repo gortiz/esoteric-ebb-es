@@ -41,9 +41,9 @@ Popup_38,WIS,Solo un vasto vacío en esa dirección.
 Popup_39,STR,"Piezas de Norvik, dispersas más lejos — también aquí."
 Popup_40,CON,¡Bah!
 Popup_41,INT,Esto no es material.
-Popup_42,DEX,Lo esotérico realmente acaba de robar uno de estos apartamentos. Maldita sea.
-Popup_43,WIS,Esto es el limbo. <i>El Más Allá</i>.
-Popup_44,CON,TEME ESTE LUGAR. MÁRCHATE RÁPIDO.
+Popup_42,DEX,"Lo esotérico se ha llevado uno de estos apartamentos, así sin más. Joder."
+Popup_43,WIS,Esto es el limbo. El <i>Más Allá</i>.
+Popup_44,CON,TEME ESTE LUGAR. VETE DEPRISA.
 Popup_45,STR,Un lugar en el corazón de la mente de un dragón.
 Popup_46,CON,HEIRWATH. EL PRIMER HUÉSPED.
 Popup_47,INT,Fueron los drake-kin quienes quebraron por primera vez a las Bestias de Jor.
@@ -57,7 +57,7 @@ Popup_54,INT,Los distintos tronos de dragón del Viejo Diminor.
 Popup_55,CON,"Hoy, esta es una tierra maldita."
 Popup_56,STR,Tu tierra natal.
 Popup_57,CHA,Divinii Torum.
-Popup_58,CON,Askan
+Popup_58,CON,Askan.
 Popup_59,INT,Vyz-Kha.
 Popup_60,INT,El Paso de Tol.
 Popup_61,STR,Puerto de Urth.
@@ -65,7 +65,7 @@ Popup_62,CHA,"<i>La Fortaleza</i>. Seguía ahí hace mil años, ¿eh?"
 Popup_63,CHA,Punta de Jor.
 Popup_64,STR,Este tío... ¡simplemente no se mueve!
 Popup_65,DEX,"¡Oye, puedes caminar por aquí!"
-Popup_66,INT,Ruinas del Toulin'Catl.
+Popup_66,INT,Ruinas del Toulin'catl.
 Popup_67,DEX,Vaya caída más larga.
 Popup_68,CON,Tu estómago se revuelve.
 Popup_69,DEX,El trol debe de haber saqueado a algún mercader de la Costa Subterránea.
@@ -106,7 +106,7 @@ Popup_103,WIS,"Casi muerto, pero todavía no."
 Popup_104,INT,Una distinción académica <i>de la Mancomunidad de Fordnip</i>.
 Popup_105,STR,Dibujos de niños en la pared.
 Popup_106,DEX,"«Que esto esté en el almacén para mañana, o te haré personalmente responsable, Gôtfred.»"
-Popup_107,DEX,"La nota sobre estos cajones está firmada: <i>Tu leal servidor, Agente Viira.</i>"
+Popup_107,DEX,"La nota sobre estos cajones está firmada: <i>Tu leal servidora, Agente Viira.</i>"
 Popup_108,CON,Profundo. Grave. <i>La Campana de Callejón del Agua</i>.
 Popup_109,INT,Nadie puede negar el genio arquitectónico de los enanos.
 Popup_110,DEX,"¡Cuidado, no te acerques demasiado...!"
@@ -130,7 +130,7 @@ Popup_127,STR,Necesitas rezar.
 Popup_128,WIS,Un jarrón sellado. Está marcado como «eliminación de órganos».
 Popup_129,INT,El aire aquí dentro es fresco. Un efecto esotérico.
 Popup_130,STR,Un lugar donde la MUERTE termina.
-Popup_131,DEX,Mercancía importada. El destinatario figura como «TPI».
+Popup_131,DEX,Mercancía importada. El destinatario figura como 'TPI'.
 Popup_132,STR,Una montaña de manzanas.
 Popup_133,WIS,Este lleva la etiqueta «VARIOS».
 Popup_134,INT,Un cristal luminoso. Un objeto mágico muy común.
@@ -138,7 +138,7 @@ Popup_135,OBJ,La puerta está atrancada. No hay forma de entrar aquí.
 Popup_136,STR,Seguro que hay algún tipo de dios en la máquina.
 Popup_137,OBJ,"""Ese <i>hijo de puta</i>. ¡Tiene todo un TESORO aquí detrás!"""
 Popup_138,STR,"Triple D. El hombre, el mito, el chaval que está como una cabra."
-Popup_139,OBJ,«Espera... ¿este túnel está conectado con la TETERÍA?»
+Popup_139,OBJ,"""Espera... ¿este túnel está conectado con la TETERÍA?"""
 Popup_140,STR,¡El Matadragones! Menuda obra de arte.
 Popup_141,DEX,"Dice, <i>Joanna, CEO. Maior quam ullus rex.</i>"
 Popup_142,INT,Parece un aglutinador de aire vourgeniano. Probablemente falsificado.
@@ -154,13 +154,13 @@ Popup_151,STR,Te mira.
 Popup_152,STR,Aquí no encontrarás a tu dios.
 Popup_153,WIS,"Hombres trabajando, bajo el estandarte verde de los Azgal."
 Popup_154,DEX,Sirvientes. Los oyes hablar de lo cabrón que es Darrow.
-Popup_155,Akzel,"«¡Disfruta, Romulus! Ya te llevarás las sobras...»"
-Popup_156,Alfoz,«¡Empuña el Martillo! ¡Por una COSTA VERDE! <shake>¡EL AZGALISMO PARA SIEMPRE!</shake>»
+Popup_155,Akzel,"""¡Disfruta, Romulus! Ya te llevarás las sobras..."""
+Popup_156,Alfoz,"""¡Empuña el Martillo! ¡Por una COSTA VERDE! <shake>¡EL AZGALISMO PARA SIEMPRE!</shake>"""
 Popup_157,Brr,"""<i>¿Bi-ci-cleta...?</i>"""
 Popup_158,Frey,"""¡No! De ninguna manera. Ni hablar, <i>papá</i>."""
-Popup_159,Meri,"«¡Oh, las elecciones! ¡Qué <shake>ALEGRÍA</shake>!»"
+Popup_159,Meri,"""¡Oh, las elecciones! ¡Qué <shake>ALEGRÍA</shake>!"""
 Popup_160,Nearly,"""<i>Encerrada de paso en paso, ella me mantiene aquí abajo...</i>"""
-Popup_161,Viira,El orco te observa con gran interés.
+Popup_161,Viira,La orca te observa con gran interés.
 Popup_162,Kull,"""<i>Terve.</i>"""
 Popup_163,CON,Esto requiere agallas.
 Popup_164,WIS,"Puedes ver el apartamento desde aquí, al otro lado del río."
@@ -180,8 +180,8 @@ Popup_177,OBJ,"<i>Oh, esos pobres sueños forjados con fervor y duda...</i>"
 Popup_178,DEX,Los aposentos de la Lady. Sus favoritos tienen el privilegio de vivir sobre el suelo.
 Popup_179,STR,¿Incursiones? Claro.
 Popup_180,STR,Todavía no.
-Popup_181,OBJ,«Raro. Carro no caber en agujero. ¿Agujero malo?»
-Popup_182,OBJ,«No. No puedo ayudar desde este lado.»
+Popup_181,OBJ,"""Raro. Carro no caber en agujero. ¿Agujero malo?"""
+Popup_182,OBJ,"""No. No puedo ayudar desde este lado."""
 Popup_183,INT,Muy esotérico.
 Popup_184,CON,Están sufriendo las consecuencias de una decisión terrible. Qué familiar resulta.
 Popup_185,DEX,¡A ver qué hay de bueno!
@@ -199,12 +199,12 @@ Popup_196,INT,Estas paredes son arquitectura enana robusta. Moderna. Del períod
 Popup_197,WIS,Un olor a humedad emana de este pasaje. ¿Fúngico?
 Popup_198,CON,Malvado. Pero no hostil. Ten cuidado.
 Popup_199,DEX,El saliente es resbaladizo. ¡Cuidado!
-Popup_200,OBJ,"«¿Los trabajadores del muelle? Sí, las copas gratis deberían bastar.»"
+Popup_200,OBJ,"""¿Los trabajadores del muelle? Sí, las copas gratis deberían bastar."""
 Popup_201,DEX,¡Lárgate de aquí!
 Popup_202,WIS,Las raíces van más hondo de lo que puedes imaginar...
 Popup_203,WIS,Deberías disculparte por esto.
 Popup_204,CHA,Esto está por debajo de ti. Vuelve al camino.
-Popup_205,OBJ,«Bienvenido al jardín...»
+Popup_205,OBJ,"""Bienvenido al jardín..."""
 Popup_206,CON,Vas a vomitar.
 Popup_207,CON,¿Qué pasaría si saltaras?
 Popup_208,STR,El Puente del Medio. Conecta con el Palacio y con el resto del sur de Norvik.
@@ -218,12 +218,12 @@ Popup_215,WIS,Un rincón de Norvik que sigue en pie desde la Era de las Puertas.
 Popup_216,CHA,El nombre de la tetería es ilegible.
 Popup_217,STR,Las altas murallas enanas de Tolstad. Una proeza de ingeniería asombrosa.
 Popup_218,CHA,Las bicis molan. Deberías montar en bici más a menudo.
-Popup_219,Borgo,<b>«Soldado.»</b>
+Popup_219,Borgo,"<b>""Soldado.""</b>"
 Popup_220,Razz,"""<i>Tsk</i>."""
 Popup_221,Kraaid,"""<i>Kraaid</i> sentir gran anticipación..."""
-Popup_222,Ost,«¡Clérigo hablar con maestro. Ahora!»
+Popup_222,Ost,"""¡Clérigo hablar con maestro. Ahora!"""
 Popup_223,Visken,"""Buenos días, Cleric."""
-Popup_224,Ost,«Humano no causar problemas.»
+Popup_224,Ost,"""Humano no causar problemas."""
 Popup_225,STR,El Río te l l a m a.
 Popup_226,WIS,"A pesar del aire húmedo, ninguno de los libros muestra señales de deterioro."
 Popup_227,WIS,Voces arriba. Y olor a sal.
