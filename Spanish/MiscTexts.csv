@@ -2,7 +2,7 @@ ID,Speaker,ES
 LanguageDropdown,,Español
 FallbackLanguage,,EN
 DC,,CD
-dc_smallcaps,,CD
+dc_smallcaps,,cd
 You,,Tú
 Yes,,Sí
 No,,No
@@ -36,9 +36,9 @@ Item_Gained,,Objeto obtenido: '{0}'.
 Feat_Unlocked,,Dote desbloqueada: '{0}'
 Feat_Unlocked_NoName,,Dote desbloqueada
 Feat_EmptySlot,,[Ranura de dote vacía]
-QuestPoint_Added,,'{0}' añadida.
-QuestPoint_Completed,,'{0}' completada.
-QuestPoint_Updated,,'{0}' actualizada.
+QuestPoint_Added,,Misión '{0}' añadida.
+QuestPoint_Completed,,Misión '{0}' completada.
+QuestPoint_Updated,,Misión '{0}' actualizada.
 TriInteraction_Enter,,Entrar
 TriInteraction_Trifle,,Trivialidad
 TriInteraction_Behold,,Observación
@@ -50,7 +50,7 @@ Haggle,,[Regateo: {0}%]
 Check,,Prueba
 IROLL_Strength,,[Prueba de Fuerza]
 IROLL_Dexterity,,[Prueba de Destreza]
-WOE,,DESDICHA
+WOE,,DESGRACIA
 WEAL,,FORTUNA
 ADVANTAGE,,VENTAJA
 DISADVANTAGE,,DESVENTAJA
@@ -63,7 +63,7 @@ UI_Exhaustion,,{0} Agot.
 UI_XP,,{0}/{1}xp
 DoorLocked_Default_1,,No cede.
 DoorLocked_Default_2,,No. No va a funcionar.
-DoorLocked_Default_3,,No se puede pasar por aquí.
+DoorLocked_Default_3,,No puedo pasar por aquí.
 DoorLocked_Default_4,,No puedo ir ahí.
 DoorLocked_Default_5,,No puedo pasar.
 DoorLocked_Default_6,,No hay camino adelante.
@@ -114,13 +114,13 @@ SpellSlot_Available_Level3_6,,Seis ranuras de hechizo de nivel 3. ¿Esto está p
 Glossary_AlreadyClicked,,Eso ya lo tengo en mi glosario.
 Change_Font,,Cambiar fuente a: {0}
 New_Turn,,Turno de {0}
-CantAfford_0,,No puedo permitírmelo.
+CantAfford_0,,No me lo puedo permitir.
 CantAfford_1,,Necesito más coronas.
 CantAfford_2,,Demasiado caro.
 CantAfford_3,,Qué va.
 CantAfford_4,,Quizás después del día de paga.
 CantAfford_5,,Esto me entristece.
-ChoiceUnlock_NeedRest_0,,Luego.
+ChoiceUnlock_NeedRest_0,,Más adelante.
 ChoiceUnlock_NeedRest_1,,Primero necesito descansar.
 ChoiceUnlock_NeedRest_2,,En un momento.
 ChoiceUnlock_NeedRest_3,,Necesito un Fragmento para eso.
@@ -132,7 +132,7 @@ ChoiceUnlock_Annoyed_3,,¡Debería IR a buscar un <shake>FRAGMENTO DE JOR</shake
 ChoiceUnlock_Annoyed_4,,"De verdad que no consigo superarlo, ¿verdad?"
 RollUnlock_NeedRest_0,,Necesito descansar antes de hacer eso.
 RollUnlock_NeedRest_1,,Quizás mañana.
-RollUnlock_NeedRest_2,,Luego.
+RollUnlock_NeedRest_2,,Más adelante.
 RollUnlock_NeedRest_3,,Descansar primero.
 RollUnlock_NeedRest_4,,Ahora mismo no.
 RollUnlock_NeedRest_5,,Necesito un descanso.
@@ -143,20 +143,20 @@ SpellClick_NoSlot,,No hay ranuras de hechizo disponibles.
 SpellClick_CantCast,,No puedes lanzar eso ahora mismo.
 SpellClick_InEncounter,,¡No hay tiempo para eso!
 SpellClick_MaxHp,,No necesito curación.
-Encounter_Round,,Asalto {0}
+Encounter_Round,,Ronda {0}
 Choice_Paranoia,,[Paranoia Contagiosa] Tirando iniciativa con ventaja.
 Choice_Bless,,BENDICIÓN - Tirada de {0} (1d4).
-Choice_Enhance,,MEJORAR CARACTERÍSTICA - Añadido {0} (COMP).
+Choice_Enhance,,POTENCIAR ATRIBUTO - Añadido {0} (COMP).
 Choice_CrusadersMantle,,MANTO DEL CRUZADO - Tirada de {0} (1d12).
 Choice_DivineHex,,¡MALEFICIO DIVINO añade {0}!
-Choice_WhitemanesBlessing,,Bendición de Whitemane - Tirada de {0} (1d4).
+Choice_WhitemanesBlessing,,Bendición de Crinblanca - Tirada de {0} (1d4).
 Choice_WEAL_Success,,¡El Hilo trae un Augurio favorable!
 Choice_WEAL_Fail,,¡El Augurio favorable del Hilo falla...!
 Choice_WOE_Success,,¡El Augurio adverso del Hilo se rompe...!
 Choice_WOE_Fail,,El Hilo trae una Desgracia.
 Choice_LUCK_Once,,[Suerte del Bobo] Resultado natural de 1. Repitiendo la tirada.
-Choice_LUCK_Multiple,,[Suerte del Bobo] 1 natural obtenido. Relanzando {0} veces.
-Choice_LUCK_Damage,,[Suerte del Bobo] Has perdido {0} ({1}d4) Puntos de Vida.
+Choice_LUCK_Multiple,,[Suerte del Bobo] Resultado natural de 1. Repitiendo la tirada {0} veces.
+Choice_LUCK_Damage,,[Suerte del Bobo] Perdidos {0} ({1}d4) puntos de vida.
 Choice_PROF,,[Clérigo Profesional] Fallo crítico evitado.
 Choice_VOICE_Nat20,,[Voz de Dios] Él te ve.
 Choice_VOICE,,[Voz de Dios] Tienes un éxito crítico.
@@ -169,25 +169,25 @@ Choice_FEMI,,[Lady Hermosa] Añadiendo competencia.
 Choice_MASC,,[Futuro Patriarca] Añadiendo competencia.
 Choice_APO,,[Apolítico] Competencia aumentada en 1.
 Choice_APO_Election,,[Apolítico] Competencia aumentada en 10.
-Choice_ASIncrease,,Puntuación de característica aumentada en {0}.
-Choice_ASDecrease,,Puntuación de característica reducida en {0}.
-Lost_Item,,Has perdido {0}.
-Lost_Crowns,,Has perdido {0} coronas.
-Lost_Crowns_All,,Has perdido {0} coronas. Ahora no me queda ninguna.
+Choice_ASIncrease,,Puntuación de Atributo aumentada en {0}.
+Choice_ASDecrease,,Puntuación de Atributo reducida en {0}.
+Lost_Item,,Perdido: {0}.
+Lost_Crowns,,Perdidas {0} coronas.
+Lost_Crowns_All,,Perdidas {0} coronas. Ya no me quedan más.
 DayMessage_Day,,Día {0}
 DayMessage_Night,,Noche
-DayMessage_Date_Day22,,"22 de marzo, 27 EP"
-DayMessage_Date_Day23,,"23 de marzo, 27 EP"
-DayMessage_Date_Day,,"{0} de marzo, 27 EP"
-LongRest_Done,,[Bien descansado: Ventaja en la mayoría de tiradas hasta que ganes agotamiento.]
+DayMessage_Date_Day22,,"22 de marzo, 27 PE"
+DayMessage_Date_Day23,,"23 de marzo, 27 PE"
+DayMessage_Date_Day,,"{0} de marzo, 27 PE"
+LongRest_Done,,[Bien descansado: ventaja en la mayoría de las pruebas hasta que ganes agotamiento.]
 LongRest_Snell,Snell,Y... te vas a la cama. Yo me largo entonces. <i>Buenas noches</i>.
 PillarScene_Snell,OBJ,<shake>Snell</shake>!
 PillarScene_Ettir,OBJ,<shake>...Ettir</shake>!
-PillarScene_Hey,OBJ,«¡...Eh!»
+PillarScene_Hey,OBJ,"""¡...Eh!"""
 PillarScene_No,OBJ,No...
 PillarScene_NotAgain,OBJ,<i>Otra vez</i> no.
-PillarScene_You,OBJ,«Tú...»
-PillarScene_This,OBJ,"""Esto."""
+PillarScene_You,OBJ,Tú...
+PillarScene_This,OBJ,Esto...
 PillarScene_Strength_Low,STR,Eres una <b>decepción</b>.
 PillarScene_Dexterity_Low,DEX,"No haces más que <i>fallar</i>, ¿verdad?"
 PillarScene_Constitution_Low,CON,Aquí es donde <b>mueres</b>.
@@ -238,10 +238,10 @@ PillarScene_Wisdom16_0,WIS,El Más Allá te devuelve la mirada.
 PillarScene_Wisdom16_1,WIS,Lo sientes todo y nada a la vez.
 PillarScene_Wisdom16_2,WIS,"Un destello de luz, en equilibrio sobre la superficie esotérica. Síguelo."
 PillarScene_Intelligence0_0,INT,Hm...
-PillarScene_Intelligence0_1,INT,<wiggle>Mmm...</wiggle>
+PillarScene_Intelligence0_1,INT,<wiggle>Hmm...</wiggle>
 PillarScene_Intelligence6_0,INT,"Todo esto es una ilusión, seguro."
 PillarScene_Intelligence6_1,INT,Los lugares entre mundos no podían ser simplemente... nada. Eso sería ridículo.
-PillarScene_Intelligence10_0,INT,Calcular. Procesar. Encontrar el patrón.
+PillarScene_Intelligence10_0,INT,Calcula. Procesa. Encuentra el patrón.
 PillarScene_Intelligence10_1,INT,Sabes que El Más Allá desafía toda lógica. Es <i>Purus Esotericus</i>.
 PillarScene_Intelligence10_2,INT,Solo tú puedes conquistarlo.
 PillarScene_Intelligence16_0,INT,Fascinante. Aterrador. Sin precedentes.
@@ -269,7 +269,7 @@ FinalMessage_1,OBJ,Ha sido un honor ejercer de Dungeon Master durante esta avent
 FinalMessage_AvikRich,OBJ,(Sigo sin creerme que le regalases la Baraja de las muchas cosas a ese enano. Joder.)
 FinalMessage_LEVEL,OBJ,(Sigo alucinando con que llegases al final en nivel 1. ¿Era un reto personal o qué?)
 FinalMessage_TeaShop,OBJ,(Sigo sin creerme que nunca entraras en la tetería. Ni UNA VEZ.)
-FinalMessage_EverGlad,OBJ,(Sigo sin creerme que firmaras el contrato de Ever-glad. Eso va a cambiar mis planes bastante.)
+FinalMessage_EverGlad,OBJ,(Sigo sin creerme que firmaras el contrato de Ever-Glad. Eso va a cambiar mis planes bastante.)
 FinalMessage_CLERIC,OBJ,"(¿O debería decir, <i>EL</i> Clérigo, verdad?)"
 FinalMessage_WIZARD,OBJ,"(¿O debería decir, tu <i>mago</i>, verdad?)"
 FinalMessage_ROGUE,OBJ,"(¿O debería decir, tu <i>pícaro cabrón</i>, verdad?)"
@@ -277,65 +277,65 @@ FinalMessage_BARB,OBJ,"(¿O debería decir, tu <i>BÁRBARO</i> devorador de carn
 FinalMessage_BARD,OBJ,"(¿O debería decir, tu futuro y legendario <i>BARDO DANZARÍN</i>, verdad?)"
 FinalMessage_DRUID,OBJ,"(¿O debería decir, tu <i>DRUIDA</i> local amigable, verdad?)"
 FinalMessage_Compliment,OBJ,(Es un cumplido.)
-FinalMessage_Date_Three_0,OBJ,"De algún modo, lograste conseguir TRES citas a lo largo de esta aventura."
-FinalMessage_Date_Three_1,OBJ,"Tengo la sensación de que, como mínimo, vas a dejar una impresión inolvidable. Tres de ellas, de hecho. <i>Vaya locura</i>."
-FinalMessage_Date_Ettir_0,OBJ,"De algún modo, conseguiste una cita de verdad con Ettir. El devoto sirviente celestial."
-FinalMessage_Date_Ettir_1,OBJ,Estoy seguro de que ella está tan sorprendida como yo. Y aun así llegaste hasta el final.
+FinalMessage_Date_Three_0,OBJ,"De algún modo, conseguiste TRES citas a lo largo de esta aventura. Está por ver si te saldrán bien."
+FinalMessage_Date_Three_1,OBJ,"Tengo la sensación de que, como mínimo, causarás una impresión inolvidable. Tres, de hecho. <i>Hostia puta</i>."
+FinalMessage_Date_Ettir_0,OBJ,"De algún modo, conseguiste una cita de verdad con Ettir. Un ángel, <i>literalmente</i>."
+FinalMessage_Date_Ettir_1,OBJ,"Seguro que ella está tan sorprendida como yo. Aun así, llegaste hasta el final y te mostraste interesante (aunque fuera un poquito) ante este antiguo ser metafísico."
 FinalMessage_Date_Ettir_2,OBJ,Siéntete orgulloso de ello. Y un poco asustado.
-FinalMessage_Date_Moongore_0,OBJ,"De algún modo, conseguiste una cita auténtica (más o menos) con <shake>Moongore</shake>."
-FinalMessage_Date_Moongore_1,OBJ,Tengo la sensación de que vas a acabar escayolado de pies a cabeza antes de que termine.
-FinalMessage_Date_Moongore_2,OBJ,"""No así."""
-FinalMessage_Date_Viira_0,OBJ,"De algún modo, conseguiste una cita de verdad con la apolínea orca Viira."
-FinalMessage_Date_Viira_1,OBJ,Asegúrate de llevar tu mejor camisa.
-FinalMessage_Date_Viira_2,OBJ,(Recuerda: solo te está utilizando... y eso está bien).
+FinalMessage_Date_Moongore_0,OBJ,"De algún modo, conseguiste una cita de verdad (más o menos) con <i>Moongore</i>. Una elección de lo más sana."
+FinalMessage_Date_Moongore_1,OBJ,Tengo la sensación de que acabarás escayolado de pies a cabeza antes de que termine.
+FinalMessage_Date_Moongore_2,OBJ,(No en ese sentido.)
+FinalMessage_Date_Viira_0,OBJ,"De algún modo, conseguiste una cita de verdad con Viira, esa orca tan atractiva."
+FinalMessage_Date_Viira_1,OBJ,"Tengo la sensación de que, como mínimo, causarás una impresión inolvidable."
+FinalMessage_Date_Viira_2,OBJ,(Recuerda: solo te está utilizando... y no pasa nada.)
 FinalMessage_Isk_0,OBJ,"¡Ah, y no te olvides de tu nuevo colega, Isk!"
-FinalMessage_Isk_1,OBJ,Tendrá que buscar una magia <i>aterradoramente</i> poderosa para traer de vuelta a su amada esposa. ¿Crees que lo logrará? Quizás tengas que echarle una mano...
-FinalMessage_Meek_0,OBJ,"En cuanto a Meek, está claro que tienes un familiar para toda la vida."
-FinalMessage_Meek_1,OBJ,Aunque será mejor que andes con ojo. Ese antiguo amo suyo sigue por ahí suelto; quizá hasta puedas charlar con él en algún momento.
-FinalMessage_Meek_Ant,OBJ,"Exacto: y además llevas una Hormiga Craneal en el bolsillo. Caray, vaya forma de ir acumulando 'amiguitos', ¿eh?"
-FinalMessage_Ant_Individual_0,OBJ,Recuerda que también llevas contigo a una Hormiga Craneal. Quizás viva contigo a partir de ahora. Imagino que sí.
-FinalMessage_Ant_Individual_1,OBJ,A tu madre le va a dar algo.
-FinalMessage_Ant_Hive_0,OBJ,"Ah, y probablemente no vuelvas a ver a esa Hormiga Craneal. La que dejaste ahí abajo."
-FinalMessage_Ant_Hive_1,OBJ,A menos que quieras. Quiero decir... podríamos hacer que ocurra. Tal vez.
-FinalMessage_Mines,OBJ,Luego están los enigmas en torno a esas 'Minas Perdidas' que buscaba Akzel. A mí me suena a mazmorra de nivel bastante superior.
-FinalMessage_Mines_Key,OBJ,¡Quizás esa extraña 'Llave a Ninguna Parte' tenga algo que ver! Tendremos que esperar para verlo.
-FinalMessage_Mines_NoKey,OBJ,Imagino que podría ser un gran objetivo para la próxima aventura. ¿A quién no le gusta una buena búsqueda del tesoro?
-FinalMessage_Deal_0,OBJ,"Por cierto, Modissa y Rollo formaban una pareja interesante, ¿eh?"
-FinalMessage_Deal_1,OBJ,Yo diría que esa mezcla traerá serios problemas con el tiempo. ¿Una alianza entre azgalistas y nacionalistas? Eso no podría durar jamás. ¿O sí?
-FinalMessage_GoldenHorde,OBJ,"Pase lo que pase, la Horda Dorada mantendrá un ojo vigilante —radiante— sobre tu ciudad."
-FinalMessage_GoldenHorde_A,OBJ,"Por suerte para ti, ese ojo no estará muy interesado en ti. Aunque tal vez eso sea malo. Será emocionante verlo."
-FinalMessage_GoldenHorde_B,OBJ,"Y ese ojo podría acabar fijándose en <i>ti</i>, por cómo te desenvolviste en esa reunión. Será emocionante verlo."
+FinalMessage_Isk_1,OBJ,Tendrá que buscar una magia <i>aterradoramente</i> poderosa para traer de vuelta a su querida esposa. ¿Crees que lo logrará? Quizá tengas que echarle una mano...
+FinalMessage_Meek_0,OBJ,"En cuanto a Meek, es obvio que tienes un familiar de por vida."
+FinalMessage_Meek_1,OBJ,"Aunque más te vale estar atento. Ese antiguo amo suyo sigue por ahí, eso seguro; quizá hasta llegues a charlar con él en algún momento."
+FinalMessage_Meek_Ant,OBJ,"Cierto, y también llevas una Hormiga craneal en el bolsillo. Tío, sí que vas recogiendo 'amigos', ¿eh?"
+FinalMessage_Ant_Individual_0,OBJ,Recuerda que también llevas contigo una Hormiga craneal. A lo mejor ahora se queda a vivir contigo. Supongo que sí.
+FinalMessage_Ant_Individual_1,OBJ,Tu madre va a flipar.
+FinalMessage_Ant_Hive_0,OBJ,"Ah, y seguramente no volverás a ver a esa Hormiga craneal. La que dejaste allá abajo."
+FinalMessage_Ant_Hive_1,OBJ,A no ser que quieras. O sea. Podríamos hacer que pasara. Quizá.
+FinalMessage_Mines,OBJ,Luego están los interrogantes sobre esas 'Minas Perdidas' que buscaba Akzel. Eso me suena a una mazmorra de nivel superior.
+FinalMessage_Mines_Key,OBJ,¡Quizá esa extraña 'Llave a Ningún Lugar' tenga algo que ver! Habrá que esperar a ver.
+FinalMessage_Mines_NoKey,OBJ,Supongo que podría ser un gran eje para la próxima aventura. ¿A quién no le gusta una buena búsqueda del tesoro?
+FinalMessage_Deal_0,OBJ,"Por cierto, Modissa y Rollo hacían una pareja interesante, ¿eh?"
+FinalMessage_Deal_1,OBJ,Yo diría que esa mezcla va a dar problemas serios más adelante. ¿Una alianza azgalista-nacionalista? Es imposible que dure. ¿O no?
+FinalMessage_GoldenHorde,OBJ,"Pase lo que pase, la Horda Dorada mantendrá un ojo vigilante (y radiante) sobre esta ciudad tuya."
+FinalMessage_GoldenHorde_A,OBJ,"Por suerte para ti, ese ojo no tendrá mucho interés en ti. Aunque quizá eso sea malo. Será emocionante verlo."
+FinalMessage_GoldenHorde_B,OBJ,"Y puede que ese ojo acabe fijándose en <i>ti</i>, por cómo jugaste tus cartas en esa reunión. Será emocionante verlo."
 FinalMessage_Visken_0,OBJ,"En cuanto a Visken, tu pequeña aventura no es nada para él. Obviamente."
-FinalMessage_Visken_1,OBJ,"Pero estoy bastante seguro de que, tras vuestra reunión de medianoche, él y sus ayudantes volverán a cruzarse en tu camino, de un modo u otro."
-FinalMessage_Visken_Oath,OBJ,Especialmente habiendo hecho ese juramento. Buena suerte con eso.
-FinalMessage_Iomestra_0,OBJ,"Y luego... está <i>Iomestra</i>. No te topaste realmente con ella, ¿verdad?"
-FinalMessage_Iomestra_1,OBJ,"Tal vez sí. En realidad nunca podemos estar seguros. Hay algo extraño en Jor y sus Cuerdas. Las tocas bien en tu mente, pero a medida que descubres más sobre estas marañas retorcidas, hazte esta sencilla pregunta:"
-FinalMessage_Iomestra_2,OBJ,<b>¿QUÉ ES EL CINCUENTA-CINCUENTA?</b>
-FinalMessage_Crowns_0,OBJ,Conseguiste reunir una buena fortuna en coronas antes de que todo terminara.
-FinalMessage_Crowns_Pretend,OBJ,"(No te preocupes, simplemente fingiremos que así es como conseguiste el dinero)."
-FinalMessage_Crowns_1,OBJ,"Pero entre impuestos de la ciudad, sobornos y gastos de la campaña..."
-FinalMessage_Crowns_2,OBJ,Cuenta con quedarte con menos de la mitad. Lo siento. Son las reglas. Yo no las he escrito.
-FinalMessage_Crowns_3,OBJ,"Bueno, técnicamente sí las escribí. Pero confía en mí: me aseguraré de que tu clérigo conserve un <i>buen pellizco</i>."
-FinalMessage_Crowns_LandRights,OBJ,Y además compraste aquellos derechos de propiedad de la mazmorra... así que seguro que ganarás aún más dinero con eso. A la larga. ¿Verdad?
+FinalMessage_Visken_1,OBJ,"Pero estoy bastante seguro de que, después de vuestra reunión de medianoche, él y sus ayudantes acabarán cruzándose de nuevo contigo, de un modo u otro."
+FinalMessage_Visken_Oath,OBJ,Sobre todo porque hiciste ese juramento. Buena suerte con eso.
+FinalMessage_Iomestra_0,OBJ,"Y luego... está <i>Iomestra</i>. En realidad no te cruzaste con ella, ¿verdad?"
+FinalMessage_Iomestra_1,OBJ,"Puede que sí. Nunca podemos estar seguros del todo. Hay algo extraño en Jor y sus Hilos. Los tocas bien, en tu mente, pero a medida que descubras más sobre estas hebras retorcidas, hazte esta breve pregunta:"
+FinalMessage_Iomestra_2,OBJ,<b>¿QUÉ ES EL CINCUENTA Y CINCUENTA?</b>
+FinalMessage_Crowns_0,OBJ,"Tu clérigo, por supuesto, también va forrado con las riquezas de la Baraja de las muchas cosas."
+FinalMessage_Crowns_Pretend,OBJ,"(Tranquilo, fingiremos que así es como conseguiste el dinero.)"
+FinalMessage_Crowns_1,OBJ,"No quiero aguarte demasiado la fiesta, pero... <i>tendrá</i> que pagar impuestos por eso. Además, lo consiguió mientras estaba en una misión oficial."
+FinalMessage_Crowns_2,OBJ,Cuenta con quedarte menos de la mitad. Lo siento. Son las reglas. No las escribí yo.
+FinalMessage_Crowns_3,OBJ,"Vale, técnicamente sí. Pero confía en mí, me aseguraré de que tu clérigo se quede con un <i>buen pellizco</i>."
+FinalMessage_Crowns_LandRights,OBJ,Y además compraste esos derechos sobre las tierras de la mazmorra... así que seguro que ganarás todavía más dinero con eso. Algún día. ¿Verdad?
 FinalMessage_Fool_0,OBJ,Otra cosa: conservarás esa desventaja permanente de la carta del LOCO.
-FinalMessage_Fool_1,OBJ,Lo siento. Son las reglas. Yo no las he escrito.
-FinalMessage_Fool_2,OBJ,"Bueno, técnicamente sí las escribí. Pero míralo como un reto divertido. ¡Un modo difícil!"
-FinalMessage_Fool_Sword_0,OBJ,Lo más importante: llevas la <i>Espada de Tol</i> a la espalda. Piensa en lo que hay grabado en la empuñadura.
-FinalMessage_Fool_Sword_1,OBJ,"Gracias a esa desventaja, lograste desbloquear esa pista concreta <i>muchísimo</i> antes de lo que deberías. Hablo de diez niveles antes. Así que siéntete orgulloso de ello."
-FinalMessage_ROGUECard_0,OBJ,"Otra cosa: robaste la carta del PÍCARO de la Baraja de las Cosas Numerosas, ¿verdad?"
-FinalMessage_ROGUECard_1,OBJ,"Sí, eso se volverá en tu contra. Digamos que hay un viejo muy enfadado en algún rincón de Norvik que actualmente —en secreto— está planeando tu perdición."
-FinalMessage_ROGUECard_2,OBJ,¡Pero será un reto divertido! ¡Un modo difícil!
-FinalMessage_Darrow_0,OBJ,"Aunque al final, lo que más me intriga son tus tratos con Darrow. El hecho de que compartiera toda esa información sobre la Profecía de la Lengua Sangrienta."
-FinalMessage_Darrow_1,OBJ,El magistrado Darrow continuará gobernando los asuntos de la ciudad a su manera... para bien o para mal.
-FinalMessage_Urth,OBJ,"Aunque al final, lo que más me intriga es tu encuentro con Urth."
-FinalMessage_Urth_Snell_0,OBJ,"Para Snell, fue un cara a cara con los horrores del pasado."
-FinalMessage_Urth_Ettir,OBJ,"Para Ettir, fue un recordatorio: cuanto más quieta se queda, más rápido gira todo a su alrededor."
-FinalMessage_Urth_Snell_1,OBJ,"Para el Clérigo, debió de dejar una huella imborrable."
-FinalMessage_Urth_Snell_2,OBJ,Una que moldeará su futuro. Y la Era venidera.
+FinalMessage_Fool_1,OBJ,Lo siento. Son las reglas. No las escribí yo.
+FinalMessage_Fool_2,OBJ,"Vale, técnicamente sí. Pero tómatelo como un reto divertido. ¡Un modo difícil!"
+FinalMessage_Fool_Sword_0,OBJ,Y lo más importante: llevas la <i>Espada de Tol</i> a la espalda. Piensa en lo que pone en la empuñadura.
+FinalMessage_Fool_Sword_1,OBJ,"Gracias a esa desventaja, conseguiste desbloquear esa pista concreta mucho, <i>muchísimo</i> antes de lo que debías. Hablo de diez niveles antes. Así que siéntete bien por ello."
+FinalMessage_ROGUECard_0,OBJ,"Otra cosa: sacaste la carta del PÍCARO, ¿verdad? ¿De la Baraja de las muchas cosas?"
+FinalMessage_ROGUECard_1,OBJ,"Sí, eso te pasará factura. Digamos que hay un anciano muy enfadado en algún lugar de Norvik que ahora mismo, en secreto, está tramando tu perdición."
+FinalMessage_ROGUECard_2,OBJ,Pero eso no será más que un reto divertido. ¡Un modo difícil!
+FinalMessage_Darrow_0,OBJ,"Pero, en el fondo, lo que más me intriga son tus tratos con Darrow. Que te contara todo eso sobre la Profecía Lengua de Sangre."
+FinalMessage_Darrow_1,OBJ,"Eso, sin ninguna duda, volverá para atormentar a tu clérigo en el futuro. Hablando de lo cual..."
+FinalMessage_Urth,OBJ,"Pero, en el fondo, lo que más me intriga es tu encuentro con Urth."
+FinalMessage_Urth_Snell_0,OBJ,"Para Snell, fue un encuentro con los horrores del pasado."
+FinalMessage_Urth_Ettir,OBJ,"Para Ettir, fue un recordatorio: cuanto más se queda quieta, más rápido gira todo a su alrededor."
+FinalMessage_Urth_Snell_1,OBJ,Al Clérigo debió de causarle una impresión duradera.
+FinalMessage_Urth_Snell_2,OBJ,Una que moldeará su futuro. Y la Era que está por venir.
 FinalMessage_Urth_Snell_3,OBJ,Hablando de lo cual...
-FinalMessage_Urth_Alone_0,OBJ,"Te encontraste con tu dios, a solas en el vacío."
-FinalMessage_Urth_Alone_1,OBJ,Solo un hombre. O quizás un fantasma del pasado: sus últimas palabras fueron un mensaje para <i>ti</i>.
-FinalMessage_Urth_Alone_2,OBJ,Me pregunto cómo moldeará eso el futuro del Clérigo. Y la Era venidera.
+FinalMessage_Urth_Alone_0,OBJ,"Conociste a tu dios, a solas en el vacío."
+FinalMessage_Urth_Alone_1,OBJ,"Solo un hombre. O quizá un fantasma del pasado; sus últimas palabras, un mensaje para <i>ti</i>."
+FinalMessage_Urth_Alone_2,OBJ,Me pregunto cómo moldeará eso el futuro del Clérigo. Y la Era que está por venir.
 FinalMessage_Urth_Alone_3,OBJ,Hablando de lo cual...
 FinalMessage_2,OBJ,"Con las elecciones finiquitadas, creo que esta campaña necesita un salto temporal. ¿Un par de meses? ¿<i>Años</i>?"
 FinalMessage_3,OBJ,Norvik se adentra en tiempos convulsos. {0}
@@ -344,7 +344,7 @@ FinalMessage_3_FREESTRIDER,OBJ,Pero tu clérigo Caminante Libre seguramente pros
 FinalMessage_3_AZGALIST,OBJ,Pero tu clérigo azgalista seguramente encontrará su propósito en la causa.
 FinalMessage_3_ARCANIST,OBJ,"Pero tu clérigo seguramente se elevará por encima de todo, como <i>Dios-Mago-Rey</i>."
 FinalMessage_3_APOLITICAL,OBJ,Pero tu clérigo maravillosamente apolítico seguramente se sentirá como en casa en el caos.
-FinalMessage_3_AGRARIAN,OBJ,"Pero tu pobre, pobre muchacho de las manzanas agrario seguro que encontrará algo de paz en las Colinas."
+FinalMessage_3_AGRARIAN,OBJ,"Pero tu pobre, pobrecito Chico de las Manzanas agrario seguramente encontrará algo de paz allá en las Colinas."
 FinalMessage_4,OBJ,"Estoy deseando ver qué haces a continuación.
 <i>-Christoffer Bodegård</i>"
 Cant_Reach,,No puedo alcanzar eso desde aquí.
@@ -357,106 +357,106 @@ Counterspell,,Contrahechizo
 Spell_Failed,,Hechizo fallido
 Spell_Succeeded,,Hechizo completado
 Spell_Timer_Expire,,{0} expira.
-Arcanist_Roll,,"[Arcanista] Tirada de {0} (1d100), ranura de conjuro recuperada."
+Arcanist_Roll,,"[Arcanista] Tirada de {0} (1d100), ranura de hechizo recuperada."
 Lichdom_NoDamage,,[Casi Liche] No recibes daño.
 Lichdom_BigHeal,,[Casi Liche] {0} de curación. Pierdes un nivel de agotamiento.
-Lichdom_SmallHeal,,[Casi Liche] Solo {0} de curación. No pierdes ningún agotamiento.
+Lichdom_SmallHeal,,[Casi Liche] Solo {0} de curación. No pierdes agotamiento.
 Patron_KeepAlive,,[Patrón Comunivo] Una presencia siniestra te mantiene con vida.
-Periapt_KeepAlive,,"[Periaptos de salud] En el instante en que caes inconsciente, eres devuelto al instante."
+Periapt_KeepAlive,,"[Periaptio de Salud] En el instante en que caes inconsciente, eres devuelto al instante."
 BlockMessage_RingOfProtection,,¡El Anillo de protección bloquea 1 de daño!
 BlockMessage_Azgalist,,[Azgalista] 1 de daño bloqueado.
 BlockMessage_ShieldOfFaith,,Escudo de fe bloquea 1 de daño.
-BlockMessage_Barkskin,,Piel robliza resiste {0} de daño.
+BlockMessage_Barkskin,,Corteza arbórea resiste {0} de daño.
 BlockMessage_EsotericRage,,Furia esotérica resiste {0} de daño.
 BlockMessage_Belly,,[Las Entrañas Oscuras del Alma] {0} de daño resistido.
 BlockMessage_Fragile,,[Inmortalidad Frágil] Sigues vivo.
-DeathRoll_Man,,[Un Buen Hombre] {0} Puntos de Vida restaurados.
+DeathRoll_Man,,[Un Buen Hombre] Restaurados {0} puntos de vida.
 DeathRoll_Exhaust_Increase,,El agotamiento aumenta...
 DeathRoll_Exhaust_Decrease,,¡Agotamiento evitado...!
 Snell_SpinCheck,,¿Por qué eres así?
 ExamineItem_Spell,,Ya he memorizado ese hechizo.
 ExamineItem_Food_NoHeal,,No tengo ningún motivo para hacer eso.
-ExamineItem_Food_Heal,,¡Curados {0} PV!
-ExamineItem_Food_Heal_Mill,,[Guardián Milenario] ¡Curados {0} PV!
+ExamineItem_Food_Heal,,¡Te curas {0}!
+ExamineItem_Food_Heal_Mill,,[Guardián del Milenio] ¡Te curas {0}!
 ExamineItem_Food_Sick,,No me encuentro muy bien...
 ExamineItem_Food_Full,,"No puedes comer, estás demasiado lleno."
 ExamineItem_Food_Keep,,Tendré que quedarme al menos con <i>uno</i> de estos.
-ExamineItem_Food_AbilityScore,,{1} aumentada en {0}
+ExamineItem_Food_AbilityScore,,Tu {1} aumenta en {0}
 ExamineItem_First_Full,,Mis ranuras de hechizo de nivel 1 no están gastadas.
 ExamineItem_First_Refill,,<b>*Tos*</b>
 ExamineItem_Second_Full,,Ya tengo todas las ranuras de nivel dos llenas.
 ExamineItem_Second_Missing,,No hay ranuras de nivel 2 que recuperar.
-ExamineItem_Second_Refill,,<b>Entra suave.</b>
-ExamineItem_Third_Full,,¿Tercer nivel? Ya los tengo.
-ExamineItem_Third_Missing,,¿Tercer nivel? Todavía no.
+ExamineItem_Second_Refill,,<b>Baja suave.</b>
+ExamineItem_Third_Full,,¿De nivel 3? Ya las tengo.
+ExamineItem_Third_Missing,,¿De nivel 3? Todavía no.
 ExamineItem_Third_Refill,,<b>Parche aplicado. Se siente <i>esotérico</i>.</b>
 Pickpocket_Item,,Objeto de Carterista
 Pickpocket_Success,,Robo con Éxito
 Pickpocket_Failure,,Fracaso al Robar
 Pickpocket_NotAllowed_0,,No puedo hacer eso.
-Pickpocket_NotAllowed_1,,Ni de broma voy a robar eso ahora.
-Pickpocket_NotAllowed_2,,Hoy no le voy a poner las manos encima a eso.
-Pickpocket_NotAllowed_3,,Tengo que esperar un poco primero.
-Pickpocket_NotAllowed_4,,¿Hay tiempo de recarga para robar? Maldita sea.
+Pickpocket_NotAllowed_1,,Ni de coña voy a robar eso ahora.
+Pickpocket_NotAllowed_2,,Hoy no voy a poder echarle el guante a eso.
+Pickpocket_NotAllowed_3,,Primero tengo que esperar un poco.
+Pickpocket_NotAllowed_4,,¿Hay que esperar entre robo y robo? Maldita sea.
 Pickpocket_NotAllowed_5,,Necesito un maldito descanso.
 MageHand_NotAllowed,,¡No puedes moverlo con Mano de mago!
 AddItem_Spell_Toss,,Ya he memorizado ese hechizo. (Lo lanzas por encima del hombro.)
-AddItem_Spell_Memorized,,Memorizado {0}.
+AddItem_Spell_Memorized,,Has memorizado {0}.
 AddItem_ExtraCrown,,[El Dinero Habla] ¡Has encontrado una corona extra!
-AddItem_ExtraCrowns,,[El dinero manda] ¡Encontradas {0} coronas extra!
+AddItem_ExtraCrowns,,[El Dinero Habla] ¡Has encontrado {0} coronas extra!
 AddItem_ExtraItem,,[Agrario] ¡Has encontrado uno de más!
 PayCrowns,,Pagadas {0} coronas.
 PayCrowns_Free,,¡Regateé tan fuerte que lo conseguí gratis!
-PayCrowns_Haggled,,¡Regateada una corona! Solo pagaste {0}.
-PayCrowns_HaggledOne,,¡Regateadas {1} coronas. Solo pagaste {0}!
-PayCrowns_HaggledProfit,,Regateaste tanto que de algún modo sacaste beneficio. ¡Recibidas {0} coronas!
+PayCrowns_Haggled,,¡Regateada una corona! Solo has pagado {0}.
+PayCrowns_HaggledOne,,Regateadas {1} coronas. ¡Solo has pagado {0}!
+PayCrowns_HaggledProfit,,"Regateé tan fuerte que, no sé cómo, salí ganando. ¡Recibí {0} coronas!"
 Feat_CantEquip_Cooldown,,No puedo equipar eso hasta mañana.
 Feat_CantEquip_ToManyFeats,,Demasiadas dotes elegidas.
 Exhaustion_WellRested_Gone,,Ya no estás bien descansado.
 SheetRoll_Behold,,Observar a CD {0}
 Sheet_BeholdBackground,,Nivel {0} '{1}'
-Democratic_Heal,,[Heraldo Democrático] Recuperados {0} (1d4) Puntos de Vida.
-DialogError,,ADVERTENCIA: ERROR OCURRIDO EN: '{0}'
-DialogWarning,,ADVERTENCIA: Falta línea de texto en diálogo: '{0}'
+Democratic_Heal,,[Heraldo Democrático] Recuperados {0} (1d4) puntos de vida.
+DialogError,,AVISO: SE HA PRODUCIDO UN ERROR EN: '{0}'
+DialogWarning,,AVISO: Falta una línea de texto en el diálogo: '{0}'
 Saving_Autosaving,,Guardando...
 Saving_Quicksaving,,Guardado rápido...
 Saving_InDialog,,No se puede guardar durante un diálogo
-Saving_NoQuickSave,,No se puede guardar actualmente
+Saving_NoQuickSave,,No se puede guardar en este momento
 Saving_Save,,- Guardar -
 Saving_Overwrite,,- Sobreescribir -
 Loading_InDialog,,No se puede cargar durante un diálogo
-Loading_NoQuickLoad,,No se puede cargar en este momento
-Loading_NoSaveFile,,No hay partida guardada disponible para cargar
+Loading_NoQuickLoad,,No se puede cargar ahora mismo
+Loading_NoSaveFile,,No hay ninguna partida guardada para cargar
 Confirm_QuickLoad,,¿Carga rápida?
 Confirm_QuitToMenu,,¿Volver al menú?
 Confirm_Skip_Level,,¿Omitir esta subida de nivel? Siempre puedes abrir tu ficha para hacerlo más tarde.
-Confirm_Spend_HP,,¿<shake>Sacrificar</shake> {0} Puntos de Vida para desbloquear?
+Confirm_Spend_HP,,¿<shake>Sacrificar</shake> {0} puntos de vida para desbloquear?
 Confirm_Spend_Shard,,¿Gastar 1 Fragmento para desbloquear?
 Confirm_Skip_Credits,,¿Saltar los créditos?
 Confirm_DeepStorage,,¿Vaciar la bolsa? Esto vaciará todos los objetos almacenados en tu inventario.
-Confirm_Spell_Cast,,Lanzar {0} {1}
-Confirm_Spell_Replace,,Concentrado actualmente en {0}. ¿Deseas reemplazarlo con {1} {2}?
-Confirm_Spell_Cost_Spellslot,,¿usando una ranura de conjuro de nivel {0}?
-Confirm_Spell_Cost_Hp,,¿<shake>sacrificando</shake> {0} Puntos de Vida?
-Confirm_Spell_Cost_Storing,,¿usando {0}/{1} cargas de tu Anillo de almacenamiento de conjuros?
+Confirm_Spell_Cast,,"Lanzar {0}, {1}"
+Confirm_Spell_Replace,,"Te estás concentrando en {0}. Sustituirlo por {1}, {2}"
+Confirm_Spell_Cost_Spellslot,,¿usando una ranura de hechizo de {0} nivel?
+Confirm_Spell_Cost_Hp,,¿<shake>sacrificando</shake> {0} puntos de vida?
+Confirm_Spell_Cost_Storing,,¿usando {0}/{1} cargas de tu Anillo de Almacenamiento de Hechizos?
 Confirm_Spell_Cost_Incense,,¿usando un <b>Incienso</b>?
 Confirm_Spell_Cost_Bondust,,¿usando un poco de <b>Polvo de huesos</b>?
 Confirm_Spell_Cost_Dreampatch,,¿usando un <b>Parche de Sueños</b>?
 Confirm_Spell_Cost_Item,,¿usando un objeto?
 Confirm_Feat_Equip,,¿Añadir {0} a tu hoja?
-Confirm_Feat_Unequip,,¿Quitar {0} de tu hoja? Solo podrás volver a añadirla tras descansar.
+Confirm_Feat_Unequip,,¿Quitar {0} de tu hoja? Solo podrás añadirlo de nuevo tras descansar.
 Confirm_ShortRest,,¿Gastar 1 dado de golpe en un descanso corto de 1 hora?
-Toggle_Running,,[Correr activado/desactivado]
-SpellSlot_Regain_Incense,,[Cuenco de incienso.] Recuperada una ranura de hechizo de nivel 1.
+Toggle_Running,,[Modo correr cambiado]
+SpellSlot_Regain_Incense,,[Cuenco de Incienso] Recuperada una ranura de hechizo de nivel 1.
 Exhaustion_Endure,,[Resistencia Azgaliana] Has perdido un nivel de agotamiento.
 Exhaustion_NoSleep,,Estoy... agotado. [AGOTAMIENTO CRÍTICO]
 NoSleep_Hour0_You,,Se está haciendo tarde. Debería dormir.
-NoSleep_Hour1_Snell,Snell,"«¿Piensas quedarte en vela toda la noche? Quizás no deberías, Clérigo.»"
-NoSleep_Hour2_Snell,Snell,"«Yo soy el primero en querer acabar el trabajo, pero el descanso es importante, ¿sabes?»"
-NoSleep_Hour3_Snell,Snell,«¿Te vas a tirar la noche? ...Bien. Vamos allá.»
-NoSleep_Hour4_Snell,Snell,«¿Mmm? ¿Qué? ...Estoy despierto.»
-NoSleep_Hour5_Snell,Snell,"«Si nos volvemos ahora, podemos llegar a la cama antes del amanecer.»"
-NoSleep_Hour7_Snell,Snell,«Hace diez años me tiraba una noche entera sin dormir y sin problema. Ahora me siento como una boñiga de Owlbear.»
+NoSleep_Hour1_Snell,Snell,"""¿Piensas quedarte en vela toda la noche? Quizás no deberías, Clérigo."""
+NoSleep_Hour2_Snell,Snell,"""Yo soy el primero en querer acabar el trabajo, pero el descanso es importante, ¿sabes?"""
+NoSleep_Hour3_Snell,Snell,"""¿Te vas a tirar la noche? ...Bien. Vamos allá."""
+NoSleep_Hour4_Snell,Snell,"""¿Mmm? ¿Qué? ...Estoy despierto."""
+NoSleep_Hour5_Snell,Snell,"""Si nos volvemos ahora, podemos llegar a la cama antes del amanecer."""
+NoSleep_Hour7_Snell,Snell,"""Hace diez años me tiraba una noche entera sin dormir y sin problema. Ahora me siento como una boñiga de Owlbear."""
 Item_NoWear_Spellbook,,No puedes equipar textos ahí.
 Item_NoWear_Head,,No. Eso va claramente en la cabeza.
 Item_NoWear_Weapon,,Un arma no cabe ahí.
@@ -469,12 +469,12 @@ Item_NoWear_Potion,,Puedo consumir eso. No llevarlo puesto.
 Item_NoWear_Scroll,,No del todo.
 Item_NoPickup_Helm,,<b>No. No lo haré.</b>
 Item_DeepStorage_One,,¡Un objeto encontrado en el fondo de la bolsa!
-Item_DeepStorage_Many,,¡{0} objetos encontrados en el fondo de la faltriquera!
-Companion_Pickup_Snell_0,Snell,"""<i>Buenos días</i>, Clérigo."""
+Item_DeepStorage_Many,,¡Encontrados {0} objetos en el fondo de la bolsa!
+Companion_Pickup_Snell_0,Snell,"""<i>Buenos días</i>, Cleric."""
 Companion_Pickup_Snell_1,Snell,"""¿Listo para salir? Bien."""
-Companion_Pickup_Snell_2,Snell,"""Oye, Clérigo. Sí, vamos."""
+Companion_Pickup_Snell_2,Snell,"""Oye, Cleric. Sí, vamos."""
 Companion_Pickup_Ettir_0,Ettir,"""Vamos."""
-Companion_Pickup_Ettir_1,Ettir,"""Estoy listo."""
+Companion_Pickup_Ettir_1,Ettir,"""Estoy lista."""
 Companion_Pickup_Ettir_2,Ettir,"""Prestaré mi ayuda."""
 Boon_Strength,STR,Te sientes más <shake>fuerte</shake>...!
 Boon_Dexterity,DEX,¡Vaya...! Te sientes <shake>divinamente</shake> ágil...!
@@ -491,10 +491,10 @@ SpellBook_Target,,- Lanzar {0} -
 SpellBook_Target_Title,,Objetivo de {0}
 SpellBook_Warning_Magic,,Aviso: Resistencia mágica
 SpellBook_Warning_Legendary,,Aviso: Resistencia legendaria
-SpellBook_ItemCast,,Gastado {0}.
+SpellBook_ItemCast,,Gastado: {0}.
 SpellBook_Prepare,,- Preparar -
 SpellBook_Unprepare,,- Despreparar -
-SpellBook_Prepare_Amount,,Conjuros por preparar: {0}
+SpellBook_Prepare_Amount,,Hechizos a preparar: {0}
 SpellBook_PreparedSpells,,Hechizos Preparados
 SpellBook_PreparedSpells_Info,,"La cantidad de hechizos que tienes preparados actualmente. Puedes preparar hechizos visitando un santuario en cualquier momento.
 
@@ -509,12 +509,12 @@ SpellTile_NoCast,,No hay razón para lanzar ese hechizo.
 SpellTile_ShortRest,,Descanso corto
 SpellTile_ShortRest_Info,,"Dedica 1 hora a recuperarte. Gana (1d8) PV, elimina 1 nivel de agotamiento y restaura 1 ranura de hechizo. Tras el descanso, todas las pruebas de dados quedan desbloqueadas."
 SpellTile_ShortRest_Desc,,"{0}/{1}
-Dedica 1 hora a recuperarte. Gana (1d8) PV, elimina 1 nivel de agotamiento y restaura 1 ranura de conjuro. Tras descansar, todas las pruebas de dados quedan desbloqueadas."
+Dedica 1 hora a recuperarte. Gana (1d8) PV, elimina 1 nivel de agotamiento y restaura 1 ranura de hechizo. Tras el descanso, todas las pruebas de dados quedan desbloqueadas."
 MiscTile_NoDice,,Sin dados de golpe.
-ShortRest_NeedLongRest,,No. Necesito un descanso <i>largo</i>. (Demasiado agotado y son las 5 de la mañana).
-ShortRest_Lone,,[Clérigo Solitario] {0} Puntos de Vida restaurados.
+ShortRest_NeedLongRest,,"No. Necesito un descanso <i>largo</i>. (Demasiado agotado, y son las 05:00.)"
+ShortRest_Lone,,[Clérigo Solitario] Restaurados {0} puntos de vida.
 ShortRest_Exhaustion,,Agotamiento reducido en 1 nivel.
-ShortRest_Heal_Lone,,[Compañía Agradable] Tirada de {0} y {1} (1d8 con ventaja). Curando con el resultado más alto.
+ShortRest_Heal_Lone,,[Compañía Agradable] Tiradas de {0} y {1} (1d8 con ventaja). Curación con la más alta.
 ShortRest_Heal,,Tirada de {0} (1d8) en el dado de golpe.
 ShortRest_Spellslots,,Repasando los hechizos memorizados...
 ShortRest_Third,,¡Recuperada una ranura de hechizo de nivel 3!
@@ -539,7 +539,7 @@ Bark_DS_PrimalRiddle,,<i>No crezcas. Márchate.</i>
 Bark_DS_DivineRiddle,,<shake>¡ABRE!</shake>
 Bark_OP_ArcaneSecret,,Oh. Eso ha hecho algo.
 Spell_GoodApple,,Creadas {0} Manzanas buenas.
-Spell_GoodApple_Wisdom,,Creadas {0} Manzanas buenas (5 + {1} SAB).
+Spell_GoodApple_Wisdom,,Creadas {0} Manzanas buenas (5 + {1} SAB)
 Spell_Augury_0,,Un <i>Hilo</i>. ¿Adónde me llevará?
 Spell_Augury_1,,Hmm.
 Spell_Augury_2,,Ahí... lo veo. Dice...
@@ -548,19 +548,19 @@ Spell_Augury_WEAL_Low,,Qué suerte la mía.
 Spell_Augury_WEAL_Medium,,Genial. ¡A ver qué pasa!
 Spell_Augury_WEAL_High,,La fortuna me sonríe. Como siempre.
 Spell_Augury_WOE,,<shake>DESGRACIA...</shake>
-Spell_Augury_WOE_Low,,Vaya.
+Spell_Augury_WOE_Low,,Maldita sea.
 Spell_Augury_WOE_Medium,,Mierda. <i>Mierda</i>.
-Spell_Augury_WOE_High,,...Algo verdaderamente malo va a suceder.
+Spell_Augury_WOE_High,,"...Va a pasar algo muy, muy malo."
 Spell_AuraofVitality,,Tirada de {0} ({1}d6)
 Spell_AuraofVitality_Cleric,,[El Clérigo] Tirada de {0} ({1}d6) + {2}
-Spell_AuraofVitality_Tingle,,[Hormigueo Esotérico] Tirada de {0} ({1}d6) + {2}
+Spell_AuraofVitality_Tingle,,[Cosquilleo Esotérico] Tirada de {0} ({1}d6) + {2}
 Spell_AuraofVitality_Snell_0,,Joder. Eso es <i>mucha</i> curación...
-Spell_AuraofVitality_Snell_1,,<b>¡Vamos allá! ¡Sí!</b>
+Spell_AuraofVitality_Snell_1,,<b>¡Vamos! ¡Sí!</b>
 Spell_AuraofVitality_Snell_2,,Sí. Ahora me siento de maravilla.
 Spell_AuraofVitality_Snell_3,,¡Eso es lo que estaba buscando!
-Spell_AuraofVitality_Enc,,Tirada de {0} (2d6) en Aura de vitalidad.
-Spell_AuraofVitality_Enc_Cleric,,[El Clérigo] Tirada de {0} (2d6) + {1} en Aura de vitalidad.
-Spell_AuraofVitality_Enc_Tingle,,[Hormigueo Esotérico] Tirada de {0} (4d6) + {1} en Aura de vitalidad.
+Spell_AuraofVitality_Enc,,Tirada de {0} (2d6) en Aura de Vitalidad.
+Spell_AuraofVitality_Enc_Cleric,,[El Clérigo] Tirada de {0} (2d6) + {1} en Aura de Vitalidad.
+Spell_AuraofVitality_Enc_Tingle,,[Cosquilleo Esotérico] Tirada de {0} (4d6) + {1} en Aura de Vitalidad.
 Spell_AuraofVitality_Enc_Snell_0,,"¡Sigue así, Clérigo!"
 Spell_AuraofVitality_Enc_Snell_1,,Justo lo que necesitaba.
 Spell_AuraofVitality_Enc_Snell_2,,Eso ayudará. Gracias.
@@ -568,33 +568,33 @@ Spell_AuraofVitality_Enc_Snell_3,,"¡Bien, ahora céntrate en el combate!"
 Spell_CureWounds,,Tirada de {0} (1d8)
 Spell_CureWounds_wis,,Tirada de {0} (1d8) + {1} (SAB)
 Spell_CureWounds_wis_Cleric,,[El Clérigo] Tirada de {0} (1d8) + {1} (SAB) + {2}
-Spell_CureWounds_wis_Tingle,,[Hormigueo Esotérico] Tirada de {0} (2d8) + {1} (SAB) + {2}
+Spell_CureWounds_wis_Tingle,,[Cosquilleo Esotérico] Tirada de {0} (2d8) + {1} (SAB) + {2}
 Spell_CureWounds_str_Cleric,,[El Clérigo] Tirada de {0} (1d8) + {1} (FUE) + {2}
-Spell_CureWounds_str_Tingle,,[Hormigueo Esotérico] Tirada de {0} (2d8) + {1} (FUE) + {2}
+Spell_CureWounds_str_Tingle,,[Cosquilleo Esotérico] Tirada de {0} (2d8) + {1} (FUE) + {2}
 Spell_PrayerofHealing,,Tirada de {0} (2d8)
 Spell_PrayerofHealing_wis,,Tirada de {0} (2d8) + {1} (SAB)
 Spell_PrayerofHealing_wis_Cleric,,[El Clérigo] Tirada de {0} (2d8) + {1} (SAB) + {2}
-Spell_PrayerofHealing_wis_Tingle,,[Hormigueo Esotérico] Tirada de {0} (4d8) + {1} (SAB) + {2}
+Spell_PrayerofHealing_wis_Tingle,,[Cosquilleo Esotérico] Tirada de {0} (4d8) + {1} (SAB) + {2}
 Spell_PrayerofHealing_str_Cleric,,[El Clérigo] Tirada de {0} (2d8) + {1} (FUE) + {2}
-Spell_PrayerofHealing_str_Tingle,,[Hormigueo Esotérico] Tirada de {0} (4d8) + {1} (FUE) + {2}
+Spell_PrayerofHealing_str_Tingle,,[Cosquilleo Esotérico] Tirada de {0} (4d8) + {1} (FUE) + {2}
 Spell_PrayerofHealing_Snell_0,Snell,"""Gracias."""
 Spell_PrayerofHealing_Snell_1,Snell,"""Bien. Un poco de energía."""
 Spell_PrayerofHealing_Snell_2,Snell,"""Con fuerzas renovadas."""
-Spell_PrayerofHealing_Snell_3,Snell,"""Te lo agradezco, Clérigo."""
+Spell_PrayerofHealing_Snell_3,Snell,"""Te lo agradezco, Cleric."""
 Spell_PrayerofHealing_Ettir_0,Ettir,"""Gracias, Cleric."""
 Spell_PrayerofHealing_Ettir_1,Ettir,"""No era necesario. Pero lo agradezco igualmente."""
-Spell_PrayerofHealing_Ettir_2,Ettir,"""Tu poder de curación es formidable."""
-Spell_PrayerofHealing_Ettir_3,Ettir,"""La magia de Urth trae recuerdos."""
-Spell_InflictWound_Hit,,Impacto
-Spell_InflictWound_Miss,,Fallo.
-IdeaBox_Locked,,???
+Spell_PrayerofHealing_Ettir_2,Ettir,"""Tu curación es poderosa."""
+Spell_PrayerofHealing_Ettir_3,Ettir,"""La magia de Urth me trae recuerdos."""
+Spell_InflictWound_Hit,,IMPACTO
+Spell_InflictWound_Miss,,FALLO
+IdeaBox_Locked,,
 IdeaBox_QuestTimes_0,,<i>sin éxito</i>
 IdeaBox_QuestTimes_1,,<i>una sola vez</i>
 IdeaBox_QuestTimes_2,,{0} veces
-IdeaBox_UpdatedOn,,Actualizado el {0}
-IdeaBox_1stDay,,"1.er Día, {0}"
-IdeaBox_2ndDay,,"2.º Día, {0}"
-IdeaBox_3rdDay,,"3.er Día, {0}"
+IdeaBox_UpdatedOn,,Actualizado: {0}
+IdeaBox_1stDay,,"Día 1, {0}"
+IdeaBox_2ndDay,,"Día 2, {0}"
+IdeaBox_3rdDay,,"Día 3, {0}"
 IdeaBox_DayBeforeElection,,"Víspera de las elecciones, {0}"
 IdeaBox_ElectionDay,,"Día de las elecciones, {0}"
 ItemType_Weapon,,Arma
@@ -613,51 +613,51 @@ ItemType_DexMod,,Mod. de Destreza
 ItemType_ConMod,,Mod. de Constitución
 ItemType_IntMod,,Mod. de Inteligencia
 ItemType_WisMod,,Mod. de Sabiduría
-ItemType_ChaMod,,CHAmod
-ItemType_None,,"""Ninguna."""
-ItemTitle_Normal_Weapon,,Armas
+ItemType_ChaMod,,Mod. de Carisma
+ItemType_None,,Ninguno
+ItemTitle_Normal_Weapon,,Armamento
 ItemTitle_SlightlyOff_Weapon,,Armas
-ItemTitle_Stupid_Weapon,,Armaz
-ItemTitle_VeryStupid_Weapon,,Cosas de dar leña
-ItemTitle_Normal_Head,,Yelmos
-ItemTitle_SlightlyOff_Head,,Cascos
-ItemTitle_Stupid_Head,,Cosa pa la cabeza
+ItemTitle_Stupid_Weapon,,Harmas
+ItemTitle_VeryStupid_Weapon,,Sâker de zurrar
+ItemTitle_Normal_Head,,Cascos
+ItemTitle_SlightlyOff_Head,,Yelmos
+ItemTitle_Stupid_Head,,Cosa de cabeza
 ItemTitle_VeryStupid_Head,,Cara
-ItemTitle_Normal_Spellbook,,Libro de conjuros
+ItemTitle_Normal_Spellbook,,Literatura
 ItemTitle_SlightlyOff_Spellbook,,Textos
-ItemTitle_Stupid_Spellbook,,Libros y papeles
+ItemTitle_Stupid_Spellbook,,Papeles
 ItemTitle_VeryStupid_Spellbook,,No sé leer
 ItemTitle_Normal_Scroll,,Pergaminos
 ItemTitle_SlightlyOff_Scroll,,Rollos de papel
-ItemTitle_Stupid_Scroll,,Cosas enrollás
+ItemTitle_Stupid_Scroll,,Cosas enrolladas
 ItemTitle_VeryStupid_Scroll,,Servilleta mágica
 ItemTitle_Normal_Potion,,Consumibles
 ItemTitle_SlightlyOff_Potion,,Comida
 ItemTitle_Stupid_Potion,,Come
-ItemTitle_VeryStupid_Potion,,Brebajes ricos
+ItemTitle_VeryStupid_Potion,,Ñamñams
 ItemTitle_Normal_Shard,,Fragmentos
 ItemTitle_SlightlyOff_Shard,,Brillantitos
-ItemTitle_Stupid_Shard,,Piedras brillantes
+ItemTitle_Stupid_Shard,,Piedras que brillan
 ItemTitle_VeryStupid_Shard,,¿Por qué?
 ItemTitle_Normal_Incense,,Clericales
 ItemTitle_SlightlyOff_Incense,,Herramientas de clérigo
-ItemTitle_Stupid_Incense,,Cosas sagradas
+ItemTitle_Stupid_Incense,,Cosas santas
 ItemTitle_VeryStupid_Incense,,Cosas ricas
 ItemTitle_Normal_Coin,,Coronas de Norvik
 ItemTitle_SlightlyOff_Coin,,Coronas
 ItemTitle_Stupid_Coin,,Monedas
-ItemTitle_VeryStupid_Coin,,Moneditas
-ItemTitle_Normal_Misc,,Miscelánea
-ItemTitle_SlightlyOff_Misc,,Varios
-ItemTitle_Stupid_Misc,,Todo lo demás
-ItemTitle_VeryStupid_Misc,,Chismes varios
+ItemTitle_VeryStupid_Coin,,Dineros
+ItemTitle_Normal_Misc,,Baratijas
+ItemTitle_SlightlyOff_Misc,,Baratias
+ItemTitle_Stupid_Misc,,Equipar cosas
+ItemTitle_VeryStupid_Misc,,Chirimbolos
 ItemTitle_Normal_KeyItem,,Objetos clave
 ItemTitle_SlightlyOff_KeyItem,,Objetos clave
-ItemTitle_Stupid_KeyItem,,Importancias
+ItemTitle_Stupid_KeyItem,,Importantes
 ItemTitle_VeryStupid_KeyItem,,¿Llaves?
 ItemTitle_Normal_AllItem,,Todos los Objetos
 ItemTitle_SlightlyOff_AllItem,,Todos los Objetos
-ItemTitle_Stupid_AllItem,,TODO.
+ItemTitle_Stupid_AllItem,,Todo
 ItemTitle_VeryStupid_AllItem,,Todo en orden
 ItemTitle_Normal_StrMod,,Fuerza
 ItemTitle_SlightlyOff_StrMod,,Fuerza
@@ -665,24 +665,24 @@ ItemTitle_Stupid_StrMod,,Fuerte
 ItemTitle_VeryStupid_StrMod,,Poder
 ItemTitle_Normal_DexMod,,Destreza
 ItemTitle_SlightlyOff_DexMod,,Destreza
-ItemTitle_Stupid_DexMod,,Rápido.
-ItemTitle_VeryStupid_DexMod,,AGILIDAD.
+ItemTitle_Stupid_DexMod,,Rápido
+ItemTitle_VeryStupid_DexMod,,¿Agilidad?
 ItemTitle_Normal_ConMod,,Constitución
 ItemTitle_SlightlyOff_ConMod,,Constitución
 ItemTitle_Stupid_ConMod,,Firme
-ItemTitle_VeryStupid_ConMod,,Tripas fuertes
+ItemTitle_VeryStupid_ConMod,,Cosas de tripas
 ItemTitle_Normal_IntMod,,Inteligencia
 ItemTitle_SlightlyOff_IntMod,,Inteligencia
-ItemTitle_Stupid_IntMod,,"""¡Listo!"""
-ItemTitle_VeryStupid_IntMod,,Cerebro gordo
+ItemTitle_Stupid_IntMod,,Listo
+ItemTitle_VeryStupid_IntMod,,Cerebrazo
 ItemTitle_Normal_WisMod,,Sabiduría
 ItemTitle_SlightlyOff_WisMod,,Sabiduría
-ItemTitle_Stupid_WisMod,,Sentimientos.
-ItemTitle_VeryStupid_WisMod,,"""¡El amor!"""
+ItemTitle_Stupid_WisMod,,Sentimientos
+ItemTitle_VeryStupid_WisMod,,Amor
 ItemTitle_Normal_ChaMod,,Carisma
 ItemTitle_SlightlyOff_ChaMod,,Carisma
 ItemTitle_Stupid_ChaMod,,Encanto
-ItemTitle_VeryStupid_ChaMod,,Necesita amor
+ItemTitle_VeryStupid_ChaMod,,Necesito amor
 SpecType_Class,,clase
 SpecType_PoliticalStance,,postura política
 SpecName_Cleric,,Clérigo
@@ -697,11 +697,11 @@ SpecName_Azgalist,,Azgalista
 SpecName_Arcanist,,Arcanista
 SpecName_Apolitical,,Apolítico
 SpecName_Agrarian,,Agrario
-SpecName_Rogue_DickAss,,Capullo
-SpecName_Cleric_Article,,"""La..."""
-SpecName_Barbarian_DeathDefying,,Desafía-muertes
+SpecName_Rogue_DickAss,,Cabrón
+SpecName_Cleric_Article,,El
+SpecName_Barbarian_DeathDefying,,Temerario
 SpecName_Bard_Philogynistic,,Filógino
-SpecName_Druid_NatureLoving,,Amante de la naturaleza
+SpecName_Druid_NatureLoving,,Naturalista
 SpecName_Indefinitive_Cleric,,un <b>Clérigo</b>
 SpecName_Indefinitive_Rogue,,un <b>Pícaro</b>
 SpecName_Indefinitive_Wizard,,un <b>Mago</b>
@@ -721,30 +721,30 @@ Race_Human_Hordefolk,,"Humano, pueblo de la Horda"
 Race_Halfling_Fordfolk,,"Mediano, pueblo del Vado"
 Race_Halfling_Stormblood,,"Mediano, Sangre de Tormenta"
 Race_Elf_Illym,,Elfo Illym
-Race_Elf_Ym,,Elfo ymiano
-Race_Elf_Pimea,,Elfo pimeä
+Race_Elf_Ym,,Elfo Ym
+Race_Elf_Pimea,,Elfo Pimeä
 Race_Dwarf_Exile,,Enano exiliado
 Race_Under_Dwarf,,Enano subterráneo
 Race_Empire_Dwarf,,Alto enano
 Race_Gnome_Tealfolk,,"Gnomo, pueblo del Té"
 Race_Gnome_Glintfolk,,"Gnomo, pueblo del Destello"
-Race_Goblin_Forest,,Goblin del bosque
-Race_Goblin_Hill,,Goblin de las colinas
-Race_Goblin_Cave,,Goblin de las cavernas
+Race_Goblin_Forest,,Goblin de bosque
+Race_Goblin_Hill,,Goblin de colina
+Race_Goblin_Cave,,Goblin de cueva
 Race_Bugbear,,Bugbear
 Race_Ogre,,Ogro
 Race_Troll,,Trol
 Race_Birdfolk,,Gente-pájaro
-Race_Orc_Fellfolk,,Orco de las tierras bajas
-Race_Orc_Belifolk,,Orco belifolk
+Race_Orc_Fellfolk,,Orco del pueblo Salvaje
+Race_Orc_Belifolk,,Orco del pueblo Creyente
 Race_Merfolk,,Sirénidos
 Race_Kobold,,Kobold
 Race_Crocoliskfolk,,Gente-cocodrilo
 Race_Snailfolk,,Gente-caracol
-Race_Undead,,Muerto viviente
+Race_Undead,,No muerto
 Race_Devil,,Diablo
 Race_Demon,,Demonio
-Race_Celestial,,Celestial.
+Race_Celestial,,Celestial
 Race_Aberration,,Aberración
 Race_Beast,,Bestia
 Race_Monstrosity,,Monstruosidad
@@ -798,7 +798,7 @@ AbilityScoreReveal_7,STR,Podrías levantar eso.
 AbilityScoreReveal_8,STR,¡Una rata! ¡A por ella!
 AbilityScoreReveal_9,STR,Algo está escondido bajo estas pesadas rocas.
 AbilityScoreReveal_10,INT,Este mago: puedes encontrar algo interesante en su superficie petrificada.
-AbilityScoreReveal_11,WIS,Esta pared... es una puerta.
+AbilityScoreReveal_11,WIS,La pared de aquí... es una puerta.
 AbilityScoreReveal_12,DEX,¡Aquí hay botín!
 AbilityScoreReveal_13,DEX,¡Más botín aquí!
 AbilityScoreReveal_14,CON,Hierro - suelto. Gira y luego tira.
@@ -820,12 +820,12 @@ DoorLocked_3_1,,Por ahí no voy a salir.
 DoorLocked_3_2,,Eh. Tengo la cuerda. Puedo salir trepando.
 DoorLocked_4_0,,No es más que un apartamento cualquiera. Pero...
 DoorLocked_4_1,,Quizás pueda entrar por esta más adelante. Tengo la sensación de que sí.
-DoorLocked_4_2,,Tiene pinta de ser un apartamento muy agradable.
+DoorLocked_4_2,,Este apartamento parece muy agradable.
 DoorLocked_4_3,,Qué curioso. Parece que sé que este apartamento es especial. ¿Por qué?
 DoorLocked_5_0,,Snell ya está conmigo.
-DoorLocked_5_1,,Tendré que decirle a Snell si quiero que vuelva a casa.
+DoorLocked_5_1,,Tendré que decírselo a Snell si quiero que se vaya a casa.
 DoorLocked_5_2,,Este es el apartamento de Snell.
-DoorLocked_5_3,,Pone Snell en la puerta.
+DoorLocked_5_3,,En la puerta pone Snell.
 DoorLocked_6_0,,Snell debe de estar aquí dentro.
 DoorLocked_6_1,,Creo que Snell está durmiendo dentro.
 DoorLocked_6_2,,"La verdad, no debería despertarlo."
@@ -877,7 +877,7 @@ DoorLocked_19_0,,No abre hasta el atardecer.
 DoorLocked_19_1,,No puedo pasar por aquí.
 DoorLocked_19_2,,"Por alguna razón, esta puerta no puede forzarse con ganzúas. Muy esotérico."
 DoorLocked_19_3,,Tendré que esperar para entrar. Hasta las 18:00.
-DoorLocked_19_4,,«¡Déjame entrar! ¡Quiero <shake>la experiencia tabernera</shake>!»
+DoorLocked_19_4,,"""¡Déjame entrar! ¡Quiero <shake>la experiencia tabernera</shake>!"""
 DoorLocked_19_5,,La paciencia es una virtud entre los monjes Vourgeni. <i>No</i> entre el pueblo de Urth.
 DoorLocked_20_0,,Necesitaré una llave.
 DoorLocked_20_1,,Esto es propiedad del gobierno.
@@ -902,14 +902,14 @@ Boon_Name_15,,Hallazgo afortunado: descubres una bolsa que contiene 20d6 coronas
 Boon_Name_16,,Hallazgo increíble: descubres una bolsa MUY grande que contiene 24d6 coronas.
 Boon_Name_17,,Tocado por la divinidad: recupera 6d4 puntos de vida.
 Boon_Name_18,,"Listo para lanzar: Recupera 1 ranura de hechizo de nivel 1, 2 y 3."
-Boon_Name_19,,<b>Un Don Divino: Ganas 1 punto de característica durante una semana.</b>
+Boon_Name_19,,<b>Don divino: Gana 1 punto en una Puntuación de Atributo durante una semana.</b>
 Hover_1d4,,1d4
 Hover_1d12,,1d12
 Variable_Desc_Hardmode_0,,<i>Al DM no le caes bien.</i>
-Variable_Desc_Hardmode_1,,<i>Claramente estás en modo difícil.</i>
-Variable_Desc_Hardmode_2,,<i>El-DM-quiere-matarte.</i>
+Variable_Desc_Hardmode_1,,<i>Está claro que vas en modo difícil.</i>
+Variable_Desc_Hardmode_2,,<i>El-DM-Quiere-Matarte.</i>
 Variable_Desc_Hardmode_3,,<i>Tú elegiste esta dificultad.</i>
-Variable_Desc_Hardmode_4,,<i>El DM es un tipo malvado.</i>
+Variable_Desc_Hardmode_4,,<i>El DM es muy mala gente.</i>
 Variable_Desc_Hardmode_5,,<i>Tu DM te está plantando cara.</i>
 Variable_Desc_Plants,,Ventaja contra plantas
 Variable_Desc_Bureaucrats,,Ventaja contra burócratas
@@ -920,8 +920,8 @@ Variable_Desc_Meek_1,,¡Meek está atento!
 Variable_Desc_Meek_2,,¡Meek está aquí!
 Variable_Desc_Meek_3,,¡Meek te apoya!
 Variable_Desc_Meek_4,,¡Meek...!
-Variable_Desc_Meek_5,,¡Meek te mantiene alerta!
-Variable_Desc_DetectThoughts,,Has <i>detectado</i> algunos <i>pensamientos</i> útiles...
+Variable_Desc_Meek_5,,Meek te mantiene alerta
+Variable_Desc_DetectThoughts,,Has <i>Detectado</i> algunos <i>Pensamientos</i> útiles...
 Variable_Desc_Dwarves,,Ventaja contra Enanos
 Variable_Desc_Elves,,Ventaja contra elfos
 Variable_Desc_Aberrations,,Ventaja contra Aberraciones
@@ -934,21 +934,21 @@ Variable_Desc_Exhausted_0,,Estás agotado.
 Variable_Desc_Exhausted_1,,Estás agotado. Pero puedes aguantar.
 Variable_Desc_Rested,,Dormiste más de 8 HORAS anoche.
 Variable_Desc_Lie,,Una Mentira Hermosa.
-Variable_Desc_Fool,,¡Necio!
+Variable_Desc_Fool,,LOCO.
 Variable_Desc_Jester,,BUFÓN.
 Variable_Desc_Bless,,Bajo el efecto de BENDICIÓN.
 Variable_Desc_Enhance,,Bajo el efecto de POTENCIAR ATRIBUTO.
 Variable_Desc_CrusadersMantle,,Bajo el efecto de MANTO DEL CRUZADO.
-Variable_Desc_EsotericRage,,Bajo los efectos de la FURIA ESOTÉRICA.
+Variable_Desc_EsotericRage,,Bajo el efecto de FURIA ESOTÉRICA.
 Variable_Desc_DivineHex,,MALDICIÓN DIVINA aplicada al objetivo.
 Variable_Desc_WhitemanesBless,,Bajo el efecto de LA BENDICIÓN DE CRINBLANCA.
 Variable_Desc_Weal,,FORTUNA.
-Variable_Desc_Woe,,DESDICHA.
+Variable_Desc_Woe,,DESGRACIA.
 Difficulty_0_0,,Sin desafío
 Difficulty_0_1,,No debería ser un problema
-Difficulty_0_2,,"""¿Sin problemas?"""
-Difficulty_0_3,,Pan comido
-Difficulty_0_4,,N.H.F.E. (Ni Hace Falta Esforzarse)
+Difficulty_0_2,,Sin problemas
+Difficulty_0_3,,Chupado
+Difficulty_0_4,,N.H.F.I. (Ni Hace Falta Intentarlo)
 Difficulty_0_5,,Pan comido
 Difficulty_1,,Sin esfuerzo
 Difficulty_6,,Moderado
@@ -976,7 +976,7 @@ Area_PC,,Cruce del Pilar
 Area_SH,,El Agujero de Simii
 Area_SP,,Bloc de Snell
 Area_SO,,Despacho de Snurre
-Area_AR,,Askanii-Reeds
+Area_AR,,Askanii-Cañaverales
 Area_WL,,Mirador del Callejón del Agua
 Area_CB,,La Ciudad de Abajo
 Area_CRYPT,,La Primera Cripta de Urth
@@ -1004,88 +1004,88 @@ SubArea_Journal_LostApartment,,Apartamento Perdido
 SubArea_Journal_Survey,,Encuesta
 SubArea_Journal_Shrine,,Santuario
 Notification_JournalUpdated,,Diario actualizado
-ActiveSpellUI_Text,,{0} minutos restantes.
+ActiveSpellUI_Text,,Quedan {0} minutos.
 Time_Dusk,,Crepúsculo
 Time_Dawn,,Amanecer
-Time_Day,,del Día {0}
-Time_Election,,¡El final!
-Time_Election_Day,,del Día de las Elecciones
+Time_Day,,del día {0}
+Time_Election,,El final
+Time_Election_Day,,del día de las elecciones
 InfoList_Proficient,,<i>Competente</i>
 InfoList_Potion,,Poción ingerida
-InfoList_FEAT_MILL,,Guardián del Milenio
+InfoList_FEAT_MILL,,[Guardián del Milenio]
 InfoList_AbilityScore,,Bendecido por Urth
-InfoList_Enhance,,Potenciar atributo
+InfoList_Enhance,,POTENCIAR ATRIBUTO
 CalculateModifiers_Modified,,(Modificado)
-NewGame_RemainingPoints,,Puntuaciones de característica - Puntos restantes: {0}
+NewGame_RemainingPoints,,Puntuaciones de habilidad - Puntos restantes: {0}
 NewSpec_New,,"Ahora eres un <b>{0}</b>.
-Experiencia obtenida: {1}xp por elegir {2}."
+Experiencia obtenida: {1}xp por elegir una {2}."
 NewSpec_Replace,,"Ya no eres un <i>""{3}""</i>...
 ¡En su lugar, ahora eres un <b>{0}</b>!
-Has ganado {1}xp por cambiar tu {2}."
-NewSpec_FlipFlop_Warning,,"(Pero en serio, deberías elegir un {0} y mantenerte firme. La próxima vez no obtendrás PE por <i>andar con indecisiones</i>)."
+Obtenidos {1}xp por cambiar de {2}."
+NewSpec_FlipFlop_Warning,,"(Pero en serio, deberías elegir una {0} y mantenerte en ella. La próxima vez no obtendrás XP por <i>nadar entre dos aguas</i>.)"
 NewSpec_FlipFlop_New,,"Ahora eres un <b>{0}</b>.
-Has obtenido solo {1}xp por haber cambiado tantas veces. Venga ya. En serio. Elige un {2} de una vez."
+Solo has obtenido {1}xp porque has cambiado demasiadas veces. Venga. En serio. Elige una {2} de una vez."
 NewSpec_FlipFlop_Replace,,"Ya no eres un <i>{0}</i>...
-Has obtenido solo {1}xp por haber cambiado tantas veces. Venga ya. En serio. Elige un {2} de una vez."
-HighestSpec_XpGain_Initial,,Has ganado {0}xp (5 x {1}) por elegir {2} {1} veces.
-HighestSpec_XpGain,,Has ganado {0}xp (5 x {1}).
+Solo has obtenido {1}xp porque has cambiado demasiadas veces. Venga. En serio. Escoge una {2} de una vez."
+HighestSpec_XpGain_Initial,,Obtenidos {0}xp (5 x {1}) por elegir esta {2} {1} veces.
+HighestSpec_XpGain,,Obtenidos {0}xp (5 x {1}).
 HighestSpec_Class_Message_0,,"A pesar de todo, ahora eres {0}."
 HighestSpec_Class_Message_0_Cleric,,Te inclinas un poco más hacia ser un <b>Clérigo</b>.
 HighestSpec_Class_Message_3,,El camino de ser {0} te resulta cada vez más familiar.
-HighestSpec_Class_Message_4,,Sientes una creciente atracción hacia ser {0}.
-HighestSpec_Class_Message_5,,Eres incuestionablemente {0}.
-HighestSpec_Class_Message_6,,El <b>{0}</b> en tu interior despierta con serena confianza.
-HighestSpec_Class_Message_6_Apolitical,,La <b>Apoliticidad</b> en ti despierta con serena confianza.
-HighestSpec_Class_Message_7,,Los demás empiezan a notar el <b>{0}</b> en tus pasos.
-HighestSpec_Class_Message_7_Apolitical,,Los demás empiezan a notar la <b>Apoliticidad</b> en tus pasos.
-HighestSpec_Class_Message_8,,Nadie en Norvik encarna {0} como tú.
-HighestSpec_Class_Message_9,,¿'<b>{0}</b>'? Más bien <i>tú</i>.
-HighestSpec_Class_Message_10,,Llevas el peso y el orgullo de un auténtico <b>{0}</b>.
-HighestSpec_Class_Message_10_Apolitical,,Llevas el peso y el orgullo de una auténtica persona <b>Apolítica</b>.
-HighestSpec_Class_Message_11,,Pocos dudarían de tu devoción a ser {0}.
-HighestSpec_Class_Message_12,,Una leyenda viva: {0}.
-HighestSpec_Class_Message_13,,"Hablas, y la gente escucha a un {0}."
-HighestSpec_Class_Message_14,,Ser {0} fluye por tus decisiones como una segunda naturaleza.
-HighestSpec_Class_Message_15,,Te has convertido en lo que muchos aspiran a ser: un devoto <b>{0}</b>.
-HighestSpec_Class_Message_16,,Tu nombre y '<b>{0}</b>' se están convirtiendo en la misma cosa.
-HighestSpec_Class_Message_17,,Las leyendas se forjan con convicciones como la tuya. {0} perdura.
-HighestSpec_Class_Message_18,,'<b>{0}</b>' está grabado a fuego en tu propia alma.
-HighestSpec_Class_Message_19,,Te alzas como el parangón de lo que significa ser {0}.
-HighestSpec_Class_Message_20,,Ya no queda nada por demostrar. Eres <i>el</i> <b>{0}</b> definitivo.
+HighestSpec_Class_Message_4,,Sientes una atracción creciente hacia ser {0}.
+HighestSpec_Class_Message_5,,Ya no se puede negar. Eres {0}.
+HighestSpec_Class_Message_6,,El <b>{0}</b> que hay en ti se agita con serena confianza.
+HighestSpec_Class_Message_6_Apolitical,,El <b>Apoliticismo</b> que hay en ti se agita con serena confianza.
+HighestSpec_Class_Message_7,,Los demás empiezan a notar el aire de <b>{0}</b> en tu forma de andar.
+HighestSpec_Class_Message_7_Apolitical,,Los demás empiezan a notar el <b>Apoliticismo</b> en tu forma de andar.
+HighestSpec_Class_Message_8,,Tu compromiso con las conductas muy de <b>{0}</b> es profundo.
+HighestSpec_Class_Message_9,,"¿'<b>{0}</b>'? Más bien, <i>tú mismo</i>."
+HighestSpec_Class_Message_10,,Cargas con el peso y el orgullo de un verdadero <b>{0}</b>.
+HighestSpec_Class_Message_10_Apolitical,,Cargas con el peso y el orgullo de un verdadero <b>Apolítico</b>.
+HighestSpec_Class_Message_11,,Pocos pondrían en duda tu devoción por ser {0}.
+HighestSpec_Class_Message_12,,Ser {0} ha moldeado tu visión del mundo.
+HighestSpec_Class_Message_13,,"Hablas, y la gente oye a {0}."
+HighestSpec_Class_Message_14,,Ser {0} guía tus decisiones como algo natural.
+HighestSpec_Class_Message_15,,Te has convertido en lo que muchos aspiran a ser: un <b>{0}</b> entregado.
+HighestSpec_Class_Message_16,,Tu nombre y '<b>{0}</b>' se están convirtiendo en una misma cosa.
+HighestSpec_Class_Message_17,,Las leyendas se forjan con convicciones como la tuya. Ser {0} perdura.
+HighestSpec_Class_Message_18,,'<b>{0}</b>' está grabado en tu alma.
+HighestSpec_Class_Message_19,,Eres un ejemplo de lo que significa ser {0}.
+HighestSpec_Class_Message_20,,No queda nada por demostrar. Eres <i>el mismísimo</i> <b>{0}</b>.
 HighestSpec_Political_Message_0,,Te has convertido en {0}.
-HighestSpec_Political_Message_3,,Te vuelves aún más afín a {0}.
-HighestSpec_Political_Message_4,,Continúas alineándote firmemente con {0}.
-HighestSpec_Political_Message_5,,Te descubres defendiendo los ideales de <b>{0}</b>.
-HighestSpec_Political_Message_6,,Debates los argumentos de {0} con suma soltura.
-HighestSpec_Political_Message_7,,Das voz a las inquietudes de {0}.
-HighestSpec_Political_Message_8,,Actúas estrictamente según la disciplina de <b>{0}</b>.
-HighestSpec_Political_Message_8_Apolitical,,Actúas estrictamente según la filosofía <b>Apolítica</b>.
-HighestSpec_Political_Message_9,,Tus iguales te reconocen como un convencido <b>{0}</b>.
-HighestSpec_Political_Message_9_Apolitical,,Tus iguales te reconocen como una persona verdaderamente <b>Apolítica</b>.
-HighestSpec_Political_Message_10,,Cargas con el peso político de un comprometido <b>{0}</b>.
-HighestSpec_Political_Message_10_Apolitical,,Cargas con el peso político de una persona comprometidamente <b>Apolítica</b>.
-HighestSpec_Political_Message_11,,Haces campaña incansablemente por la causa de <b>{0}</b>.
-HighestSpec_Political_Message_11_Apolitical,,Haces campaña incansablemente por la causa <b>Apolítica</b>.
-HighestSpec_Political_Message_12,,Observas cada problema de la sociedad a través del prisma de {0}.
-HighestSpec_Political_Message_13,,"Hablas, y las masas escuchan la voz de un líder de <b>{0}</b>."
-HighestSpec_Political_Message_14,,Redactas propuestas y tomas decisiones como un veterano de <b>{0}</b>.
-HighestSpec_Political_Message_15,,Te has convertido en un referente indiscutible del pensamiento de <b>{0}</b>.
-HighestSpec_Political_Message_16,,Inspiras a otros a unirse al movimiento de <b>{0}</b>.
-HighestSpec_Political_Message_16_Apolitical,,Inspiras a otros a unirse a la <b>Apoliticidad</b>.
-HighestSpec_Political_Message_17,,Lideras la ofensiva por reformas integrales de <b>{0}</b>.
-HighestSpec_Political_Message_17_Apolitical,,Lideras la ofensiva por no hacer ninguna reforma. De puro <b>{0}</b>.
-HighestSpec_Political_Message_18,,Dedicas tu vida al progreso de la ideología de <b>{0}</b>.
-HighestSpec_Political_Message_18_Apolitical,,Dedicas tu vida a la regresión de toda ideología política. Porque eres así de <b>{0}</b>.
-HighestSpec_Political_Message_19,,Te alzas como el campeón indiscutible de <b>{0}</b>.
-HighestSpec_Political_Message_19_Apolitical,,Te alzas como el campeón indiscutible de todo lo maravillosamente <b>Apolítico</b>.
-HighestSpec_Political_Message_20,,Eres la máxima autoridad en lo que significa ser {0}.
-SessionNotes_Message_0,,"¡Hora de jugar otra sesión! Aunque si ves este mensaje, significa que no pude recopilar información sobre lo ocurrido en la última sesión. Eso significa que algo ha salido terriblemente mal: o metí la pata en alguna parte, o tocaste el archivo de guardado. Si ves esto y <i>no</i> has tocado ningún archivo de guardado, ¡no dudes en avisarme! <i>-Chris</i>"
+HighestSpec_Political_Message_3,,Te vuelves todavía más {0}.
+HighestSpec_Political_Message_4,,Sigues posicionándote como {0}.
+HighestSpec_Political_Message_5,,Te descubres defendiendo los ideales de un <b>{0}</b>.
+HighestSpec_Political_Message_6,,Defiendes con soltura los argumentos de {0}.
+HighestSpec_Political_Message_7,,Expresas las preocupaciones de {0}.
+HighestSpec_Political_Message_8,,Operas estrictamente según la línea del partido <b>{0}</b>.
+HighestSpec_Political_Message_8_Apolitical,,Operas estrictamente según la filosofía <b>Apolítica</b>.
+HighestSpec_Political_Message_9,,Tus iguales te reconocen como un <b>{0}</b> acérrimo.
+HighestSpec_Political_Message_9_Apolitical,,Tus iguales te reconocen como un verdadero <b>Apolítico</b>.
+HighestSpec_Political_Message_10,,Cargas con el peso político de un dedicado <b>{0}</b>.
+HighestSpec_Political_Message_10_Apolitical,,Cargas con el peso político de un dedicado <b>Apolítico</b>.
+HighestSpec_Political_Message_11,,Haces campaña sin descanso por el programa <b>{0}</b>.
+HighestSpec_Political_Message_11_Apolitical,,Haces campaña sin descanso por el programa <b>Apolítico</b>.
+HighestSpec_Political_Message_12,,Ves cada problema social desde la perspectiva de {0}.
+HighestSpec_Political_Message_13,,"Hablas, y las masas oyen a un destacado <b>{0}</b>."
+HighestSpec_Political_Message_14,,Redactas políticas y tomas decisiones como un experimentado <b>{0}</b>.
+HighestSpec_Political_Message_15,,Te has convertido en una figura destacada del pensamiento <b>{0}</b>.
+HighestSpec_Political_Message_16,,Inspiras a otros a unirse al movimiento <b>{0}</b>.
+HighestSpec_Political_Message_16_Apolitical,,Inspiras a otros a abrazar el <b>Apoliticismo</b>.
+HighestSpec_Political_Message_17,,Encabezas la lucha por unas reformas radicales de corte <b>{0}</b>.
+HighestSpec_Political_Message_17_Apolitical,,Encabezas la lucha por unas no-reformas radicales de corte <b>{0}</b>.
+HighestSpec_Political_Message_18,,Dedicas tu vida al avance del ideario <b>{0}</b>.
+HighestSpec_Political_Message_18_Apolitical,,Dedicas tu vida al retroceso de toda ideología política. Ya que eres tan <b>{0}</b>.
+HighestSpec_Political_Message_19,,Eres el campeón indiscutible del bando <b>{0}</b>.
+HighestSpec_Political_Message_19_Apolitical,,Eres el campeón indiscutible de todo lo maravillosamente <b>Apolítico</b>.
+HighestSpec_Political_Message_20,,Eres la máxima autoridad sobre lo que significa ser {0}.
+SessionNotes_Message_0,,"¡Hora de jugar otra sesión! Aunque, si ves este mensaje, significa que no he podido recuperar ninguna información sobre lo que pasó en la última sesión. Eso quiere decir que algo ha salido terriblemente mal. O la he liado en algún sitio, o has trasteado con el archivo de guardado. Si ves esto y <i>no</i> has tocado ningún archivo de guardado, ¡no dudes en decírmelo! <i>-Chris</i>"
 SessionNotes_Message_1,,"Ha sido una campaña de lo más intensa. Te enfrentaste a la Ciudad de Abajo, te zambulliste en El Más Allá, y ahora te espera tu misión más peligrosa y exigente hasta la fecha:
 
 Ha llegado el momento de votar en las elecciones. Buena suerte. La vas a necesitar."
-SessionNotes_Message_2,,"Te encuentras ante la sombra de un hombre sin camino. El encuentro final. La última resistencia. El final de la campaña. O bueno, eso depende de las decisiones que tomes aquí, por supuesto. Buena suerte y procura no morir.
+SessionNotes_Message_2,,"Estás a la sombra de un hombre sin camino. El encuentro final. La última batalla. El final de la campaña. O bueno, eso depende de las decisiones que tomes aquí, claro. Pero buena suerte, e intenta no morir.
 
-Porque para ser sincero, con este encuentro voy a intentar matarte de verdad."
+Porque, para serte sincero, en esta de verdad estoy intentando matarte."
 SessionNotes_Message_3,,"Ya casi es la hora. Nos acercamos al final. La última vez encontraste a Meriadoc, el <i>testigo estrella</i> que has estado buscando durante toda la campaña. Te habló de esa persona invisible que fumaba y que «entró en el Pilar». Por disparatado que suene, estás seguro: tienes que seguirle.
 
 Tienes que encontrar la manera de entrar en el Pilar de Jor."
@@ -1095,7 +1095,7 @@ SessionNotes_Message_4a,,"Tendría que haberlo dejado más claro: la Ciudad de A
 Aunque, si te sientes con suerte... ¿siempre puedes intentarlo de nuevo?"
 SessionNotes_Message_4b,,"¿Listo para otra ronda?
 
-Un consejo: prepara conjuros en el santuario y luego cúrate. Y come algunas manzanas. Eso debería bastar para superar el <i>desafío de la casa del liche</i>."
+Si quieres un consejo: prepara hechizos en el santuario y luego cúrate. Y come algunas manzanas. Con eso deberías poder superar el <i>calvario de la Guarida del Liche</i>."
 SessionNotes_Message_5,,"Bien, que conste — la última vez completaste toda la secuencia de introducción. Hace apenas un día explotó una tetería local, y es tu trabajo averiguar por qué. Por alguna razón, te despertaste en el fondo de una morgue. Buen comienzo."
 SessionNotes_Message_5a,,"Tuviste una pequeña charla con Visken, el pálido sepulturero local."
 SessionNotes_Message_5b,,"Después saliste a explorar la ciudad. Tolstad es un lugar bastante grande, pero el pequeño fragmento en el que te mueves ya está lleno de gente y de cosas que ver. Ahora bien, todavía tienes que encontrar a ese jefe goblin..."
@@ -1107,9 +1107,9 @@ No literalmente, no es el tipo de persona que espera a nadie, pero tienes una re
 SessionNotes_Message_6a,,"Aunque como ya has entrado en la tetería... bueno, él no va a ayudarte <i>tanto</i>."
 SessionNotes_Message_7,,"Has llegado a Tolstad (despertándote en una morgue), te has buscado un goblin de acompañante y ahora... bueno, ahora necesitas centrarte en el trabajo de verdad. <i>La tetería que Explotó</i>."
 SessionNotes_Message_7a,,"Antes de nada, aún tienes que entrar. La entrada está en el centro de la gran zona exterior abierta. Si te quedas atascado, debería haber otras formas de entrar..."
-SessionNotes_Message_7b,,Ya has estado dentro. Has echado un vistazo buscando <i>pistas</i>.
+SessionNotes_Message_7b,,"Ya has estado dentro. Has echado un vistazo, buscando <i>pistas</i>."
 SessionNotes_Message_7c,,Pero hay algo que se te escapa.
-SessionNotes_Message_7d,,Probablemente deberías informar sobre el elfo muerto a Lady Sageleaf. A menos que vayas a pasar de todo ese asunto.
+SessionNotes_Message_7d,,Probablemente deberías informar a Lady Sageleaf del elfo muerto. A no ser que pienses pasar de todo eso.
 SessionNotes_Message_7e,,"Además, también tienes que localizar al dueño. Por lo que has oído sobre este tipo, puede que ya haya abandonado la ciudad. Aunque quizás con suerte lo pilles antes de que se suba al siguiente barco allá abajo en Callejón del Agua."
 SessionNotes_Message_7f,,"Además, también encontraste al dueño. Ese pájaro intentaba <i>enviarse a sí mismo</i> al otro lado de la Costa. Por suerte llegaste a él antes de que su caja desapareciera."
 SessionNotes_Message_7g,,Pero hasta ahora nada te ha dado ninguna prueba determinante.
@@ -1142,7 +1142,7 @@ PCBackground_LoreEnthusiast_desc,OBJ,"Pasando el tiempo solo por la ciudad, acab
 PCBackground_LoreEnthusiast_date,,11 PE
 PCBackground_CrowdPleaser_name,,El favorito del público
 PCBackground_CrowdPleaser_desc,OBJ,"Inevitablemente, acabaste con la gente equivocada. Aprendiste el argot y la terminología radical a toda velocidad — dispuesto a lo que fuera con tal de tener amigos de verdad."
-PCBackground_CrowdPleaser_date,,"11 EP, 12 EP, 13 EP"
+PCBackground_CrowdPleaser_date,,"11 PE, 12 PE, 13 PE"
 PCBackground_LittleWeirdo_name,,Pequeño bicho raro
 PCBackground_LittleWeirdo_desc,OBJ,"Eras una novedad para ellos. El chico que haría o diría cualquier cosa por llamar su atención. <i>Por ganarse su aprobación</i>. Después de dos años más o menos, se te daba bastante bien."
 PCBackground_LittleWeirdo_date,,13 PE
@@ -1157,10 +1157,10 @@ PCBackground_OneFriend_desc,OBJ,"En realidad solo rezaste por una cosa durante a
 PCBackground_OneFriend_date,,18 PE
 PCBackground_Acolyte_name,,Acólito
 PCBackground_Acolyte_desc,OBJ,"Tu habilidad para el escribanato te valió un ascenso a las funciones clericales. Seleccionado entre las filas, demostraste pronto una profunda devoción por tu ciudad divina."
-PCBackground_Acolyte_date,,"19 EP, 20 EP"
+PCBackground_Acolyte_date,,"19 PE, 20 PE"
 PCBackground_TowerApprentice_name,,Aprendiz de la Torre
 PCBackground_TowerApprentice_desc,OBJ,"Unirse a las Torres es un honor que se concede a pocos. También es un desafío terrible, incluso para ti. ¿Quién iba a pensar que las clases agotaban tanto?"
-PCBackground_TowerApprentice_date,,"21 de Soumil, 21 EP"
+PCBackground_TowerApprentice_date,,"21 de Soumil, 21 PE"
 PCBackground_ArcaneProdigy_name,,Prodigio arcano
 PCBackground_ArcaneProdigy_desc,OBJ,"Por primera vez en tu vida, se te daba de forma natural. Siempre supiste algún que otro truco, pero la magia de verdad era otra cosa. Era <i>poder</i>."
 PCBackground_ArcaneProdigy_date,,22 PE
@@ -1169,7 +1169,7 @@ PCBackground_PalacePawn_desc,OBJ,"Como talento en alza, a menudo te veías en me
 PCBackground_PalacePawn_date,,"9 de Beltan, 22 PE"
 PCBackground_FaithfulHarbinger_name,,Heraldo fiel
 PCBackground_FaithfulHarbinger_desc,OBJ,Algo va mal. Rezar a un dios muerto cuyos susurros aún flotan en el aire... desvaneciéndose poco a poco. Estás aislado entre tus iguales.
-PCBackground_FaithfulHarbinger_date,,???
+PCBackground_FaithfulHarbinger_date,,
 PCBackground_EsotericExpert_name,,Experto esotérico
 PCBackground_EsotericExpert_desc,OBJ,"Pasabas la mayoría de las noches buscando revelaciones esotéricas. Una vida solitaria. Tus hallazgos no eran bienvenidos por quienes mandaban, pero no te detuviste. Nunca."
 PCBackground_EsotericExpert_date,,"30 de Eltre, 25 PE"
@@ -1189,7 +1189,8 @@ AbilityScoreInfo_Strength_LoreDesc,STR,"<b><color=#FF3959>FUERZA</color></b> mid
 
 La búsqueda de significado es tan vital como el esfuerzo hacia la competencia. Por suerte, ya conoces tu causa. 
 
-<b>Proteger a los inocentes</b>. Guiar a los débiles. Sacrificarse hasta que solo queden tus huesos en el pavimento. Literalmente <b>morir</b>."
+<b>Proteger a los inocentes</b>. Guiar a los débiles. Sacrificarse hasta que solo queden tus huesos en el pavimento. Literalmente <b>morir</b>.
+"
 AbilityScoreInfo_Strength_LoreFootNote,STR,Conviértete en un <b>FANÁTICO</b>. Recupera tu honor. Emprende tu <b><size=33>MISIÓN DIVINA</b>.
 AbilityScoreInfo_Strength_LoreNotice,,La visión particular del Clérigo sobre la Fuerza.
 AbilityScoreInfo_Strength_RoleHigh_Title,,Un Clérigo con Fuerza alta...
@@ -1199,9 +1200,9 @@ AbilityScoreInfo_Strength_RoleHigh_Point3,,Usa la fuerza bruta en los puzzles.
 AbilityScoreInfo_Strength_RoleHigh_Point4,,Parte la cara a los grandes y malvados villanos.
 AbilityScoreInfo_Strength_RoleHigh_Point5,,Quiere convertirse en un auténtico héroe humano.
 AbilityScoreInfo_Strength_RoleHigh_Point6,,Le encantan las misiones.
-AbilityScoreInfo_Strength_RoleHigh_Point7,,Así de simple.
+AbilityScoreInfo_Strength_RoleHigh_Point7,,Así de sencillo.
 AbilityScoreInfo_Strength_RoleLow_Title,,Un Clérigo con Fuerza baja...
-AbilityScoreInfo_Strength_RoleLow_Point1,,Se arrodilla ante cualquiera más fuerte.
+AbilityScoreInfo_Strength_RoleLow_Point1,,Es una rata ruin y llorona.
 AbilityScoreInfo_Strength_RoleLow_Point2,,Se arrodilla ante cualquiera más fuerte.
 AbilityScoreInfo_Strength_RoleLow_Point3,,No puede con el cachondeo.
 AbilityScoreInfo_Strength_RoleLow_Point4,,Se rinde cuando las cosas se ponen difíciles.
@@ -1216,13 +1217,13 @@ AbilityScoreInfo_Strength_Uses3,,Fervor Religioso & <size=63>Nacionalismo <size=
 AbilityScoreInfo_Strength_Uses4,,"Virilidad
 Aumentada"
 AbilityScoreInfo_Strength_UsesNotice,,Beneficios mecánicos de Fuerza
-AbilityScoreInfo_Wisdom_LoreQuote,WIS,"<i>«Los grandes se desmoronan bajo su propio peso. Los místicos flaquean en el momento decisivo. Los pequeños están a la altura de las circunstancias.»</i>
-- Poema de Halfweed"
+AbilityScoreInfo_Wisdom_LoreQuote,WIS,"<i>""Los grandes se desmoronan bajo su propio peso. Los místicos flaquean en el momento decisivo. Los pequeños están a la altura de las circunstancias.""</i>
+-Poema de Halfweed"
 AbilityScoreInfo_Wisdom_LoreDesc,WIS,"<b><color=#63CD5E>SABIDURÍA</color></b> mide tu conciencia, intuición y capacidad para entender el mundo que te rodea. Para sentirlo. Puede que no sepas por qué, pero cruzar la mirada con otra persona te concede un vínculo empático con ella, con sus deseos y miedos, sus sueños y esperanzas. Puedes leer a la gente, para bien o para mal, y captar detalles que otros pasarían por alto."
 AbilityScoreInfo_Wisdom_LoreFootNote,WIS,"Es tu <b>FE</b> en el corazón de toda la gente. Dar y compartir lo que tienes, y ser total y absolutamente <b>DESINTERESADO</b>. Es el único camino verdadero hacia la redención. Solo los dioses saben con qué esfuerzo lo intentas."
 AbilityScoreInfo_Wisdom_LoreNotice,,La visión particular del Clérigo sobre la Sabiduría.
 AbilityScoreInfo_Wisdom_RoleHigh_Title,,Un Clérigo con Sabiduría elevada...
-AbilityScoreInfo_Wisdom_RoleHigh_Point1,,Votos para el Partido Obrero Azgalista
+AbilityScoreInfo_Wisdom_RoleHigh_Point1,,Votos para el Partido Obrero Azgalista.
 AbilityScoreInfo_Wisdom_RoleHigh_Point2,,No odia nada (salvo las jerarquías).
 AbilityScoreInfo_Wisdom_RoleHigh_Point3,,Abraza su lado femenino.
 AbilityScoreInfo_Wisdom_RoleHigh_Point4,,Sigue los dictados de su corazón.
@@ -1230,7 +1231,7 @@ AbilityScoreInfo_Wisdom_RoleHigh_Point5,,Domina la Magia Primordial.
 AbilityScoreInfo_Wisdom_RoleHigh_Point6,,Lee el lenguaje corporal como un campeón.
 AbilityScoreInfo_Wisdom_RoleHigh_Point7,,Se fija en TODOS los detalles.
 AbilityScoreInfo_Wisdom_RoleLow_Title,,Un Clérigo con Sabiduría baja...
-AbilityScoreInfo_Wisdom_RoleLow_Point1,,Es un memo despistado.
+AbilityScoreInfo_Wisdom_RoleLow_Point1,,Es un necio que no se entera de nada.
 AbilityScoreInfo_Wisdom_RoleLow_Point2,,Malinterpreta las señales constantemente.
 AbilityScoreInfo_Wisdom_RoleLow_Point3,,No piensa en las clases bajas.
 AbilityScoreInfo_Wisdom_RoleLow_Point4,,No «entiende» a la gente.
@@ -1241,11 +1242,11 @@ AbilityScoreInfo_Wisdom_Uses1,,"Una Sabiduría más alta te permite
 <size=65>Potenciar</size>
 <size=42>tus Hechizos"
 AbilityScoreInfo_Wisdom_Uses2,,Sé amable y ve lo bueno en <size=77>Toda la Gente
-AbilityScoreInfo_Wisdom_Uses3,,Esperanza Igualitaria de la <size=73>Clase Obrera <size=43>Azgaliana
+AbilityScoreInfo_Wisdom_Uses3,,Esperanza Igualitaria de la <size=73>Clase Obrera <size=43>Azgaliana 
 AbilityScoreInfo_Wisdom_Uses4,,"No hay 
 grandes villanos malvados"
 AbilityScoreInfo_Wisdom_UsesNotice,,Beneficios mecánicos de Sabiduría
-AbilityScoreInfo_Intelligence_LoreQuote,INT,"<i>«Un diseño glorioso. Que lideren quienes aprenden. Por mérito de la capacidad y nada más.»</i>
+AbilityScoreInfo_Intelligence_LoreQuote,INT,"<i>""Un diseño glorioso. Que lideren quienes aprenden. Por mérito de la capacidad y nada más.""</i>
 -Lord Fillius Prax, Autobiografía Prax"
 AbilityScoreInfo_Intelligence_LoreDesc,INT,"<b><color=#5782FD>INTELIGENCIA</color></b> mide tu capacidad para recordar, almacenar y procesar información. Es tu receptáculo lógico y tu calculadora. Es tu deber perfeccionar esa masa pulsante que tienes dentro del cráneo. Pero ¿por qué?"
 AbilityScoreInfo_Intelligence_LoreFootNote,INT,"Simple. <b>EGO</b> puro y sin adulterar. El conocimiento gobierna el mundo. Así que tú también liderarás a los débiles algún día. Lleva tu genio a las masas. Si no se postran, no te merecen. Lo sabes todo sobre <b>EL PASADO</b>, por lo tanto es completamente racional que también conozcas de verdad el futuro.
@@ -1275,8 +1276,8 @@ AbilityScoreInfo_Intelligence_Uses2,,"Pensar, Planear y Ejecutar <size=42>Un Pla
 AbilityScoreInfo_Intelligence_Uses3,,Completa el Retvrno Magocrático <size=35>Vota por Ti Mismo
 AbilityScoreInfo_Intelligence_Uses4,,Ser un genio sin igual
 AbilityScoreInfo_Intelligence_UsesNotice,,Beneficios mecánicos de la Inteligencia.
-AbilityScoreInfo_Dexterity_LoreQuote,DEX,"<i>«Es imperativo explicarle simplemente a esta gente que tiene derecho a elegir. La fe en uno mismo es justa. La riqueza se construye desde dentro.»</i>
--Meriadoc Guardaluna, Sights Beyond Los Cañaverales"
+AbilityScoreInfo_Dexterity_LoreQuote,DEX,"<i>""Es imperativo explicarle simplemente a esta gente que tiene derecho a elegir. La fe en uno mismo es justa. La riqueza se construye desde dentro.""</i>
+-Meriadoc Guardaluna, Vistas más allá de Los Cañaverales"
 AbilityScoreInfo_Dexterity_LoreDesc,DEX,"<b><color=#F8FF5D>DESTREZA</color></b> mide la reactividad natural, el equilibrio y el aplomo. La rapidez con la que sueltas un comentario ingenioso, o detectas una mirada nerviosa. Y, por supuesto, tu capacidad para esquivar con gracia las consecuencias de tus actos. ¡Todo es cuestión de riesgo frente a recompensa!"
 AbilityScoreInfo_Dexterity_LoreFootNote,DEX,"Es esa sensación de <b>AUTOPRESERVACIÓN</b> cuando todo se derrumba a tu alrededor. Agarrar cuanto puedas mientras puedas agarrarlo. Avanzar hacia un futuro nuevo, lleno de <b>LIBERTAD</b>, para que quienes se cuidan a sí mismos puedan prosperar y sobrevivir."
 AbilityScoreInfo_Dexterity_LoreNotice,,La visión particular del Clérigo sobre la Destreza.
@@ -1306,7 +1307,8 @@ AbilityScoreInfo_Dexterity_UsesNotice,,Beneficios mecánicos de Destreza
 AbilityScoreInfo_Constitution_LoreQuote,CON,"<i>""Escucha siempre a tu estómago hambriento.""
 </i>
 -Los Hedonistas, Un Manifiesto Ciego"
-AbilityScoreInfo_Constitution_LoreDesc,CON,"<b><color=#C3863F>CONSTITUCIÓN</color></b> mide tu resistencia natural, tanto mental como física. Es cuánto aguantas antes de caer. El mundo es duro e implacable. Te machacará hasta dejarte hecho papilla con palabras y palos."
+AbilityScoreInfo_Constitution_LoreDesc,CON,"<b><color=#C3863F>CONSTITUCIÓN</color></b> mide tu resistencia natural, tanto mental como física. Es cuánto aguantas antes de caer. El mundo es duro e implacable. Te machacará hasta dejarte hecho papilla con palabras y palos.
+"
 AbilityScoreInfo_Constitution_LoreFootNote,CON,"Así que escucha a tus tripas — el instinto que se activa cuando estás al borde del abismo. Es la voz que no dice más que <b>VERDAD CORPORAL</b>. Cada decisión que tomas, cada emoción que acumulas, puede rastrearse hasta la parte más baja de ese estómago tuyo.
 
 Síguelo. Conserva la <b>MORTALIDAD</b> de la lógica carnal. Simple. Sencillo. <b>VERDADERO</b>."
@@ -1335,8 +1337,9 @@ AbilityScoreInfo_Constitution_Uses3,,"Tu partido político obtuvo un 2% en las e
 <size=43>No te importa"
 AbilityScoreInfo_Constitution_Uses4,,El dolor te hace bien
 AbilityScoreInfo_Constitution_UsesNotice,,Beneficios mecánicos de Constitución
-AbilityScoreInfo_Charisma_LoreQuote,CHA,"<i>""Quienes creen en la democracia tienen una visión maravillosa de la gente: pensar que es capaz de tomar decisiones racionales e informadas, libres de prejuicios personales y de arrebatos emocionales. Es, francamente, inspirador.""</i>
--Nicholas Darrow, Memorias de un estadista"
+AbilityScoreInfo_Charisma_LoreQuote,CHA,"<i>""Quienes creen en la democracia tienen una visión maravillosa de la gente: pensar que es capaz de tomar decisiones racionales e informadas, libres de sesgos personales y comportamientos emocionales. Es, francamente, inspirador.""
+</i>
+-Nicholas Darrow, Memorias de un Estadista"
 AbilityScoreInfo_Charisma_LoreDesc,CHA,"<b><color=#CF5DCB>EL CARISMA</color></b> mide tu elocuencia, confianza y capacidad para manejarte en cualquier situación social. En pocas palabras, es la fuerza de tu desaliñada personalidad. Pero ellos no tienen por qué saberlo."
 AbilityScoreInfo_Charisma_LoreFootNote,CHA,"Usa tu labia para llegar a donde quieras. Puedes afiliarte a cualquier facción o corriente de pensamiento conocida. La realidad se moldea a tu voluntad. Como un camaleón, conviértete en un <b>OPERADOR SOCIAL</b>. Conviértete en lo que necesites para que todo el mundo te <b>QUIERA</b> de una vez."
 AbilityScoreInfo_Charisma_LoreNotice,,La visión particular del Clérigo sobre el Carisma.
@@ -1368,7 +1371,7 @@ AbilityScoreInfo_Charisma_Uses4,,Ser discutiblemente sociópata
 AbilityScoreInfo_Charisma_UsesNotice,,Beneficios mecánicos del Carisma.
 Death_SavingThrows,,Tiradas de salvación contra la muerte
 Death_ReturnToMenu,,Volver al Menú
-BadEnding_Normal_1,,El Clérigo ha muerto.
+BadEnding_Normal_1,,El Clérigo ha Muerto
 BadEnding_Normal_2,,El Hilo está Cortado
 BadEnding_Genocide_1,,El Clérigo <color=#e93c3c>Rojo</color>
 BadEnding_Genocide_2,,"La leyenda se extendió rápido por toda la Costa. Una ciudad cubierta por un velo rojo: nieblas de sangre y terror. El Clérigo Rojo forjado en fuego esotérico, invocando la apertura de la PUERTA. 
@@ -1379,7 +1382,7 @@ Esta refriega alberga muchos relatos. Un horror Norvikiano. El regreso de Urth. 
 BadEnding_Snell_1,,¿Qué haría un amigo?
 BadEnding_Snell_2,,...
 BadEnding_Donjon_1,,Celda
-BadEnding_Donjon_2,,"El mundo es joven. Apenas media miriada después, el Clérigo vivirá solo el resto de él. Esta refriega lo llevará a campos de batalla de tierras rotas, donde las personas se detienen y vuelven a comenzar. Él será quien presencie la Era Final. Una maldición. Una leyenda. El Último Humano de Jor.
+BadEnding_Donjon_2,,"El mundo es joven. Apenas media miríada después, el Clérigo vivirá solo el resto de él. Esta refriega lo llevará a campos de batalla de tierras rotas, donde las personas se detienen y vuelven a comenzar. Él será quien presencie la Era Final. Una maldición. Una leyenda. El Último Humano de Jor.
 
 Demasiado lejos, ay. Vuelve atrás."
 BadEnding_Death_1,,Aceptación de la Muerte
@@ -1425,17 +1428,17 @@ BadEnding_Gourgalash_2,,"Una criatura de otra Era. Para derrotar a este trol, el
 O quizás simplemente mucha más suerte."
 BadEnding_Filuur_1,,el clérigo se ha ganado la enemistad de la <size=200>GÁRGOLA EQUIVOCADA
 BadEnding_Filuur_2,,"¿Fue mala suerte, o lo llevó demasiado lejos?"
-BadEnding_SoloAss_1,,El Clérigo murió en ese húmedo pasaje. Su sangre se filtraba entre el musgo.
+BadEnding_SoloAss_1,,el clérigo murió en ese húmedo pasaje. su sangre se filtraba entre el musgo.
 BadEnding_SoloAss_2,,"No debería haber incursionado tan hondo — solo.
 Quizá algún día sus rezos sean escuchados."
 BadEnding_Exhaustion_1,,"El agotamiento alcanza al Clérigo. Cae, como todo cae con el tiempo."
 BadEnding_Exhaustion_2,,Debería irse a la cama un poco antes. Seguir despierto pasadas las 06:00 es peligroso para la salud.
 LevelUp_LevelReached,,Nivel {0} alcanzado
-LevelUp_HitPoints,,Puntos de Vida {0}
+LevelUp_HitPoints,,Puntos de vida {0}
 LevelUp_HitDice,,Dado de Golpe +1
-LevelUp_FirstSpellSlots,,Ranuras de conjuro de nivel 1 +{0}
-LevelUp_SecondSpellSlots,,Ranuras de conjuro de nivel 2 +{0}
-LevelUp_ThirdSpellSlots,,Ranuras de conjuro de nivel 3 +{0}
+LevelUp_FirstSpellSlots,,Ranuras de hechizo de nivel 1 +{0}
+LevelUp_SecondSpellSlots,,Ranuras de hechizo de nivel 2 +{0}
+LevelUp_ThirdSpellSlots,,Ranuras de hechizo de nivel 3 +{0}
 LevelUp_AbilityScore,,Puntuación de Atributo +1
 PreBuild_PrimalCleric_Title,,Clérigo Primigenio
 PreBuild_TricksterCleric_Title,,Clérigo Embaucador

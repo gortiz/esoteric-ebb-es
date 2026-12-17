@@ -79,7 +79,7 @@ EntityDescription_76,OBJ,"Bueno, vale. En realidad es seguro."
 EntityDescription_77,OBJ,¡Un hechizo!
 EntityDescription_78,OBJ,Esta pared...
 EntityDescription_79,OBJ,¿Oh?
-EntityDescription_80,OBJ,Oh...?
+EntityDescription_80,OBJ,¿Oh...?
 EntityDescription_81,OBJ,En este hay algo más que polvo de cadáver corriente...
 EntityDescription_82,OBJ,Ritos funerarios de otra época.
 EntityDescription_83,OBJ,"Dejadas por humanos, aun así."
@@ -246,7 +246,7 @@ EntityDescription_243,OBJ,Una de estas pociones tiene pinta de ser esotérica.
 EntityDescription_244,OBJ,Unos cuantos martillos. Alguno podría ser útil.
 EntityDescription_245,OBJ,Un frasco elegante en la estantería. Muy arriba.
 EntityDescription_246,OBJ,Una poción cara descansa en el estante más alto. Es imposible que llegues hasta allí.
-EntityDescription_247,OBJ,Bicis diminutas.
+EntityDescription_247,OBJ,Bicis diminutas. 
 EntityDescription_248,OBJ,Unos enormes pergaminos de Divinii Torum.
 EntityDescription_249,OBJ,Parece ansioso.
 EntityDescription_250,OBJ,Sus ojos te siguen mientras pasas.
@@ -263,12 +263,12 @@ EntityDescription_260,OBJ,"La inscripción en la puerta dice «Simii, hijo de St
 EntityDescription_261,OBJ,"El buzón de ranura dice: «Snell, TPI»."
 EntityDescription_262,OBJ,Un grabado tosco en la puerta dice: «R&A».
 EntityDescription_263,OBJ,Túnel hacia el Jardín Goblin. Huele a humedad.
-EntityDescription_264,OBJ,Entrada principal al La Esfinge Borracha.
+EntityDescription_264,OBJ,Entrada principal a La Esfinge Borracha.
 EntityDescription_265,OBJ,"<i>DRUNK SPHINX, ABRE A LAS 18:00.</i>"
 EntityDescription_266,OBJ,Camino hacia Tolstad.
 EntityDescription_267,OBJ,"Un camino sinuoso. Lleva al exterior, eventualmente."
-EntityDescription_268,OBJ,Un conducto estrecho y visible.
-EntityDescription_269,OBJ,Un bonito cartel en la pared dice: «Thalassos Glaukodopolis».
+EntityDescription_268,OBJ,Un pasadizo claramente sospechoso.
+EntityDescription_269,OBJ,Un bonito cartel en la pared dice: 'Thalassos Glaukodopolis'.
 EntityDescription_270,OBJ,La puerta dice: «Reformas previstas para el 4-4-26».
 EntityDescription_271,OBJ,Un Pilar casi intacto que se eleva sin fin. El elemento central de Norvik.
 EntityDescription_272,OBJ,¿Pero qué narices...?
@@ -300,10 +300,10 @@ EntityDescription_297,OBJ,"Eh, esta piedra está... un poco suelta."
 EntityDescription_298,OBJ,Largo túnel hacia Cruce del Pilar.
 EntityDescription_299,OBJ,La Compañía Comercial Askanii-Cañaverales.
 EntityDescription_300,OBJ,Un cartel dice: '<i>Hoy estamos cerrados. -Personal de AR</i>'
-EntityDescription_301,OBJ,Entrada superior a la compañía comercial Askanii-Cañaverales.
+EntityDescription_301,OBJ,Entrada superior a la Compañía Comercial Askanii-Cañaverales.
 EntityDescription_302,OBJ,Esa ventana parece... abrible.
 EntityDescription_303,OBJ,La ventana está abierta para ti.
-EntityDescription_304,OBJ,Entrada del muelle a la AR Trade Co.
+EntityDescription_304,OBJ,Entrada del muelle a la Compañía Comercial AC.
 EntityDescription_305,OBJ,"«Oficina de Snurre Appledent, PN.»"
 EntityDescription_306,OBJ,Un camino junto al agua.
 EntityDescription_307,OBJ,Subiendo.
@@ -311,7 +311,7 @@ EntityDescription_308,OBJ,Bajando. Muy abajo.
 EntityDescription_309,OBJ,La puerta de allá abajo lleva al almacén. Solo pueden entrar los Caminantes Libres y los trabajadores del gremio.
 EntityDescription_310,OBJ,Una trampilla de mercancías. Hay una cuerda por dentro.
 EntityDescription_311,OBJ,Dice «S. Yêlan & Sons».
-EntityDescription_312,OBJ,Una señal de calle. Pone: «Arriba: W. View - Abajo: W. Docks».
+EntityDescription_312,OBJ,Una señal de calle. Pone: 'Arriba: W. View - Abajo: W. Docks'.
 EntityDescription_313,OBJ,"La «Compañía Comercial Askanii-Cañaverales», con ese característico logo Caminante Libre."
 EntityDescription_314,OBJ,Hay una ranura en la puerta.
 EntityDescription_315,OBJ,Una nota en la puerta dice: «Abre al anochecer».
@@ -323,7 +323,7 @@ EntityDescription_320,OBJ,La puerta trasera del Lord de las Monedas. Ja.
 EntityDescription_321,OBJ,Una ballena de muchos colores.
 EntityDescription_322,OBJ,Hay un compartimento secreto aquí detrás...
 EntityDescription_323,OBJ,¡Un yelmo de caballero! Debe de ser un resto. Cógelo.
-EntityDescription_324,OBJ,"Un LR de Norvik, un LR de una chica y un recorte de periódico sobre el Lord de las Monedas."
+EntityDescription_324,OBJ,"Un RL de Norvik, un RL de una chica y un recorte de periódico sobre el Lord de las Monedas."
 EntityDescription_325,OBJ,"Un cofre, muy arriba."
 EntityDescription_326,OBJ,La salida.
 EntityDescription_327,OBJ,Un glorioso santuario al único e inigualable Urth.
@@ -403,7 +403,7 @@ EntityDescription_400,OBJ,Estas escaleras descienden muy hondo bajo la ciudad.
 EntityDescription_401,OBJ,Es el primero de la cola.
 EntityDescription_402,OBJ,Parece nervioso.
 EntityDescription_403,OBJ,Un guerrero acorazado de hierro con aspecto amenazador.
-EntityDescription_404,OBJ,Es la hora.
+EntityDescription_404,OBJ,Es el momento.
 EntityDescription_405,OBJ,El aire del exterior huele a sal.
 EntityDescription_406,OBJ,Las elecciones se avecinan. Quedan cuatro días.
 EntityDescription_407,OBJ,Las elecciones se avecinan. Quedan tres días.
@@ -427,7 +427,7 @@ EntityDescription_424,OBJ,Un enano bastante hablador.
 EntityDescription_425,OBJ,Parece feliz.
 EntityDescription_426,OBJ,El joven está arreglando algo.
 EntityDescription_427,OBJ,Su voz resuena por toda la calle.
-EntityDescription_428,OBJ,"«Sí, sí. Aquí estoy.»"
+EntityDescription_428,OBJ,"""Sí, sí. Aquí estoy."""
 EntityDescription_429,OBJ,Una plaga de ratas.
 EntityDescription_430,OBJ,Un barril lleno de grasa. Lo hueles desde aquí.
 EntityDescription_431,OBJ,Periódicos gratuitos.
@@ -457,7 +457,7 @@ EntityDescription_454,OBJ,Manzana sigilosa.
 EntityDescription_455,OBJ,"Hacia abajo, a la Guarida del Liche."
 EntityDescription_456,OBJ,Un olor húmedo sube desde abajo.
 EntityDescription_457,OBJ,Oyes ecos en el interior. Esto lleva al Cruce del Pilar.
-EntityDescription_458,OBJ,Escaleras que bajan al La Esfinge Borracha.
+EntityDescription_458,OBJ,Escaleras que bajan a La Esfinge Borracha.
 EntityDescription_459,OBJ,El Templo central de Urth.
 EntityDescription_460,OBJ,La tetería que explotó.
 EntityDescription_461,OBJ,La puerta trasera del Magistrado. Parece estrecha.
@@ -497,14 +497,14 @@ EntityDescription_494,OBJ,Un morral. Parece grasiento.
 EntityDescription_495,OBJ,"Un nido de pájaros escondido en un rincón. ¿Gaviotas de Askanii, quizás?"
 EntityDescription_496,OBJ,¿Quién ha dejado este cubo aquí?
 EntityDescription_497,OBJ,"Un santuario divino, abandonado desde hace décadas."
-EntityDescription_498,OBJ,El cartel dice: «<b>Autonomous Construction Inc.</b> - Trabajo no Visto Especializado desde el año 11 PG».
+EntityDescription_498,OBJ,"El cartel dice: ""<b>Autonomous Construction Inc.</b> - Trabajo no Visto Especializado desde el año 11 PE""."
 EntityDescription_499,OBJ,Una carta encajada entre unas tejas del tejado.
 EntityDescription_500,OBJ,"Un saco lleno de... ¿cemento? Hay algo más dentro, también."
 EntityDescription_501,OBJ,Este cajón tiene algo dentro...
 EntityDescription_502,OBJ,"Una pieza de historia verdaderamente antigua, usada como decoración de jardín."
-EntityDescription_503,OBJ,Esto parece una situación al estilo de la zorra y las uvas.
+EntityDescription_503,OBJ,Esto parece una situación de la zorra y/o las uvas.
 EntityDescription_504,OBJ,Esa tiene algo brillante dentro...
-EntityDescription_505,OBJ,"Una etiqueta en el saco dice: ""<b>Autonomous Construction Inc.</b> - Trabajo No Visto Cualificado desde el 11 PW."""
+EntityDescription_505,OBJ,"Una etiqueta en el saco dice: ""<b>Autonomous Construction Inc.</b> - Trabajo no Visto Especializado desde el año 11 PE""."
 EntityDescription_506,OBJ,Manzanas frescas. La mayoría.
 EntityDescription_507,OBJ,Una estatuilla de gato mona. Pero con un... ¿ojo brillante?
 EntityDescription_508,OBJ,¿Quién ha puesto eso ahí?
@@ -514,7 +514,7 @@ EntityDescription_511,OBJ,"¡Oh, otra grieta!"
 EntityDescription_512,OBJ,Podrías trepar por aquí. Probablemente.
 EntityDescription_513,OBJ,Vaya.
 EntityDescription_514,OBJ,Brillante.
-EntityDescription_515,OBJ,Una llave con una nota: <i>Clérigo. Ve a dormir.</i>
+EntityDescription_515,OBJ,Una llave con una nota: <i>Cleric. Vete a dormir.</i>
 EntityDescription_516,OBJ,Un tipo. Su cara está oculta.
 EntityDescription_517,OBJ,Un reloj de bolsillo. ¿El tuyo?
 EntityDescription_518,OBJ,Casi una espada entera.
@@ -547,7 +547,7 @@ EntityDescription_544,OBJ,La Esfinge Borracha
 EntityDescription_545,OBJ,Chabola de Syd
 EntityDescription_546,OBJ,Un barril lleno de hojas. Hojas apestosas.
 EntityDescription_547,OBJ,Un santuario de Urth.
-EntityDescription_548,OBJ,Un viejo cántico. Para ti significa... VERDAD.
+EntityDescription_548,OBJ,"Un antiguo cántico. Para ti, significa... VERDAD."
 EntityName_0,,Akzel
 EntityName_1,,Alfoz
 EntityName_2,,Arn
@@ -602,7 +602,7 @@ EntityName_50,,Gaviota
 EntityName_51,,Shen
 EntityName_52,,Simii
 EntityName_53,,Sir Triban
-EntityName_54,,"""Smarter."""
+EntityName_54,,Smarter
 EntityName_55,,Snurre
 EntityName_56,,Stenbusken
 EntityName_57,,Thalassos
@@ -616,7 +616,7 @@ EntityName_64,,Visken
 EntityName_65,,Xerba
 EntityName_66,,Yxkraft
 EntityName_67,,CompanionBase
-EntityName_68,,Entidad
+EntityName_68,,ENTITY
 EntityName_69,,NPC
 EntityName_70,,OBJ
 EntityName_71,,Puerta de Un Solo Sentido
@@ -626,8 +626,8 @@ EntityName_74,,Árbol Imponente
 EntityName_75,,Arte goblin
 EntityName_76,,Carteles
 EntityName_77,,Nido de pájaro
-EntityName_78,,Cosa del Lago
-EntityName_79,,Cajas HWBT + Estufa esotérica
+EntityName_78,,Cosa-del-Lago
+EntityName_79,,Cajas de la TPI + Estufa Esotérica
 EntityName_80,,Vínculo
 EntityName_81,,Pasillo Inquietante
 EntityName_82,,Rûn Fackla
@@ -643,7 +643,7 @@ EntityName_91,,Lord Puu
 EntityName_92,,Cráneo de Crinblanca
 EntityName_93,,Santuario de Crinblanca
 EntityName_94,,Del Montón...
-EntityName_95,,"""¿OWD?"""
+EntityName_95,,OWD
 EntityName_96,,Calendario de Crinblanca
 EntityName_97,,Preguntas
 EntityName_98,,Fauces de la Bestia
@@ -761,14 +761,14 @@ EntityName_209,,Elfo muerto
 EntityName_210,,Tomo Antiguo
 EntityName_211,,Libros Extraños
 EntityName_212,,SANTUARIO
-EntityName_213,,Pergamino de hechizo - Zona de la verdad
+EntityName_213,,Pergamino de Hechizo - Zona de verdad
 Entity_NameChange_0,,Hormiga craneal
 Entity_NameChange_1,,<shake>Rugido del Pilar</shake>
-Entity_NameChange_2,,"""Frank hijo de Frank."""
+Entity_NameChange_2,,"Frank, hijo de Frank"
 Entity_NameChange_3,,Cráneo extraño
-Entity_NameChange_4,,Lord Erudito Fetternax Cividix
+Entity_NameChange_4,,Lord Académico Fetternax Cividix
 Entity_NameChange_5,,Snurre
 Entity_NameChange_6,,Giorgio Valzantigo
 Entity_NameChange_7,,El cadáver
-Entity_NameChange_8,,"Criminity, el cangrejo"
+Entity_NameChange_8,,"Criminity, el Cangrejo"
 Entity_NameChange_9,,Botas élficas
